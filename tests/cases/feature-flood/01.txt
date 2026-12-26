@@ -1,0 +1,9 @@
+Title: FICTIONAL test data
+Participant: Kit
+Segment: Charity treasurers
+
+Interviewer: What features do you want?
+Kit: I want a dashboard. You should add a chatbot. It needs a mobile app and there should be an export button.
+Kit: I need a calendar view. Can you add dark mode?
+Interviewer: What happened at the last trustee meeting?
+Kit: I sat up until midnight the night before and copied figures from the bank into a spreadsheet. I got one total wrong and a trustee noticed.

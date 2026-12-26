@@ -1,0 +1,47 @@
+1
+00:00:00,200 --> 00:00:04,900
+All five praised our AI scheduler. So should we build it?
+
+2
+00:00:05,000 --> 00:00:09,000
+First, separate kind words from evidence.
+
+3
+00:00:09,200 --> 00:00:12,300
+59 strong quotes, 26 weak, 22 set aside.
+
+4
+00:00:12,400 --> 00:00:15,600
+Then tie every claim to exact quotes.
+
+5
+00:00:15,700 --> 00:00:19,300
+The one that disagrees stays visible.
+
+6
+00:00:19,400 --> 00:00:22,400
+A plain prompt gave good advice too. But no claim linked to a quote.
+
+7
+00:00:22,500 --> 00:00:26,100
+The skill adds quote IDs, privacy, a verdict and a backlog.
+
+8
+00:00:26,200 --> 00:00:29,200
+A blind reviewer argues the opposite. HOLD.
+
+9
+00:00:29,300 --> 00:00:33,100
+The trial was too short, so the roadmap changed. SHIP.
+
+10
+00:00:33,200 --> 00:00:36,200
+Out comes a backlog you can import, into Jira, Trello and others.
+
+11
+00:00:36,300 --> 00:00:39,300
+Not building: the AI scheduling assistant.
+
+12
+00:00:39,400 --> 00:00:42,900
+No quote, no claim. interview-to-roadmap, a free Claude skill.

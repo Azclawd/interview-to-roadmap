@@ -1,0 +1,682 @@
+{
+  "project": "Crewbook",
+  "fictional": true,
+  "verdict": "SHIP",
+  "n": 5,
+  "fingerprint": "8d7f42e6d8e247a5",
+  "quotes": "verbatim",
+  "items": [
+    {
+      "key": "R1",
+      "kind": "epic",
+      "parent": null,
+      "horizon": "now",
+      "title": "Count a month of real extras at two firms",
+      "labels": [
+        "now",
+        "op1",
+        "evidence-high"
+      ],
+      "effort": "S",
+      "evidence": [
+        "S1-Q017",
+        "S2-Q007",
+        "S3-Q008",
+        "S5-Q010"
+      ],
+      "sections": [
+        [
+          "Customer need",
+          [
+            "I find out about extra work too late to charge for it."
+          ]
+        ],
+        [
+          "Expected outcome",
+          [
+            "We have a minimum count of missed extras to compare against later."
+          ]
+        ],
+        [
+          "Riskiest assumption",
+          [
+            "The losses are regular, and not just the one job each owner remembers."
+          ]
+        ],
+        [
+          "Evidence (strong from 4 of 5 interviews)",
+          [
+            "\"I found four jobs where we fitted things we never charged for.\" (S1-Q017)",
+            "\"I found the photo two weeks after I invoiced and the customer refused to pay.\" (S2-Q007)",
+            "\"I wrote off £410.\" (S3-Q008)",
+            "\"We did it, and I forgot to put it on the bill.\" (S5-Q010)"
+          ]
+        ]
+      ],
+      "number": 1,
+      "markdown": "**Customer need**\n- I find out about extra work too late to charge for it.\n\n**Expected outcome**\n- We have a minimum count of missed extras to compare against later.\n\n**Riskiest assumption**\n- The losses are regular, and not just the one job each owner remembers.\n\n**Evidence (strong from 4 of 5 interviews)**\n- \"I found four jobs where we fitted things we never charged for.\" (S1-Q017)\n- \"I found the photo two weeks after I invoiced and the customer refused to pay.\" (S2-Q007)\n- \"I wrote off £410.\" (S3-Q008)\n- \"We did it, and I forgot to put it on the bill.\" (S5-Q010)\n\nRef: R1"
+    },
+    {
+      "key": "R1-T",
+      "kind": "test",
+      "parent": "R1",
+      "horizon": "now",
+      "title": "Test first: count missed extras in October's records",
+      "labels": [
+        "now",
+        "op1",
+        "evidence-high",
+        "discovery"
+      ],
+      "effort": "S",
+      "evidence": [
+        "S1-Q017",
+        "S2-Q007",
+        "S3-Q008",
+        "S5-Q010"
+      ],
+      "sections": [
+        [
+          "Assumption",
+          [
+            "Missed extras happen every month."
+          ]
+        ],
+        [
+          "Test",
+          [
+            "Ask S2 and S3 for one month's job list, invoices, chat and signed sheets. For jobs with no extra recorded, call the crew or the customer. List every extra, its price, and whether it was paid."
+          ]
+        ],
+        [
+          "Pass",
+          [
+            "At least 4 extras were not paid for across the two firms."
+          ]
+        ],
+        [
+          "Stop if",
+          [
+            "0 or 1 extras were not paid for. Treat this as a reason to check again in R3, not as proof the problem is small."
+          ]
+        ],
+        [
+          "Done when",
+          [
+            "The result is written on this ticket",
+            "The epic is marked go or stop"
+          ]
+        ]
+      ],
+      "number": 2,
+      "markdown": "**Assumption**\n- Missed extras happen every month.\n\n**Test**\n- Ask S2 and S3 for one month's job list, invoices, chat and signed sheets. For jobs with no extra recorded, call the crew or the customer. List every extra, its price, and whether it was paid.\n\n**Pass**\n- At least 4 extras were not paid for across the two firms.\n\n**Stop if**\n- 0 or 1 extras were not paid for. Treat this as a reason to check again in R3, not as proof the problem is small.\n\n**Done when**\n- The result is written on this ticket\n- The epic is marked go or stop\n\nRef: R1-T"
+    },
+    {
+      "key": "R2",
+      "kind": "epic",
+      "parent": null,
+      "horizon": "now",
+      "title": "Ask about extras before an invoice is sent",
+      "labels": [
+        "now",
+        "op1",
+        "evidence-high"
+      ],
+      "effort": "S",
+      "evidence": [
+        "S2-Q007",
+        "S5-Q010",
+        "S5-Q012"
+      ],
+      "sections": [
+        [
+          "Customer need",
+          [
+            "I find out about extra work too late to charge for it."
+          ]
+        ],
+        [
+          "Expected outcome",
+          [
+            "Extras the owner already knows about reach the invoice. If T9 fails, the engineers support R1 and R3. They do not start R4 early."
+          ]
+        ],
+        [
+          "Riskiest assumption",
+          [
+            "Owners often know about the extra and forget it, as S5 did. This cannot catch one that nobody mentioned, as happened to S1."
+          ]
+        ],
+        [
+          "Evidence (strong from 2 of 5 interviews)",
+          [
+            "\"I found the photo two weeks after I invoiced and the customer refused to pay.\" (S2-Q007)",
+            "\"We did it, and I forgot to put it on the bill.\" (S5-Q010)",
+            "\"I wrote off £600 because it felt too late to ask.\" (S5-Q012)"
+          ]
+        ]
+      ],
+      "number": 3,
+      "markdown": "**Customer need**\n- I find out about extra work too late to charge for it.\n\n**Expected outcome**\n- Extras the owner already knows about reach the invoice. If T9 fails, the engineers support R1 and R3. They do not start R4 early.\n\n**Riskiest assumption**\n- Owners often know about the extra and forget it, as S5 did. This cannot catch one that nobody mentioned, as happened to S1.\n\n**Evidence (strong from 2 of 5 interviews)**\n- \"I found the photo two weeks after I invoiced and the customer refused to pay.\" (S2-Q007)\n- \"We did it, and I forgot to put it on the bill.\" (S5-Q010)\n- \"I wrote off £600 because it felt too late to ask.\" (S5-Q012)\n\nRef: R2"
+    },
+    {
+      "key": "R2-T",
+      "kind": "test",
+      "parent": "R2",
+      "horizon": "now",
+      "title": "Test first: replay 6 missed jobs",
+      "labels": [
+        "now",
+        "op1",
+        "evidence-high",
+        "discovery"
+      ],
+      "effort": "S",
+      "evidence": [
+        "S2-Q007",
+        "S5-Q010",
+        "S5-Q012"
+      ],
+      "sections": [
+        [
+          "Assumption",
+          [
+            "The owner already knew about the extra before the invoice went out."
+          ]
+        ],
+        [
+          "Test",
+          [
+            "In the first week, take the 4 jobs S1 found, S2's shower valve and S5's patio. Count a catch only if the owner knew about the extra before the invoice was sent. List jobs where only a photo existed separately."
+          ]
+        ],
+        [
+          "Pass",
+          [
+            "At least 4 of 6 would have been caught."
+          ]
+        ],
+        [
+          "Stop if",
+          [
+            "0 or 1 of 6 would have been caught."
+          ]
+        ],
+        [
+          "Done when",
+          [
+            "The result is written on this ticket",
+            "The epic is marked go or stop"
+          ]
+        ]
+      ],
+      "number": 4,
+      "markdown": "**Assumption**\n- The owner already knew about the extra before the invoice went out.\n\n**Test**\n- In the first week, take the 4 jobs S1 found, S2's shower valve and S5's patio. Count a catch only if the owner knew about the extra before the invoice was sent. List jobs where only a photo existed separately.\n\n**Pass**\n- At least 4 of 6 would have been caught.\n\n**Stop if**\n- 0 or 1 of 6 would have been caught.\n\n**Done when**\n- The result is written on this ticket\n- The epic is marked go or stop\n\nRef: R2-T"
+    },
+    {
+      "key": "R2-S1",
+      "kind": "story",
+      "parent": "R2",
+      "horizon": "now",
+      "title": "Ask what was added on the day",
+      "labels": [
+        "now",
+        "op1",
+        "evidence-high",
+        "delivery",
+        "blocked-by-test"
+      ],
+      "effort": "S",
+      "evidence": [
+        "S5-Q010",
+        "S2-Q007"
+      ],
+      "sections": [
+        [
+          "Story",
+          [
+            "As an owner, I want to be asked what was added on the day before I send an invoice, so that I remember an extra while I can still charge for it."
+          ]
+        ],
+        [
+          "Acceptance criteria",
+          [
+            "Given an invoice is ready, when I press send, then I am asked \"Was anything added on the day?\"",
+            "Given I answer no, when I continue, then the invoice sends and my answer is saved",
+            "Given I skip the question, when I press send again, then the invoice sends"
+          ]
+        ],
+        [
+          "Blocked by",
+          [
+            "R2-T. Do not start until that test passes."
+          ]
+        ],
+        [
+          "Evidence (strong from 2 of 5 interviews)",
+          [
+            "\"We did it, and I forgot to put it on the bill.\" (S5-Q010)",
+            "\"I found the photo two weeks after I invoiced and the customer refused to pay.\" (S2-Q007)"
+          ]
+        ]
+      ],
+      "number": 5,
+      "markdown": "**Story**\n- As an owner, I want to be asked what was added on the day before I send an invoice, so that I remember an extra while I can still charge for it.\n\n**Acceptance criteria**\n- Given an invoice is ready, when I press send, then I am asked \"Was anything added on the day?\"\n- Given I answer no, when I continue, then the invoice sends and my answer is saved\n- Given I skip the question, when I press send again, then the invoice sends\n\n**Blocked by**\n- R2-T. Do not start until that test passes.\n\n**Evidence (strong from 2 of 5 interviews)**\n- \"We did it, and I forgot to put it on the bill.\" (S5-Q010)\n- \"I found the photo two weeks after I invoiced and the customer refused to pay.\" (S2-Q007)\n\nRef: R2-S1"
+    },
+    {
+      "key": "R2-S2",
+      "kind": "story",
+      "parent": "R2",
+      "horizon": "now",
+      "title": "Price a missed extra and add it to the invoice",
+      "labels": [
+        "now",
+        "op1",
+        "evidence-high",
+        "delivery",
+        "blocked-by-test"
+      ],
+      "effort": "S",
+      "evidence": [
+        "S5-Q010",
+        "S5-Q012"
+      ],
+      "sections": [
+        [
+          "Story",
+          [
+            "As an owner, I want to add an extra and its price without leaving the invoice, so that the work gets paid for."
+          ]
+        ],
+        [
+          "Acceptance criteria",
+          [
+            "Given I answer yes, when I enter a description and price, then it appears as a line on the invoice",
+            "I can mark an extra as free, with a reason",
+            "Each added extra is counted, so we can measure how many were caught"
+          ]
+        ],
+        [
+          "Blocked by",
+          [
+            "R2-T. Do not start until that test passes."
+          ]
+        ],
+        [
+          "Evidence (strong from 1 of 5 interviews)",
+          [
+            "\"We did it, and I forgot to put it on the bill.\" (S5-Q010)",
+            "\"I wrote off £600 because it felt too late to ask.\" (S5-Q012)"
+          ]
+        ]
+      ],
+      "number": 6,
+      "markdown": "**Story**\n- As an owner, I want to add an extra and its price without leaving the invoice, so that the work gets paid for.\n\n**Acceptance criteria**\n- Given I answer yes, when I enter a description and price, then it appears as a line on the invoice\n- I can mark an extra as free, with a reason\n- Each added extra is counted, so we can measure how many were caught\n\n**Blocked by**\n- R2-T. Do not start until that test passes.\n\n**Evidence (strong from 1 of 5 interviews)**\n- \"We did it, and I forgot to put it on the bill.\" (S5-Q010)\n- \"I wrote off £600 because it felt too late to ask.\" (S5-Q012)\n\nRef: R2-S2"
+    },
+    {
+      "key": "R3",
+      "kind": "epic",
+      "parent": null,
+      "horizon": "now",
+      "title": "Five-week trial: crews text extras to a real person",
+      "labels": [
+        "now",
+        "op3",
+        "evidence-medium"
+      ],
+      "effort": "S",
+      "evidence": [
+        "S1-Q020",
+        "S2-Q012",
+        "S3-Q012",
+        "S3-Q014",
+        "S5-Q008"
+      ],
+      "sections": [
+        [
+          "Customer need",
+          [
+            "What I ask my crew to write down on site does not get written down."
+          ]
+        ],
+        [
+          "Expected outcome",
+          [
+            "We know whether crews send extras when the owner is not there, before any capture software is built."
+          ]
+        ],
+        [
+          "Riskiest assumption",
+          [
+            "Crews will keep sending extras after the novelty wears off. S1's form lasted two weeks, S5's app three weeks and S2's about a month."
+          ]
+        ],
+        [
+          "Evidence (strong from 4 of 5 interviews)",
+          [
+            "\"Two weeks it lasted.\" (S1-Q020)",
+            "\"We used it for about a month and I cancelled it.\" (S2-Q012)",
+            "\"I checked last month and they used it on six jobs out of fourteen.\" (S3-Q012)",
+            "\"The other times they said the customer was in a rush, or the book was in the van.\" (S3-Q014)",
+            "\"We stopped using it after three weeks because the lads didn't open it.\" (S5-Q008)"
+          ]
+        ]
+      ],
+      "number": 7,
+      "markdown": "**Customer need**\n- What I ask my crew to write down on site does not get written down.\n\n**Expected outcome**\n- We know whether crews send extras when the owner is not there, before any capture software is built.\n\n**Riskiest assumption**\n- Crews will keep sending extras after the novelty wears off. S1's form lasted two weeks, S5's app three weeks and S2's about a month.\n\n**Evidence (strong from 4 of 5 interviews)**\n- \"Two weeks it lasted.\" (S1-Q020)\n- \"We used it for about a month and I cancelled it.\" (S2-Q012)\n- \"I checked last month and they used it on six jobs out of fourteen.\" (S3-Q012)\n- \"The other times they said the customer was in a rush, or the book was in the van.\" (S3-Q014)\n- \"We stopped using it after three weeks because the lads didn't open it.\" (S5-Q008)\n\nRef: R3"
+    },
+    {
+      "key": "R3-T",
+      "kind": "test",
+      "parent": "R3",
+      "horizon": "now",
+      "title": "Test first: five-week trial with the owner off site",
+      "labels": [
+        "now",
+        "op3",
+        "evidence-medium",
+        "discovery"
+      ],
+      "effort": "S",
+      "evidence": [
+        "S1-Q020",
+        "S2-Q012",
+        "S3-Q012",
+        "S3-Q014",
+        "S5-Q008"
+      ],
+      "sections": [
+        [
+          "Assumption",
+          [
+            "Crews will send extras without being chased."
+          ]
+        ],
+        [
+          "Test",
+          [
+            "For five weeks, 3 crews text extras to a phone number while the owner is off site. A team member logs each one, texts the customer the price and asks for a yes. Each week, compare what was sent with receipts and a call to the customers."
+          ]
+        ],
+        [
+          "Pass",
+          [
+            "In weeks 4 and 5, at least 2 of 3 crews send 3 out of every 4 extras we can find."
+          ]
+        ],
+        [
+          "Stop if",
+          [
+            "In weeks 4 and 5, 2 or more of the 3 crews send fewer than 1 in 4."
+          ]
+        ],
+        [
+          "Done when",
+          [
+            "The result is written on this ticket",
+            "The epic is marked go or stop"
+          ]
+        ]
+      ],
+      "number": 8,
+      "markdown": "**Assumption**\n- Crews will send extras without being chased.\n\n**Test**\n- For five weeks, 3 crews text extras to a phone number while the owner is off site. A team member logs each one, texts the customer the price and asks for a yes. Each week, compare what was sent with receipts and a call to the customers.\n\n**Pass**\n- In weeks 4 and 5, at least 2 of 3 crews send 3 out of every 4 extras we can find.\n\n**Stop if**\n- In weeks 4 and 5, 2 or more of the 3 crews send fewer than 1 in 4.\n\n**Done when**\n- The result is written on this ticket\n- The epic is marked go or stop\n\nRef: R3-T"
+    },
+    {
+      "key": "R4",
+      "kind": "epic",
+      "parent": null,
+      "horizon": "next",
+      "title": "Record an extra on site with the customer's yes",
+      "labels": [
+        "next",
+        "op2",
+        "evidence-medium"
+      ],
+      "effort": "M",
+      "evidence": [
+        "S1-Q013",
+        "S3-Q006",
+        "S3-Q007",
+        "S3-Q008"
+      ],
+      "sections": [
+        [
+          "Customer need",
+          [
+            "When a customer disputes an extra, I have nothing to show that they agreed to it."
+          ]
+        ],
+        [
+          "Expected outcome",
+          [
+            "Fewer extras are missed, and fewer are argued over. Starts only if R3 passes, T7 passes and at least 2 of 4 firms pay a deposit (T3)."
+          ]
+        ],
+        [
+          "Riskiest assumption",
+          [
+            "A text reply settles the bill as well as a signature does."
+          ]
+        ],
+        [
+          "Evidence (strong from 2 of 5 interviews)",
+          [
+            "\"I rang the customer and she said nobody told her it was extra.\" (S1-Q013)",
+            "\"She said [PERSON_7] told her it was included.\" (S3-Q006)",
+            "\"I had nothing in writing so we split it.\" (S3-Q007)",
+            "\"I wrote off £410.\" (S3-Q008)"
+          ]
+        ]
+      ],
+      "number": 9,
+      "markdown": "**Customer need**\n- When a customer disputes an extra, I have nothing to show that they agreed to it.\n\n**Expected outcome**\n- Fewer extras are missed, and fewer are argued over. Starts only if R3 passes, T7 passes and at least 2 of 4 firms pay a deposit (T3).\n\n**Riskiest assumption**\n- A text reply settles the bill as well as a signature does.\n\n**Evidence (strong from 2 of 5 interviews)**\n- \"I rang the customer and she said nobody told her it was extra.\" (S1-Q013)\n- \"She said [PERSON_7] told her it was included.\" (S3-Q006)\n- \"I had nothing in writing so we split it.\" (S3-Q007)\n- \"I wrote off £410.\" (S3-Q008)\n\nRef: R4"
+    },
+    {
+      "key": "R4-T",
+      "kind": "test",
+      "parent": "R4",
+      "horizon": "next",
+      "title": "Test first: alternate text replies and signatures at two firms",
+      "labels": [
+        "next",
+        "op2",
+        "evidence-medium",
+        "discovery"
+      ],
+      "effort": "S",
+      "evidence": [
+        "S1-Q013",
+        "S3-Q006",
+        "S3-Q007",
+        "S3-Q008"
+      ],
+      "sections": [
+        [
+          "Assumption",
+          [
+            "A text reply settles the bill as well as a signature does."
+          ]
+        ],
+        [
+          "Test",
+          [
+            "At 2 firms, alternate: a text reply for one extra, a signed sheet for the next, 10 extras each. Compare how many of each were argued over."
+          ]
+        ],
+        [
+          "Pass",
+          [
+            "Texted extras lead to at most 1 more argument than signed ones."
+          ]
+        ],
+        [
+          "Stop if",
+          [
+            "Texted extras lead to 3 or more extra arguments."
+          ]
+        ],
+        [
+          "Done when",
+          [
+            "The result is written on this ticket",
+            "The epic is marked go or stop"
+          ]
+        ]
+      ],
+      "number": 10,
+      "markdown": "**Assumption**\n- A text reply settles the bill as well as a signature does.\n\n**Test**\n- At 2 firms, alternate: a text reply for one extra, a signed sheet for the next, 10 extras each. Compare how many of each were argued over.\n\n**Pass**\n- Texted extras lead to at most 1 more argument than signed ones.\n\n**Stop if**\n- Texted extras lead to 3 or more extra arguments.\n\n**Done when**\n- The result is written on this ticket\n- The epic is marked go or stop\n\nRef: R4-T"
+    },
+    {
+      "key": "R5",
+      "kind": "epic",
+      "parent": null,
+      "horizon": "later",
+      "title": "Find out what a cancelled or rained-off day costs small firms",
+      "labels": [
+        "later",
+        "op4",
+        "evidence-low"
+      ],
+      "effort": "S",
+      "evidence": [
+        "S3-Q016",
+        "S3-Q017",
+        "S4-Q006"
+      ],
+      "sections": [
+        [
+          "Customer need",
+          [
+            "When a job moves on the day, I lose hours rearranging everyone."
+          ]
+        ],
+        [
+          "Expected outcome",
+          [
+            "We can say whether this hurts firms with 2 to 10 staff, or only larger ones."
+          ]
+        ],
+        [
+          "Riskiest assumption",
+          [
+            "Firms in the target segment lose hours to this, not two phone calls."
+          ]
+        ],
+        [
+          "Evidence (strong from 2 of 5 interviews)",
+          [
+            "\"The worktop was late, so I rang four customers to shuffle the week.\" (S3-Q016)",
+            "\"That took my whole morning.\" (S3-Q017)",
+            "\"I spent two hours on the phone moving jobs about, and I still paid nine men to sit in a van.\" (S4-Q006)"
+          ]
+        ]
+      ],
+      "number": 11,
+      "markdown": "**Customer need**\n- When a job moves on the day, I lose hours rearranging everyone.\n\n**Expected outcome**\n- We can say whether this hurts firms with 2 to 10 staff, or only larger ones.\n\n**Riskiest assumption**\n- Firms in the target segment lose hours to this, not two phone calls.\n\n**Evidence (strong from 2 of 5 interviews)**\n- \"The worktop was late, so I rang four customers to shuffle the week.\" (S3-Q016)\n- \"That took my whole morning.\" (S3-Q017)\n- \"I spent two hours on the phone moving jobs about, and I still paid nine men to sit in a van.\" (S4-Q006)\n\nRef: R5"
+    },
+    {
+      "key": "R5-T",
+      "kind": "test",
+      "parent": "R5",
+      "horizon": "later",
+      "title": "Test first: ask five firms about their last cancelled job",
+      "labels": [
+        "later",
+        "op4",
+        "evidence-low",
+        "discovery"
+      ],
+      "effort": "S",
+      "evidence": [
+        "S3-Q016",
+        "S3-Q017",
+        "S4-Q006"
+      ],
+      "sections": [
+        [
+          "Assumption",
+          [
+            "Same-day changes cost target firms real time."
+          ]
+        ],
+        [
+          "Test",
+          [
+            "In the next round, ask 5 firms with 2 to 10 staff to walk through the last job that moved on the day."
+          ]
+        ],
+        [
+          "Pass",
+          [
+            "At least 3 of 5 lost over an hour."
+          ]
+        ],
+        [
+          "Stop if",
+          [
+            "0 or 1 of 5 lost over an hour."
+          ]
+        ],
+        [
+          "Done when",
+          [
+            "The result is written on this ticket",
+            "The epic is marked go or stop"
+          ]
+        ]
+      ],
+      "number": 12,
+      "markdown": "**Assumption**\n- Same-day changes cost target firms real time.\n\n**Test**\n- In the next round, ask 5 firms with 2 to 10 staff to walk through the last job that moved on the day.\n\n**Pass**\n- At least 3 of 5 lost over an hour.\n\n**Stop if**\n- 0 or 1 of 5 lost over an hour.\n\n**Done when**\n- The result is written on this ticket\n- The epic is marked go or stop\n\nRef: R5-T"
+    }
+  ],
+  "not_building": [
+    {
+      "title": "AI scheduling assistant",
+      "reason": "All 5 praised it when we showed it to them. The behaviour points the other way: planning takes S1 twenty minutes, S2 does it in his head, and S5 paid £290 for a scheduling app that was dropped after three weeks.",
+      "evidence": [
+        "S1-Q002",
+        "S1-Q024",
+        "S2-Q014",
+        "S2-Q017",
+        "S3-Q019",
+        "S4-Q008",
+        "S5-Q003",
+        "S5-Q007",
+        "S5-Q008"
+      ],
+      "revisit_if": "2 or more target firms describe a recent week where planning cost them money or a customer."
+    },
+    {
+      "title": "A form or checklist for crews to fill in on site",
+      "reason": "It has been tried on paper and in software and was not used.",
+      "evidence": [
+        "S1-Q021",
+        "S2-Q012",
+        "S2-Q013",
+        "S3-Q012"
+      ],
+      "revisit_if": "The R3 trial shows crews send extras but owners cannot price them from a message."
+    },
+    {
+      "title": "Job map",
+      "reason": "Asked for once. When we asked when she last needed it, she said she had not.",
+      "evidence": [
+        "S5-Q015",
+        "S5-Q019",
+        "S5-Q020"
+      ],
+      "revisit_if": "A firm describes a day that went wrong because of travel."
+    },
+    {
+      "title": "Dark mode, colour coding, team chat and customer portal",
+      "reason": "Requests with no story behind them, given in answer to 'what features do you want'.",
+      "evidence": [
+        "S1-Q029",
+        "S1-Q030",
+        "S5-Q017",
+        "S5-Q018"
+      ],
+      "revisit_if": "The same need comes up in a story about something that happened."
+    }
+  ]
+}

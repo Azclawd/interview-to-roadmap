@@ -1,0 +1,42 @@
+{
+  "product": {
+    "name": "Crewbook (fictional)",
+    "description": "Job management for small UK trades firms",
+    "stage": "beta"
+  },
+  "decision": "What the team builds in the first quarter of 2027, and whether the AI scheduling assistant is it",
+  "outcome": {
+    "metric": "Extra work agreed on site that reaches the invoice",
+    "baseline": "unknown, no firm tracks it today",
+    "target": "every extra recorded before the crew leaves site"
+  },
+  "segment": "Owner-run trades firms with 2 to 10 staff",
+  "evidence_held": ["interviews"],
+  "interviews": {
+    "count": 5,
+    "source": "beta waitlist",
+    "format": "four transcripts, one set of notes"
+  },
+  "privacy": {
+    "redact_names": true,
+    "redact_companies": true,
+    "quotes_in_backlog": "verbatim",
+    "consent": "confirmed for internal use",
+    "names_to_redact": ["Kieran", "Joel", "Gareth Pell"]
+  },
+  "capacity": {
+    "team": "2 engineers, 1 designer",
+    "timeframe": "12 weeks"
+  },
+  "beliefs": [
+    "Planning the week is the biggest pain for small trades firms.",
+    "Customers will pay for an AI scheduling assistant.",
+    "Crews will use an app on site if it saves the owner time.",
+    "Bigger firms have the same problems as small ones.",
+    "Owners choose software on price."
+  ],
+  "backlog": {
+    "tool": "Jira",
+    "item_types": "epic-story"
+  }
+}

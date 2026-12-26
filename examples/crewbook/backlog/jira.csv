@@ -1,0 +1,197 @@
+Work item ID,Work type,Parent,Summary,Description,Priority,Labels,Labels,Labels,Labels,Labels
+1,Epic,,Count a month of real extras at two firms,"*Customer need*
+* I find out about extra work too late to charge for it.
+
+*Expected outcome*
+* We have a minimum count of missed extras to compare against later.
+
+*Riskiest assumption*
+* The losses are regular, and not just the one job each owner remembers.
+
+*Evidence (strong from 4 of 5 interviews)*
+* ""I found four jobs where we fitted things we never charged for."" (S1-Q017)
+* ""I found the photo two weeks after I invoiced and the customer refused to pay."" (S2-Q007)
+* ""I wrote off £410."" (S3-Q008)
+* ""We did it, and I forgot to put it on the bill."" (S5-Q010)
+
+Ref: R1",High,now,op1,evidence-high,,
+2,Task,1,Test first: count missed extras in October's records,"*Assumption*
+* Missed extras happen every month.
+
+*Test*
+* Ask S2 and S3 for one month's job list, invoices, chat and signed sheets. For jobs with no extra recorded, call the crew or the customer. List every extra, its price, and whether it was paid.
+
+*Pass*
+* At least 4 extras were not paid for across the two firms.
+
+*Stop if*
+* 0 or 1 extras were not paid for. Treat this as a reason to check again in R3, not as proof the problem is small.
+
+*Done when*
+* The result is written on this ticket
+* The epic is marked go or stop
+
+Ref: R1-T",High,now,op1,evidence-high,discovery,
+3,Epic,,Ask about extras before an invoice is sent,"*Customer need*
+* I find out about extra work too late to charge for it.
+
+*Expected outcome*
+* Extras the owner already knows about reach the invoice. If T9 fails, the engineers support R1 and R3. They do not start R4 early.
+
+*Riskiest assumption*
+* Owners often know about the extra and forget it, as S5 did. This cannot catch one that nobody mentioned, as happened to S1.
+
+*Evidence (strong from 2 of 5 interviews)*
+* ""I found the photo two weeks after I invoiced and the customer refused to pay."" (S2-Q007)
+* ""We did it, and I forgot to put it on the bill."" (S5-Q010)
+* ""I wrote off £600 because it felt too late to ask."" (S5-Q012)
+
+Ref: R2",High,now,op1,evidence-high,,
+4,Task,3,Test first: replay 6 missed jobs,"*Assumption*
+* The owner already knew about the extra before the invoice went out.
+
+*Test*
+* In the first week, take the 4 jobs S1 found, S2's shower valve and S5's patio. Count a catch only if the owner knew about the extra before the invoice was sent. List jobs where only a photo existed separately.
+
+*Pass*
+* At least 4 of 6 would have been caught.
+
+*Stop if*
+* 0 or 1 of 6 would have been caught.
+
+*Done when*
+* The result is written on this ticket
+* The epic is marked go or stop
+
+Ref: R2-T",High,now,op1,evidence-high,discovery,
+5,Story,3,Ask what was added on the day,"*Story*
+* As an owner, I want to be asked what was added on the day before I send an invoice, so that I remember an extra while I can still charge for it.
+
+*Acceptance criteria*
+* Given an invoice is ready, when I press send, then I am asked ""Was anything added on the day?""
+* Given I answer no, when I continue, then the invoice sends and my answer is saved
+* Given I skip the question, when I press send again, then the invoice sends
+
+*Blocked by*
+* R2-T. Do not start until that test passes.
+
+*Evidence (strong from 2 of 5 interviews)*
+* ""We did it, and I forgot to put it on the bill."" (S5-Q010)
+* ""I found the photo two weeks after I invoiced and the customer refused to pay."" (S2-Q007)
+
+Ref: R2-S1",High,now,op1,evidence-high,delivery,blocked-by-test
+6,Story,3,Price a missed extra and add it to the invoice,"*Story*
+* As an owner, I want to add an extra and its price without leaving the invoice, so that the work gets paid for.
+
+*Acceptance criteria*
+* Given I answer yes, when I enter a description and price, then it appears as a line on the invoice
+* I can mark an extra as free, with a reason
+* Each added extra is counted, so we can measure how many were caught
+
+*Blocked by*
+* R2-T. Do not start until that test passes.
+
+*Evidence (strong from 1 of 5 interviews)*
+* ""We did it, and I forgot to put it on the bill."" (S5-Q010)
+* ""I wrote off £600 because it felt too late to ask."" (S5-Q012)
+
+Ref: R2-S2",High,now,op1,evidence-high,delivery,blocked-by-test
+7,Epic,,Five-week trial: crews text extras to a real person,"*Customer need*
+* What I ask my crew to write down on site does not get written down.
+
+*Expected outcome*
+* We know whether crews send extras when the owner is not there, before any capture software is built.
+
+*Riskiest assumption*
+* Crews will keep sending extras after the novelty wears off. S1's form lasted two weeks, S5's app three weeks and S2's about a month.
+
+*Evidence (strong from 4 of 5 interviews)*
+* ""Two weeks it lasted."" (S1-Q020)
+* ""We used it for about a month and I cancelled it."" (S2-Q012)
+* ""I checked last month and they used it on six jobs out of fourteen."" (S3-Q012)
+* ""The other times they said the customer was in a rush, or the book was in the van."" (S3-Q014)
+* ""We stopped using it after three weeks because the lads didn't open it."" (S5-Q008)
+
+Ref: R3",High,now,op3,evidence-medium,,
+8,Task,7,Test first: five-week trial with the owner off site,"*Assumption*
+* Crews will send extras without being chased.
+
+*Test*
+* For five weeks, 3 crews text extras to a phone number while the owner is off site. A team member logs each one, texts the customer the price and asks for a yes. Each week, compare what was sent with receipts and a call to the customers.
+
+*Pass*
+* In weeks 4 and 5, at least 2 of 3 crews send 3 out of every 4 extras we can find.
+
+*Stop if*
+* In weeks 4 and 5, 2 or more of the 3 crews send fewer than 1 in 4.
+
+*Done when*
+* The result is written on this ticket
+* The epic is marked go or stop
+
+Ref: R3-T",High,now,op3,evidence-medium,discovery,
+9,Epic,,Record an extra on site with the customer's yes,"*Customer need*
+* When a customer disputes an extra, I have nothing to show that they agreed to it.
+
+*Expected outcome*
+* Fewer extras are missed, and fewer are argued over. Starts only if R3 passes, T7 passes and at least 2 of 4 firms pay a deposit (T3).
+
+*Riskiest assumption*
+* A text reply settles the bill as well as a signature does.
+
+*Evidence (strong from 2 of 5 interviews)*
+* ""I rang the customer and she said nobody told her it was extra."" (S1-Q013)
+* ""She said [PERSON_7] told her it was included."" (S3-Q006)
+* ""I had nothing in writing so we split it."" (S3-Q007)
+* ""I wrote off £410."" (S3-Q008)
+
+Ref: R4",Medium,next,op2,evidence-medium,,
+10,Task,9,Test first: alternate text replies and signatures at two firms,"*Assumption*
+* A text reply settles the bill as well as a signature does.
+
+*Test*
+* At 2 firms, alternate: a text reply for one extra, a signed sheet for the next, 10 extras each. Compare how many of each were argued over.
+
+*Pass*
+* Texted extras lead to at most 1 more argument than signed ones.
+
+*Stop if*
+* Texted extras lead to 3 or more extra arguments.
+
+*Done when*
+* The result is written on this ticket
+* The epic is marked go or stop
+
+Ref: R4-T",Medium,next,op2,evidence-medium,discovery,
+11,Epic,,Find out what a cancelled or rained-off day costs small firms,"*Customer need*
+* When a job moves on the day, I lose hours rearranging everyone.
+
+*Expected outcome*
+* We can say whether this hurts firms with 2 to 10 staff, or only larger ones.
+
+*Riskiest assumption*
+* Firms in the target segment lose hours to this, not two phone calls.
+
+*Evidence (strong from 2 of 5 interviews)*
+* ""The worktop was late, so I rang four customers to shuffle the week."" (S3-Q016)
+* ""That took my whole morning."" (S3-Q017)
+* ""I spent two hours on the phone moving jobs about, and I still paid nine men to sit in a van."" (S4-Q006)
+
+Ref: R5",Low,later,op4,evidence-low,,
+12,Task,11,Test first: ask five firms about their last cancelled job,"*Assumption*
+* Same-day changes cost target firms real time.
+
+*Test*
+* In the next round, ask 5 firms with 2 to 10 staff to walk through the last job that moved on the day.
+
+*Pass*
+* At least 3 of 5 lost over an hour.
+
+*Stop if*
+* 0 or 1 of 5 lost over an hour.
+
+*Done when*
+* The result is written on this ticket
+* The epic is marked go or stop
+
+Ref: R5-T",Low,later,op4,evidence-low,discovery,

@@ -1,0 +1,13 @@
+{
+  "name": "interview-to-roadmap",
+  "version": "1.0.0",
+  "description": "Turn customer interviews into a roadmap you can check and a backlog you can import. No quote, no claim.",
+  "author": {
+    "name": "Azclawd",
+    "url": "https://github.com/Azclawd"
+  },
+  "homepage": "https://github.com/Azclawd/interview-to-roadmap",
+  "repository": "https://github.com/Azclawd/interview-to-roadmap",
+  "license": "MIT",
+  "keywords": ["user-research", "product-management", "roadmap", "backlog", "jira", "trello", "jobs-to-be-done", "mom-test"]
+}

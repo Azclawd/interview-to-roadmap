@@ -1,0 +1,6 @@
+Title: FICTIONAL test data
+Participant: Jo
+Segment: Dog groomers
+
+Interviewer: Tell me about the last no-show.
+Jo: Two people missed last Saturday and I lost £80 that morning.

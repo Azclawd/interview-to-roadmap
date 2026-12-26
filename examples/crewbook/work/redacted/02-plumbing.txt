@@ -1,0 +1,26 @@
+Title: FICTIONAL interview for the Crewbook example
+Participant: [PERSON_4]
+Company: [COMPANY_2]
+Segment: Trades firm, 2 to 10 staff
+Role: Owner
+Date: 2026-11-05
+
+[00:00:04] Interviewer: Walk me through last Sunday evening. What work did you do for the business?
+[00:00:11] [PERSON_4]: Last Sunday. Right. I sat with my phone and scrolled back through the WhatsApp group to work out what we did all week.
+[00:00:20] [PERSON_4]: Three hours. My wife was not happy.
+[00:00:26] Interviewer: What were you looking for?
+[00:00:29] [PERSON_4]: Extras. Customer says while you're here can you do the outside tap, the lads do it, they put a photo in the group if I'm lucky. If I don't find it before the invoice goes, it's gone.
+[00:00:44] Interviewer: When did one last slip through?
+[00:00:47] [PERSON_4]: October. We swapped a shower valve on a boiler service. I found the photo two weeks after I invoiced and the customer refused to pay. That was £185.
+[00:01:02] Interviewer: What have you tried to stop that?
+[00:01:05] [PERSON_4]: I pay a bookkeeper £120 a month now and half of what she does is match photos to jobs. Before that I bought one of those job management apps.
+[00:01:16] Interviewer: What happened with the app?
+[00:01:18] [PERSON_4]: The lads never opened it. We used it for about a month and I cancelled it. They've got wet hands, they're not filling in a form with nine boxes.
+[00:01:31] Interviewer: And how did you plan this week?
+[00:01:34] [PERSON_4]: In my head mostly. There's four of us. I told them on Monday morning.
+[00:01:42] Interviewer: We're thinking about an AI planner that builds the rota for you. Would you use something like that?
+[00:01:49] [PERSON_4]: Yeah, sounds amazing. I'd definitely use it. People are going to start using AI for everything.
+[00:01:57] Interviewer: Can I ask for something? Would it be all right to see the messages from one week, with names covered?
+[00:02:04] [PERSON_4]: Yeah. I'll send you the export from the group for October. And I'll introduce you to [PERSON_5], he does heating in Leeds and he's worse than me.
+[00:02:15] Interviewer: Thank you. Best email?
+[00:02:17] [PERSON_4]: [EMAIL_2], or post it to [ADDRESS_2], [POSTCODE_1].

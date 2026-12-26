@@ -1,0 +1,8 @@
+Title: FICTIONAL test data
+Participant: Ben
+Segment: Cafe owners
+
+Interviewer: Don't you think this would help regulars come back?
+Ben: Yes, it looks amazing. You guys are on to something, it's really clever.
+Interviewer: Can you see yourself using it?
+Ben: I can see myself using it every day. We'd probably switch to this.

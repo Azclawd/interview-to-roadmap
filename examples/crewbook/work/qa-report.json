@@ -1,0 +1,112 @@
+{
+  "verdict": "SHIP",
+  "stage": "all",
+  "n_interviews": 5,
+  "errors": [],
+  "warnings": [
+    {
+      "check": "W01",
+      "where": "S1-Q020",
+      "message": "upgraded by hand from context to past-behaviour: Answers 'what did you do after that': the paper form was used for two weeks, then dropped"
+    },
+    {
+      "check": "W01",
+      "where": "S1-Q021",
+      "message": "upgraded by hand from context to past-behaviour: Describes what happened to one real form"
+    },
+    {
+      "check": "W01",
+      "where": "S1-Q028",
+      "message": "upgraded by hand from context to past-behaviour: Describes Tuesday's cancellation"
+    },
+    {
+      "check": "W01",
+      "where": "S2-Q002",
+      "message": "upgraded by hand from context to spend: Time spent last Sunday, answering a question about that evening"
+    },
+    {
+      "check": "W01",
+      "where": "S3-Q003",
+      "message": "upgraded by hand from context to past-behaviour: What the fitter did on that job"
+    }
+  ],
+  "passed": [
+    {
+      "check": "E01",
+      "title": "Every quote is in its source word for word"
+    },
+    {
+      "check": "E02",
+      "title": "No personal data in the index or synthesis"
+    },
+    {
+      "check": "E03",
+      "title": "Every job statement cites quotes"
+    },
+    {
+      "check": "E04",
+      "title": "Every opportunity cites real, usable evidence"
+    },
+    {
+      "check": "E05",
+      "title": "No opportunity is a solution in disguise"
+    },
+    {
+      "check": "E06",
+      "title": "Contradicting evidence is shown"
+    },
+    {
+      "check": "E07",
+      "title": "Confidence is no higher than the evidence allows"
+    },
+    {
+      "check": "E08",
+      "title": "No percentages or vague crowds from a small sample"
+    },
+    {
+      "check": "E09",
+      "title": "Three genuinely different solutions for the target"
+    },
+    {
+      "check": "E10",
+      "title": "Four risks tested, cheapest first, with kill criteria"
+    },
+    {
+      "check": "E11",
+      "title": "Every roadmap item has a complete evidence trail"
+    },
+    {
+      "check": "E12",
+      "title": "Every roadmap item has a test before building"
+    },
+    {
+      "check": "E13",
+      "title": "Now items clear the evidence bar"
+    },
+    {
+      "check": "E14",
+      "title": "Now builds have backlog-ready stories"
+    },
+    {
+      "check": "E15",
+      "title": "The not-building list is filled in and reasoned"
+    },
+    {
+      "check": "E16",
+      "title": "Every team belief was audited"
+    },
+    {
+      "check": "E17",
+      "title": "Next-round questions pass the Mom Test"
+    },
+    {
+      "check": "E18",
+      "title": "No placeholders"
+    },
+    {
+      "check": "E19",
+      "title": "Blind adversarial pass run and answered"
+    }
+  ],
+  "fingerprint": "8d7f42e6d8e247a5"
+}

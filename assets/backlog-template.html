@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backlog export</title>
+<style>
+:root{--bg:#f6f7f8;--card:#fff;--ink:#17212b;--soft:#55626f;--line:#d9dfe4;--act:#0b5f59;--act-ink:#fff;--test:#8a4b00;--test-bg:#fff1dc;--story-bg:#e0f0ee;--warn:#8f1d1d;--warn-bg:#fdeaea}
+@media (prefers-color-scheme:dark){:root{--bg:#12181e;--card:#1b242c;--ink:#e9eef2;--soft:#a3b0bb;--line:#33404b;--act:#6fd0c5;--act-ink:#08201e;--test:#ffc67d;--test-bg:#3b2a12;--story-bg:#173a37;--warn:#ffb1b1;--warn-bg:#401c1c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1120px;margin:0 auto;padding:28px 18px 64px}
+h1{font-size:1.7rem;line-height:1.2;margin:0 0 6px;text-wrap:balance}
+h2{font-size:1.15rem;margin:34px 0 12px}
+p{margin:0 0 10px}.soft{color:var(--soft)}
+.notice{background:var(--warn-bg);color:var(--warn);border-radius:8px;padding:10px 14px;margin:14px 0}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px 14px;min-height:44px}
+button[aria-pressed=true]{border-color:var(--act);box-shadow:inset 0 0 0 1px var(--act);font-weight:600}
+button.go{background:var(--act);color:var(--act-ink);border-color:var(--act);font-weight:600}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:12px}
+.panel ol{margin:0 0 14px;padding-left:22px}.panel li{margin:4px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.note{color:var(--soft);font-size:.92rem;margin:12px 0 0}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:820px){.board{grid-template-columns:1fr}}
+.board h3{font-size:1rem;margin:0 0 8px}
+.epic{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+.epic>strong{display:block;line-height:1.35}
+details{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}
+summary{cursor:pointer;line-height:1.4;padding:4px 0}
+.kind{font-size:.8rem;font-weight:600;border-radius:5px;padding:1px 7px;margin-right:6px}
+.test{background:var(--test-bg);color:var(--test)}.story{background:var(--story-bg)}
+details h4{margin:10px 0 2px;font-size:.9rem}details ul{margin:0;padding-left:18px;font-size:.93rem;overflow-wrap:anywhere}
+.kills li{margin:6px 0}
+#said{margin:10px 0 0;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1 id="title"></h1>
+<p class="soft" id="sub"></p>
+<div id="notice"></div>
+<h2>1. Where does your backlog live?</h2>
+<div class="tools" id="tools"></div>
+<div class="panel" id="panel"></div>
+<h2>2. What you are importing</h2>
+<div class="board" id="board"></div>
+<h2>Not building</h2>
+<ul class="kills" id="kills"></ul>
+</main>
+<script>
+const DATA = /*DATA*/null;
+const $ = id => document.getElementById(id);
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+const names = h => DATA.items.filter(i => i.horizon === h && i.kind !== 'epic').map(i => i.title).join('\n');
+const TOOLS = {
+  'Jira': {files: ['jira.csv'], steps: ['Download the file.', 'As a Jira admin, open Settings, System, External System Import, CSV, and choose it.', 'Map each column to the field with the same name, including Work item ID and Parent. Start the import.'],
+    note: 'Not an admin? Use the second file from Create work item, Import work items. Jira cannot link epics that way, so each ticket names its epic in a label and in its description.', extra: ['jira-without-admin.csv']},
+  'Trello': {copy: ['now', 'next', 'later'], files: ['trello.csv'], steps: ['Make three lists: Now, Next and Later.', 'Copy a list below, click Add a card in that list, and paste.', 'Trello offers one card per line. Accept it.'],
+    note: 'Pasting brings titles only. For descriptions and labels, load the CSV with a CSV import Power-Up, or ask Claude to push the backlog to your board.'},
+  'Linear': {files: ['linear.csv'], steps: ['Download the file.', 'In a terminal, run: npx @linear/import', 'Choose Linear (CSV export) and pick the file and your team.'],
+    note: 'Linear has no CSV upload in the app. Ask a developer to run this once, or connect Linear to Claude and ask it to create the issues.'},
+  'Azure DevOps': {files: ['azure-devops.csv'], steps: ['Download the file.', 'Open Boards, Queries, Import work items, and choose it.', 'Check the preview and select Save items.'],
+    note: 'Work item types match your chosen process template. If yours differs, re-export with the --azure-process option.'},
+  'Asana': {files: ['asana.csv'], steps: ['Download the file.', 'Create a project and choose Import spreadsheet.', 'Check that Parent Task and Section are mapped, then finish.'], note: ''},
+  'GitLab': {files: ['gitlab.csv'], steps: ['Download the file.', 'Open Issues, then the menu, then Import CSV.', 'Choose the file. GitLab emails you when it is done.'], note: ''},
+  'Notion, ClickUp, monday': {files: ['any-tool.csv'], steps: ['Download the file.', 'Use the tool’s CSV or spreadsheet import.', 'Group the result by Horizon, and use Epic to see what belongs together.'], note: 'The same file opens in Excel and Google Sheets.'}
+};
+function say(text) { $('said').textContent = text; }
+function download(name) {
+  const url = URL.createObjectURL(new Blob([DATA.files[name]], {type: 'text/csv;charset=utf-8'}));
+  const a = el('a'); a.href = url; a.download = name; document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 5000); say(name + ' downloaded.');
+}
+async function copy(text, label) {
+  try { await navigator.clipboard.writeText(text); }
+  catch (e) { const t = el('textarea', text); document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); }
+  say(label + ' copied.');
+}
+function pick(name) {
+  const t = TOOLS[name], p = $('panel'); p.replaceChildren();
+  [...$('tools').children].forEach(b => b.setAttribute('aria-pressed', b.textContent === name));
+  const ol = el('ol'); t.steps.forEach(s => ol.append(el('li', s))); p.append(ol);
+  const row = el('div', '', 'row');
+  (t.copy || []).forEach(h => { const label = h[0].toUpperCase() + h.slice(1), b = el('button', 'Copy ' + label, 'go'); b.onclick = () => copy(names(h), label + ' list'); if (names(h)) row.append(b); });
+  t.files.forEach(f => { const b = el('button', 'Download ' + f, t.copy ? '' : 'go'); b.onclick = () => download(f); row.append(b); });
+  (t.extra || []).forEach(f => { const b = el('button', 'Download ' + f); b.onclick = () => download(f); row.append(b); });
+  p.append(row); if (t.note) p.append(el('p', t.note, 'note'));
+  const said = el('p', '', ''); said.id = 'said'; said.setAttribute('role', 'status'); p.append(said);
+}
+document.title = DATA.project + ' backlog';
+$('title').textContent = DATA.project + ' backlog';
+const count = k => DATA.items.filter(i => i.kind === k).length;
+$('sub').textContent = `QA verdict: ${DATA.verdict}. ${count('epic')} epics, ${count('test')} tests, ${count('story')} stories, from ${DATA.n} interviews.`;
+if (DATA.fictional) $('sub').textContent += ' Fictional example data.';
+if (DATA.verdict === 'DRAFT') $('notice').append(el('p', 'These tickets come from a roadmap that did not pass the evidence check. Every title is marked. Do not commit a team to them.', 'notice'));
+Object.keys(TOOLS).forEach(n => { const b = el('button', n); b.onclick = () => pick(n); $('tools').append(b); });
+['now', 'next', 'later'].forEach(h => {
+  const col = el('section'); col.append(el('h3', h[0].toUpperCase() + h.slice(1)));
+  DATA.items.filter(i => i.horizon === h && i.kind === 'epic').forEach(epic => {
+    const box = el('div', '', 'epic'); box.append(el('strong', epic.title));
+    box.append(el('span', `Effort ${epic.effort}. Evidence: ${epic.evidence.length} quotes.`, 'soft'));
+    [epic, ...DATA.items.filter(i => i.parent === epic.key)].forEach(i => {
+      const d = el('details'), s = el('summary');
+      if (i.kind !== 'epic') s.append(el('span', i.kind === 'test' ? 'Test' : 'Story', 'kind ' + i.kind));
+      s.append(i.kind === 'epic' ? 'Why this is here' : i.title.replace(/^Test first: /, '')); d.append(s);
+      i.sections.forEach(([head, rows]) => { d.append(el('h4', head)); const u = el('ul'); rows.forEach(r => u.append(el('li', r))); d.append(u); });
+      box.append(d);
+    });
+    col.append(box);
+  });
+  $('board').append(col);
+});
+DATA.not_building.forEach(k => { const li = el('li'); li.append(el('strong', k.title + '. '), k.reason); $('kills').append(li); });
+pick('Jira');
+</script>
+</body>
+</html>

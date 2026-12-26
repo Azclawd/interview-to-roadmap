@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Personal data and push records never belong in git
+pii-map.private.json
+pushed.json
+# Your own research. The example is the exception.
+/transcripts/
+/work/
+/reports/
+/backlog/
+/.interview-to-roadmap/
+# Full-size films are not stored in the repo
+demo/*.mp4

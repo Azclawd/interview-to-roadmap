@@ -1,0 +1,10 @@
+Title: FICTIONAL test data
+Participant: Ana
+Segment: Cafe owners
+
+Interviewer: Here is the loyalty app. What do you think?
+Ana: I love it! This is a brilliant idea.
+Interviewer: Would you use it?
+Ana: I'd definitely use it. Everyone would sign up.
+Interviewer: How much would you pay?
+Ana: I'd easily pay £30 a month for this.

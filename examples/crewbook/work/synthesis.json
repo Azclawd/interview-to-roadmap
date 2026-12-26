@@ -1,0 +1,693 @@
+{
+  "meta": {
+    "project": "Crewbook",
+    "fictional": true,
+    "date": "2026-12-26",
+    "decision": "What the team builds in the first quarter of 2027, and whether the AI scheduling assistant is it",
+    "outcome": {
+      "metric": "Extra work agreed on site that is invoiced and paid",
+      "baseline": "unknown",
+      "target": "set after R1 gives a minimum count"
+    }
+  },
+  "jobs": [
+    {
+      "id": "J1",
+      "segment": "Trades firm, 2 to 10 staff",
+      "struggling_moment": {
+        "text": "A customer asks for one more thing while the crew is on site. The crew does it, and the owner hears about it after the invoice has gone.",
+        "quotes": [
+          "S1-Q008",
+          "S1-Q011",
+          "S1-Q012",
+          "S2-Q007",
+          "S5-Q010"
+        ]
+      },
+      "workaround": {
+        "text": "Owners rebuild the week afterwards from bank statements, chat photos and sticky notes, or pay someone to do it.",
+        "quotes": [
+          "S1-Q016",
+          "S2-Q001",
+          "S2-Q009",
+          "S5-Q014"
+        ]
+      },
+      "functional": {
+        "text": "When my crew agrees extra work on site, help me know about it before I invoice, so I get paid for what we did.",
+        "quotes": [
+          "S1-Q014",
+          "S2-Q008",
+          "S5-Q012"
+        ]
+      },
+      "emotional": {
+        "text": "Get paid without feeling that I am accusing my own team or pestering a customer.",
+        "quotes": [
+          "S3-Q015",
+          "S5-Q012"
+        ]
+      },
+      "social": {
+        "not_evidenced": "Nobody described how unpaid extras make them look to others. Ask about it in the next round."
+      },
+      "hire": [
+        {
+          "text": "They buy help when the loss is money they can see.",
+          "quotes": [
+            "S2-Q009",
+            "S3-Q009"
+          ]
+        }
+      ],
+      "fire": [
+        {
+          "text": "They drop a tool when the crew does not use it on site.",
+          "quotes": [
+            "S1-Q020",
+            "S2-Q012",
+            "S5-Q008"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "J2",
+      "segment": "Trades firm, 11 to 25 staff",
+      "struggling_moment": {
+        "text": "Rain stops outdoor work and three crews are already at the yard.",
+        "quotes": [
+          "S4-Q005"
+        ]
+      },
+      "workaround": {
+        "text": "The director keeps his own list of indoor jobs and phones round.",
+        "quotes": [
+          "S4-Q006",
+          "S4-Q007"
+        ]
+      },
+      "functional": {
+        "text": "When the weather stops a job, help me find paid work for the crew that morning.",
+        "quotes": [
+          "S4-Q006"
+        ]
+      },
+      "emotional": {
+        "not_evidenced": "The notes describe events and costs, not how he felt."
+      },
+      "social": {
+        "not_evidenced": "Not raised in this interview."
+      },
+      "hire": [
+        {
+          "text": "He relies on a process when a large loss has proved the need.",
+          "quotes": [
+            "S4-Q003"
+          ]
+        }
+      ],
+      "fire": []
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "OP1",
+      "statement": "I find out about extra work too late to charge for it.",
+      "segment": "Trades firm, 2 to 10 staff",
+      "supporting": [
+        "S1-Q011",
+        "S1-Q012",
+        "S1-Q014",
+        "S1-Q017",
+        "S2-Q007",
+        "S2-Q008",
+        "S3-Q008",
+        "S5-Q010",
+        "S5-Q012"
+      ],
+      "contradicting": [
+        "S4-Q002",
+        "S4-Q004"
+      ],
+      "contradiction_note": "S4 has 18 staff and stops work until the customer signs. That is one firm outside the target segment, so it may show a fix rather than disprove the need.",
+      "severity": "high",
+      "severity_reason": "All 4 firms in the target segment lost money on a named job: £340, £185, £410 and £600.",
+      "confidence": "high",
+      "translated_from": [
+        {
+          "request": "An invoice button",
+          "quotes": [
+            "S5-Q018"
+          ],
+          "job": "Bill for everything we did, including what was added on the day."
+        }
+      ],
+      "kano": "basic",
+      "kano_basis": "Provisional. Every loss is described as a failure, never as a nice extra. Not tested with Kano questions."
+    },
+    {
+      "id": "OP2",
+      "statement": "When a customer disputes an extra, I have nothing to show that they agreed to it.",
+      "segment": "Trades firm, 2 to 10 staff",
+      "supporting": [
+        "S1-Q013",
+        "S3-Q005",
+        "S3-Q006",
+        "S3-Q007",
+        "S3-Q008"
+      ],
+      "contradicting": [],
+      "contradiction_note": "Looked for a customer who disputed an extra despite written proof and found none. S3 and S4 both say a signature ends the argument (S3-Q011, S4-Q002).",
+      "severity": "medium",
+      "severity_reason": "S3 wrote off £410. S1's customer said nobody had told her, but S1 does not say whether proof would have changed it.",
+      "confidence": "medium",
+      "translated_from": [],
+      "kano": "performance",
+      "kano_basis": "Provisional. More proof appears to mean fewer arguments, from S3 and S4 only."
+    },
+    {
+      "id": "OP3",
+      "statement": "What I ask my crew to write down on site does not get written down.",
+      "segment": "Trades firm, 2 to 10 staff",
+      "supporting": [
+        "S1-Q020",
+        "S1-Q021",
+        "S2-Q011",
+        "S2-Q012",
+        "S3-Q012",
+        "S3-Q014",
+        "S5-Q008"
+      ],
+      "contradicting": [
+        "S4-Q002",
+        "S5-Q014"
+      ],
+      "contradiction_note": "S4's crews do get signatures, and S5's crew did ring her twice last week. A rule with a person behind it, or a phone call, may work where a form does not.",
+      "severity": "high",
+      "severity_reason": "Each of the 4 target firms tried something the crew did not keep up, so it can sink any answer to OP1 as well.",
+      "confidence": "medium",
+      "translated_from": [],
+      "kano": "basic",
+      "kano_basis": "Provisional. Two firms cancelled paid software over it."
+    },
+    {
+      "id": "OP4",
+      "statement": "When a job moves on the day, I lose hours rearranging everyone.",
+      "segment": "Mixed: one firm in the target segment, one larger",
+      "supporting": [
+        "S3-Q016",
+        "S3-Q017",
+        "S4-Q005",
+        "S4-Q006"
+      ],
+      "contradicting": [
+        "S1-Q027",
+        "S1-Q028"
+      ],
+      "contradiction_note": "S1 dealt with a same-day cancellation in two calls. Only S3 shows this need inside the target segment.",
+      "severity": "medium",
+      "severity_reason": "S3 lost a morning. S4 lost two hours and paid nine men to sit in a van.",
+      "confidence": "low",
+      "translated_from": [
+        {
+          "request": "Weather in the app",
+          "quotes": [
+            "S5-Q016"
+          ],
+          "job": "Know early that a job will not happen. S5 gave no example of it."
+        }
+      ],
+      "kano": "unknown",
+      "kano_basis": "Two firms, very different sizes. Not enough to say."
+    }
+  ],
+  "tree": {
+    "target": "OP1",
+    "target_reason": "It is the only need where all 4 target firms lost money on a job they could name, and it moves the outcome directly.",
+    "solutions": [
+      {
+        "id": "SOL1",
+        "title": "Send the extra as a message",
+        "mechanism": "catch it on site, through a habit crews already have",
+        "how": "The crew sends a photo or voice note to a number. Unlike a WhatsApp group, it is tied to a job, the owner is alerted the same day, and it stays open until priced.",
+        "tests": [
+          {
+            "id": "T1",
+            "risk": "desirability",
+            "cost_days": 1,
+            "short": "count extras already posted in one firm's chat",
+            "assumption": "Crews already mention extras in chat on the day.",
+            "test": "Read the October chat export S2 offered. List the extras and mark which were posted the same day.",
+            "pass": "At least 6 of the first 10 extras were posted the same day.",
+            "kill": "Fewer than 3 of the first 10 were posted the same day."
+          },
+          {
+            "id": "T2",
+            "risk": "feasibility",
+            "cost_days": 2,
+            "short": "match 20 real messages to the right job",
+            "assumption": "A message holds enough to match it to a job.",
+            "test": "Take 20 messages from the same export and match each to a job by hand, using only the message, sender and time.",
+            "pass": "At least 16 of 20 matched.",
+            "kill": "Fewer than 10 of 20 matched."
+          },
+          {
+            "id": "T3",
+            "risk": "viability",
+            "cost_days": 2,
+            "short": "ask for a paid pilot",
+            "assumption": "Owners will pay for this alone.",
+            "test": "Ask S1, S2, S3 and S5 for a £30 deposit on a four-week pilot.",
+            "pass": "At least 2 of 4 pay.",
+            "kill": "0 of 4 pay."
+          },
+          {
+            "id": "T4",
+            "risk": "usability",
+            "cost_days": 8,
+            "short": "five-week trial with the owner off site",
+            "assumption": "Crews will send extras without being chased.",
+            "test": "For five weeks, 3 crews text extras to a phone number while the owner is off site. A team member logs each one, texts the customer the price and asks for a yes. Each week, compare what was sent with receipts and a call to the customers.",
+            "pass": "In weeks 4 and 5, at least 2 of 3 crews send 3 out of every 4 extras we can find.",
+            "kill": "In weeks 4 and 5, 2 or more of the 3 crews send fewer than 1 in 4."
+          }
+        ]
+      },
+      {
+        "id": "SOL2",
+        "title": "Get the customer to approve by text",
+        "mechanism": "the customer confirms before the work starts",
+        "how": "The crew enters a price. The customer gets a text and replies yes. The reply is the proof.",
+        "tests": [
+          {
+            "id": "T5",
+            "risk": "desirability",
+            "cost_days": 1,
+            "short": "read ten signed duplicate sheets",
+            "assumption": "Customers will confirm on the spot when asked.",
+            "test": "Read the ten duplicate sheets S3 offered. For each unsigned one, ask her what stopped it.",
+            "pass": "The customer refused on 2 or fewer of the unsigned sheets.",
+            "kill": "The customer refused on 5 or more of the 10."
+          },
+          {
+            "id": "T6",
+            "risk": "feasibility",
+            "cost_days": 1,
+            "short": "check phone numbers on file",
+            "assumption": "Firms hold a mobile number for the person on site.",
+            "test": "Ask 3 firms to check their last 10 jobs for a mobile number.",
+            "pass": "At least 24 of 30 jobs have one.",
+            "kill": "Fewer than 15 of 30 have one."
+          },
+          {
+            "id": "T7",
+            "risk": "viability",
+            "cost_days": 3,
+            "short": "alternate text replies and signatures at two firms",
+            "assumption": "A text reply settles the bill as well as a signature does.",
+            "test": "At 2 firms, alternate: a text reply for one extra, a signed sheet for the next, 10 extras each. Compare how many of each were argued over.",
+            "pass": "Texted extras lead to at most 1 more argument than signed ones.",
+            "kill": "Texted extras lead to 3 or more extra arguments."
+          },
+          {
+            "id": "T8",
+            "risk": "usability",
+            "cost_days": 3,
+            "short": "time a fitter doing it on site",
+            "assumption": "A fitter can price an extra in front of the customer.",
+            "test": "Watch 3 fitters price and text an extra using a paper mock-up.",
+            "pass": "At least 2 of 3 finish in under 2 minutes.",
+            "kill": "0 of 3 finish in under 2 minutes."
+          }
+        ]
+      },
+      {
+        "id": "SOL3",
+        "title": "Ask about extras before the invoice goes",
+        "mechanism": "catch it at the desk, with nothing asked of the crew",
+        "how": "Before an invoice is sent, the owner is asked what was added on the day. Photos and receipts can be added later if they can be matched to jobs.",
+        "tests": [
+          {
+            "id": "T9",
+            "risk": "desirability",
+            "cost_days": 1,
+            "short": "replay 6 missed jobs",
+            "assumption": "The owner already knew about the extra before the invoice went out.",
+            "test": "In the first week, take the 4 jobs S1 found, S2's shower valve and S5's patio. Count a catch only if the owner knew about the extra before the invoice was sent. List jobs where only a photo existed separately.",
+            "pass": "At least 4 of 6 would have been caught.",
+            "kill": "0 or 1 of 6 would have been caught."
+          },
+          {
+            "id": "T10",
+            "risk": "usability",
+            "cost_days": 2,
+            "short": "show an owner a marked-up invoice",
+            "assumption": "Owners can judge a flagged item quickly.",
+            "test": "Give 3 owners a printed invoice with flagged receipts and ask them to decide on each.",
+            "pass": "At least 2 of 3 decide on every item in under 5 minutes.",
+            "kill": "0 of 3 finish."
+          },
+          {
+            "id": "T11",
+            "risk": "viability",
+            "cost_days": 3,
+            "short": "count the money it would have saved",
+            "assumption": "The recovered money is worth more than the price.",
+            "test": "Run last month's invoices for 2 firms by hand and add up what was missed.",
+            "pass": "At least £100 a month for both firms.",
+            "kill": "Under £30 a month for both firms."
+          },
+          {
+            "id": "T12",
+            "risk": "feasibility",
+            "cost_days": 4,
+            "short": "read 30 wholesaler receipts",
+            "assumption": "Receipts can later be read and tied to a job.",
+            "test": "Try 30 real receipts from 2 wholesalers.",
+            "pass": "At least 24 of 30 tied to the right job.",
+            "kill": "Fewer than 15 of 30."
+          }
+        ]
+      }
+    ]
+  },
+  "roadmap": [
+    {
+      "id": "R1",
+      "horizon": "now",
+      "kind": "learn",
+      "title": "Count a month of real extras at two firms",
+      "opportunity": "OP1",
+      "evidence": [
+        "S1-Q017",
+        "S2-Q007",
+        "S3-Q008",
+        "S5-Q010"
+      ],
+      "expected_outcome": "We have a minimum count of missed extras to compare against later.",
+      "effort": "S",
+      "riskiest_assumption": "The losses are regular, and not just the one job each owner remembers.",
+      "test": {
+        "id": "T14",
+        "risk": "desirability",
+        "cost_days": 2,
+        "short": "count missed extras in October's records",
+        "assumption": "Missed extras happen every month.",
+        "test": "Ask S2 and S3 for one month's job list, invoices, chat and signed sheets. For jobs with no extra recorded, call the crew or the customer. List every extra, its price, and whether it was paid.",
+        "pass": "At least 4 extras were not paid for across the two firms.",
+        "kill": "0 or 1 extras were not paid for. Treat this as a reason to check again in R3, not as proof the problem is small."
+      }
+    },
+    {
+      "id": "R2",
+      "horizon": "now",
+      "kind": "build",
+      "title": "Ask about extras before an invoice is sent",
+      "opportunity": "OP1",
+      "solution": "SOL3",
+      "evidence": [
+        "S2-Q007",
+        "S5-Q010",
+        "S5-Q012"
+      ],
+      "expected_outcome": "Extras the owner already knows about reach the invoice. If T9 fails, the engineers support R1 and R3. They do not start R4 early.",
+      "effort": "S",
+      "riskiest_assumption": "Owners often know about the extra and forget it, as S5 did. This cannot catch one that nobody mentioned, as happened to S1.",
+      "test": "T9",
+      "stories": [
+        {
+          "title": "Ask what was added on the day",
+          "as": "an owner",
+          "want": "to be asked what was added on the day before I send an invoice",
+          "so": "I remember an extra while I can still charge for it",
+          "effort": "S",
+          "quotes": [
+            "S5-Q010",
+            "S2-Q007"
+          ],
+          "acceptance": [
+            "Given an invoice is ready, when I press send, then I am asked \"Was anything added on the day?\"",
+            "Given I answer no, when I continue, then the invoice sends and my answer is saved",
+            "Given I skip the question, when I press send again, then the invoice sends"
+          ]
+        },
+        {
+          "title": "Price a missed extra and add it to the invoice",
+          "as": "an owner",
+          "want": "to add an extra and its price without leaving the invoice",
+          "so": "the work gets paid for",
+          "effort": "S",
+          "quotes": [
+            "S5-Q010",
+            "S5-Q012"
+          ],
+          "acceptance": [
+            "Given I answer yes, when I enter a description and price, then it appears as a line on the invoice",
+            "I can mark an extra as free, with a reason",
+            "Each added extra is counted, so we can measure how many were caught"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "horizon": "now",
+      "kind": "learn",
+      "title": "Five-week trial: crews text extras to a real person",
+      "opportunity": "OP3",
+      "solution": "SOL1",
+      "evidence": [
+        "S1-Q020",
+        "S2-Q012",
+        "S3-Q012",
+        "S3-Q014",
+        "S5-Q008"
+      ],
+      "expected_outcome": "We know whether crews send extras when the owner is not there, before any capture software is built.",
+      "effort": "S",
+      "riskiest_assumption": "Crews will keep sending extras after the novelty wears off. S1's form lasted two weeks, S5's app three weeks and S2's about a month.",
+      "test": "T4"
+    },
+    {
+      "id": "R4",
+      "horizon": "next",
+      "kind": "build",
+      "title": "Record an extra on site with the customer's yes",
+      "opportunity": "OP2",
+      "solution": "SOL2",
+      "evidence": [
+        "S1-Q013",
+        "S3-Q006",
+        "S3-Q007",
+        "S3-Q008"
+      ],
+      "expected_outcome": "Fewer extras are missed, and fewer are argued over. Starts only if R3 passes, T7 passes and at least 2 of 4 firms pay a deposit (T3).",
+      "effort": "M",
+      "riskiest_assumption": "A text reply settles the bill as well as a signature does.",
+      "test": "T7"
+    },
+    {
+      "id": "R5",
+      "horizon": "later",
+      "kind": "learn",
+      "title": "Find out what a cancelled or rained-off day costs small firms",
+      "opportunity": "OP4",
+      "evidence": [
+        "S3-Q016",
+        "S3-Q017",
+        "S4-Q006"
+      ],
+      "expected_outcome": "We can say whether this hurts firms with 2 to 10 staff, or only larger ones.",
+      "effort": "S",
+      "riskiest_assumption": "Firms in the target segment lose hours to this, not two phone calls.",
+      "test": {
+        "id": "T13",
+        "risk": "desirability",
+        "cost_days": 3,
+        "short": "ask five firms about their last cancelled job",
+        "assumption": "Same-day changes cost target firms real time.",
+        "test": "In the next round, ask 5 firms with 2 to 10 staff to walk through the last job that moved on the day.",
+        "pass": "At least 3 of 5 lost over an hour.",
+        "kill": "0 or 1 of 5 lost over an hour."
+      }
+    }
+  ],
+  "not_building": [
+    {
+      "title": "AI scheduling assistant",
+      "reason": "All 5 praised it when we showed it to them. The behaviour points the other way: planning takes S1 twenty minutes, S2 does it in his head, and S5 paid £290 for a scheduling app that was dropped after three weeks.",
+      "evidence": [
+        "S1-Q002",
+        "S1-Q024",
+        "S2-Q014",
+        "S2-Q017",
+        "S3-Q019",
+        "S4-Q008",
+        "S5-Q003",
+        "S5-Q007",
+        "S5-Q008"
+      ],
+      "revisit_if": "2 or more target firms describe a recent week where planning cost them money or a customer."
+    },
+    {
+      "title": "A form or checklist for crews to fill in on site",
+      "reason": "It has been tried on paper and in software and was not used.",
+      "evidence": [
+        "S1-Q021",
+        "S2-Q012",
+        "S2-Q013",
+        "S3-Q012"
+      ],
+      "revisit_if": "The R3 trial shows crews send extras but owners cannot price them from a message."
+    },
+    {
+      "title": "Job map",
+      "reason": "Asked for once. When we asked when she last needed it, she said she had not.",
+      "evidence": [
+        "S5-Q015",
+        "S5-Q019",
+        "S5-Q020"
+      ],
+      "revisit_if": "A firm describes a day that went wrong because of travel."
+    },
+    {
+      "title": "Dark mode, colour coding, team chat and customer portal",
+      "reason": "Requests with no story behind them, given in answer to 'what features do you want'.",
+      "evidence": [
+        "S1-Q029",
+        "S1-Q030",
+        "S5-Q017",
+        "S5-Q018"
+      ],
+      "revisit_if": "The same need comes up in a story about something that happened."
+    }
+  ],
+  "beliefs": [
+    {
+      "id": "B1",
+      "belief": "Planning the week is the biggest pain for small trades firms.",
+      "verdict": "contradicted",
+      "supporting": [
+        "S3-Q016",
+        "S3-Q017"
+      ],
+      "contradicting": [
+        "S1-Q024",
+        "S1-Q025",
+        "S2-Q014",
+        "S5-Q020"
+      ],
+      "note": "S1 calls it boring but fine. S3 lost a morning to one late change, which is a different problem from planning the week."
+    },
+    {
+      "id": "B2",
+      "belief": "Customers will pay for an AI scheduling assistant.",
+      "verdict": "untested",
+      "supporting": [],
+      "contradicting": [
+        "S5-Q008"
+      ],
+      "note": "Everything in favour is a prediction. Nobody was asked for money. One firm paid for ordinary scheduling software and stopped using it."
+    },
+    {
+      "id": "B3",
+      "belief": "Crews will use an app on site if it saves the owner time.",
+      "verdict": "contradicted",
+      "supporting": [],
+      "contradicting": [
+        "S2-Q011",
+        "S2-Q012",
+        "S5-Q008"
+      ],
+      "note": "Two owners bought an app and in both firms the crew left it unopened. We heard this from owners, not crews."
+    },
+    {
+      "id": "B4",
+      "belief": "Bigger firms have the same problems as small ones.",
+      "verdict": "contradicted",
+      "supporting": [],
+      "contradicting": [
+        "S4-Q002",
+        "S4-Q004"
+      ],
+      "note": "One larger firm only. It bills every extra and worries about weather instead."
+    },
+    {
+      "id": "B5",
+      "belief": "Owners choose software on price.",
+      "verdict": "untested",
+      "supporting": [],
+      "contradicting": [],
+      "note": "We never asked how anyone chose their last tool."
+    }
+  ],
+  "next_round": {
+    "gaps": [
+      {
+        "gap": "Whether crews will send an extra without being chased.",
+        "why": "We have only spoken to owners. The people who have to change what they do have not been heard."
+      },
+      {
+        "gap": "How big the loss is over a month, not on one bad job.",
+        "why": "Each owner told us the job they remember. Memorable jobs may be the largest."
+      },
+      {
+        "gap": "Whether firms with 2 to 10 staff lose real time to same-day changes.",
+        "why": "Only S3 showed it inside the target segment."
+      }
+    ],
+    "sample": "8 interviews: 4 crew members and 4 owners, from firms with 2 to 10 staff. Recruit outside the beta waitlist, because people on it already like the idea.",
+    "screener": [
+      "How many people worked on site for your firm last week? (Keep 2 to 10)",
+      "When did you last do work on a job that was not on the quote? (Keep: within the last month)",
+      "Who sent the invoice for that job? (Owners: keep if they did. Crew: keep if someone else did)",
+      "Which job software have you paid for in the last two years? (Aim for a mix of some and none)"
+    ],
+    "guide": [
+      {
+        "prompt": "Tell me about the last time a customer asked for something that was not on the quote.",
+        "purpose": "Gets one real event, not a habit.",
+        "follow_ups": [
+          "What were you doing when they asked?",
+          "What did you say to them?",
+          "Who did you tell, and when?"
+        ]
+      },
+      {
+        "prompt": "What happened between that moment and the invoice?",
+        "purpose": "Finds the exact point where the extra gets lost.",
+        "follow_ups": [
+          "Can you show me the message or the note?",
+          "What was on the bill in the end?"
+        ]
+      },
+      {
+        "prompt": "Walk me through every extra from last week. Your messages open in front of you will help.",
+        "purpose": "Measures how often it happens, from records rather than memory.",
+        "follow_ups": [
+          "Which of those were charged for?",
+          "What did the others cost you?"
+        ]
+      },
+      {
+        "prompt": "What have you tried so far to stop losing track of them?",
+        "purpose": "Past effort shows how much it matters.",
+        "follow_ups": [
+          "What did it cost?",
+          "When did you stop using it, and what happened that day?",
+          "Who was on site when it did get used?"
+        ]
+      },
+      {
+        "prompt": "Tell me about the last job that moved on the day.",
+        "purpose": "Tests OP4 inside the target segment.",
+        "follow_ups": [
+          "Who did you ring?",
+          "What time was it sorted?"
+        ]
+      }
+    ],
+    "commitment_ask": "End with: \"We are running a five-week trial where your crew texts extras to a real person and we write them up. Can we start with your crew on Monday, and can you introduce me to one other owner?\" A date or a name counts as evidence. \"Sounds great\" does not."
+  }
+}

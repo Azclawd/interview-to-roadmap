@@ -1,0 +1,1567 @@
+{
+  "n_sources": 5,
+  "sources": [
+    {
+      "id": "S1",
+      "file": "01-electrical.txt",
+      "segment": "Trades firm, 2 to 10 staff",
+      "role": "Owner",
+      "date": "2026-11-03",
+      "format": "transcript",
+      "quotes": 31,
+      "text": "Thanks for making the time, [PERSON_1]. Quick look at the concept first. It's an AI assistant that plans your crew's week for you. What do you think? Oh I love that. That's a brilliant idea. The week planning is my least favourite job. Would you use it? Definitely, I'd use that every day. I'd probably pay for it as well to be honest. Good to hear. Tell me about the last job that didn't go to plan. That'd be the [ADDRESS_1] job, three weeks ago. We quoted for a consumer unit swap. While [PERSON_2] was there the customer asked him to add two double sockets and move a light. He did it, because he's nice. What happened next? Nothing, that's the problem. He told me about it eleven days later in the van. I'd already sent the invoice. I rang the customer and she said nobody told her it was extra. I lost £340 on that one, parts and labour. How did you find out normally, before that one? I didn't have a way. Last month I sat down with the bank statement and the wholesaler receipts and went through every job by hand. I found four jobs where we fitted things we never charged for. That took me a whole Saturday. What did you do after that? I made a form on paper for the lads to fill in. Two weeks it lasted. [PERSON_2]'s came back with coffee on it and nothing written down. And how do you plan the week today? Whiteboard in the kitchen. I take a photo of it on Sunday and send it round. It takes me about twenty minutes. It's fine, it's just boring. What happened the last time the plan changed mid-week? Tuesday just gone. A customer cancelled at eight in the morning, so I rang [PERSON_2] and sent him to the next one. Took two calls. Anything else you'd want from us? You should add dark mode. And can you add colour coding for the lads? My number's [PHONE_1] if you want to try it on us, or [EMAIL_1]."
+    },
+    {
+      "id": "S2",
+      "file": "02-plumbing.txt",
+      "segment": "Trades firm, 2 to 10 staff",
+      "role": "Owner",
+      "date": "2026-11-05",
+      "format": "transcript",
+      "quotes": 22,
+      "text": "Walk me through last Sunday evening. What work did you do for the business? Last Sunday. Right. I sat with my phone and scrolled back through the WhatsApp group to work out what we did all week. Three hours. My wife was not happy. What were you looking for? Extras. Customer says while you're here can you do the outside tap, the lads do it, they put a photo in the group if I'm lucky. If I don't find it before the invoice goes, it's gone. When did one last slip through? October. We swapped a shower valve on a boiler service. I found the photo two weeks after I invoiced and the customer refused to pay. That was £185. What have you tried to stop that? I pay a bookkeeper £120 a month now and half of what she does is match photos to jobs. Before that I bought one of those job management apps. What happened with the app? The lads never opened it. We used it for about a month and I cancelled it. They've got wet hands, they're not filling in a form with nine boxes. And how did you plan this week? In my head mostly. There's four of us. I told them on Monday morning. We're thinking about an AI planner that builds the rota for you. Would you use something like that? Yeah, sounds amazing. I'd definitely use it. People are going to start using AI for everything. Can I ask for something? Would it be all right to see the messages from one week, with names covered? Yeah. I'll send you the export from the group for October. And I'll introduce you to [PERSON_5], he does heating in Leeds and he's worse than me. Thank you. Best email? [EMAIL_2], or post it to [ADDRESS_2], [POSTCODE_1]."
+    },
+    {
+      "id": "S3",
+      "file": "03-kitchens.md",
+      "segment": "Trades firm, 2 to 10 staff",
+      "role": "Operations manager",
+      "date": "2026-11-06",
+      "format": "transcript",
+      "quotes": 25,
+      "text": "Tell me about the last argument you had with a customer over a bill. Two weeks ago. We were fitting a kitchen and the customer asked [PERSON_7] to box in the pipes and add a plinth heater. [PERSON_7] agreed it on the spot. He's a fitter, he's not going to say no with the customer standing there. What happened when the bill went out? She argued every line of it. She said [PERSON_7] told her it was included. I had nothing in writing so we split it. I wrote off £410. What did you do about it afterwards? I bought duplicate books, the carbon copy ones. The customer signs, they keep the white sheet, we keep the yellow. When the fitters use it, nobody argues. I checked last month and they used it on six jobs out of fourteen. What was different about the six? I was on site for four of them. The other times they said the customer was in a rush, or the book was in the van. It felt horrible chasing them, honestly, like I was accusing them of something. When did a job last overrun or move? Last Thursday. The worktop was late, so I rang four customers to shuffle the week. That took my whole morning. One of them cancelled on us. We're looking at an AI scheduling assistant. Don't you think that would save you time? Yes, it's a great idea. It'd probably help. It looks really slick. Would you put it in front of the team if we gave you an early version? We'd love to try it at some point. If you want something useful, I'll send you photos of the last ten sheets from the duplicate book. You'll see what gets written down and what doesn't. That would help a lot. My mobile is [PHONE_2]."
+    },
+    {
+      "id": "S4",
+      "file": "04-roofing-notes.md",
+      "segment": "Trades firm, 11 to 25 staff",
+      "role": "Director",
+      "date": "2026-11-10",
+      "format": "notes",
+      "quotes": 9,
+      "text": "Call was on a bad line so these are notes, not a transcript. Direct quotes are in quotation marks. - 18 staff, three crews. Bigger than the others we have talked to. - Asked about the last extra on a job. He looked at me like I was daft. - \"We don't do extras without a signature. The crew leader stopped work on Friday until the customer signed the variation sheet.\" - He has a printed form. Been using it since 2019 after a bad one. \"We lost four grand on a church roof in 2019 and I never let it happen again.\" - Unbilled work does not seem to be a problem here at all. \"Last year we invoiced every variation we did.\" - Weather is what keeps him up. \"It rained on Monday and I had three crews stood in the yard at seven in the morning.\" - \"I spent two hours on the phone moving jobs about, and I still paid nine men to sit in a van.\" - They have a spreadsheet for this. \"I keep my own spreadsheet of indoor jobs so I've got something to send them to.\" - Showed him the AI planner mock-up. \"Very clever, that.\" Then changed the subject. - He thinks the software companies do not understand roofing. - Wants us to come to the yard on a wet day. \"I'll book you in for the next wet Monday, come and see it.\""
+    },
+    {
+      "id": "S5",
+      "file": "05-landscaping.vtt",
+      "segment": "Trades firm, 2 to 10 staff",
+      "role": "Owner",
+      "date": "2026-11-12",
+      "format": "transcript",
+      "quotes": 20,
+      "text": "So this is the AI scheduler. Do you like it? I love it! It looks amazing. This is a total game changer for people like us. How much would you pay for it? I'd easily pay £50 a month for that. Everyone I know would sign up. What do you use to schedule today? A paper diary. I bought a scheduling app in the spring, paid for the year, £290. We stopped using it after three weeks because the lads didn't open it. What went wrong on a job recently? We did a patio in August and the customer asked for another two metres while we were there. We did it, and I forgot to put it on the bill. I noticed when I ordered more slabs. I wrote off £600 because it felt too late to ask. What do you do now when a customer asks for more? I told the lads to ring me before they say yes. They rang me twice last week and I put it on a sticky note on the dashboard. What features would you want in the app? I want a map with all the jobs on it. You should add weather. It needs a chat for the team. There should be a way to do quotes, and I need an invoice button, and add a customer portal. When did you last need a map of your jobs? To be fair I've not really needed one. We only do two gardens a day."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "S1-Q001",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "Oh I love that.",
+      "topics": [],
+      "type": "compliment",
+      "auto_type": "compliment",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "Thanks for making the time, [PERSON_1]. Quick look at the concept first. It's an AI assistant that plans your crew's week for you. What do you think?"
+    },
+    {
+      "id": "S1-Q002",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "That's a brilliant idea.",
+      "topics": [],
+      "type": "compliment",
+      "auto_type": "compliment",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "Thanks for making the time, [PERSON_1]. Quick look at the concept first. It's an AI assistant that plans your crew's week for you. What do you think?"
+    },
+    {
+      "id": "S1-Q003",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "The week planning is my least favourite job.",
+      "topics": [
+        "planning"
+      ],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": true,
+      "question": "Thanks for making the time, [PERSON_1]. Quick look at the concept first. It's an AI assistant that plans your crew's week for you. What do you think?"
+    },
+    {
+      "id": "S1-Q004",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "Definitely, I'd use that every day.",
+      "topics": [],
+      "type": "hypothetical",
+      "auto_type": "hypothetical",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "Would you use it?"
+    },
+    {
+      "id": "S1-Q005",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "I'd probably pay for it as well to be honest.",
+      "topics": [
+        "money"
+      ],
+      "type": "hypothetical",
+      "auto_type": "hypothetical",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "Would you use it?"
+    },
+    {
+      "id": "S1-Q006",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "That'd be the [ADDRESS_1] job, three weeks ago.",
+      "topics": [
+        "planning"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "Good to hear. Tell me about the last job that didn't go to plan."
+    },
+    {
+      "id": "S1-Q007",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "We quoted for a consumer unit swap.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "Good to hear. Tell me about the last job that didn't go to plan."
+    },
+    {
+      "id": "S1-Q008",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "While [PERSON_2] was there the customer asked him to add two double sockets and move a light.",
+      "topics": [
+        "extras"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "Good to hear. Tell me about the last job that didn't go to plan."
+    },
+    {
+      "id": "S1-Q009",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "He did it, because he's nice.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "Good to hear. Tell me about the last job that didn't go to plan."
+    },
+    {
+      "id": "S1-Q010",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "Nothing, that's the problem.",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "What happened next?"
+    },
+    {
+      "id": "S1-Q011",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "He told me about it eleven days later in the van.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What happened next?"
+    },
+    {
+      "id": "S1-Q012",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "I'd already sent the invoice.",
+      "topics": [
+        "extras"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What happened next?"
+    },
+    {
+      "id": "S1-Q013",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "I rang the customer and she said nobody told her it was extra.",
+      "topics": [
+        "extras"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What happened next?"
+    },
+    {
+      "id": "S1-Q014",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "I lost £340 on that one, parts and labour.",
+      "topics": [
+        "money"
+      ],
+      "type": "loss",
+      "auto_type": "loss",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What happened next?"
+    },
+    {
+      "id": "S1-Q015",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "I didn't have a way.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "How did you find out normally, before that one?"
+    },
+    {
+      "id": "S1-Q016",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "Last month I sat down with the bank statement and the wholesaler receipts and went through every job by hand.",
+      "topics": [],
+      "type": "workaround",
+      "auto_type": "workaround",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "How did you find out normally, before that one?"
+    },
+    {
+      "id": "S1-Q017",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "I found four jobs where we fitted things we never charged for.",
+      "topics": [
+        "extras"
+      ],
+      "type": "loss",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "How did you find out normally, before that one?",
+      "override_reason": "Four jobs with work that was never charged for",
+      "upgraded": false
+    },
+    {
+      "id": "S1-Q018",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "That took me a whole Saturday.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "How did you find out normally, before that one?"
+    },
+    {
+      "id": "S1-Q019",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "I made a form on paper for the lads to fill in.",
+      "topics": [
+        "crew-adoption"
+      ],
+      "type": "workaround",
+      "auto_type": "workaround",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What did you do after that?"
+    },
+    {
+      "id": "S1-Q020",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "Two weeks it lasted.",
+      "topics": [
+        "planning"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "context",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What did you do after that?",
+      "override_reason": "Answers 'what did you do after that': the paper form was used for two weeks, then dropped",
+      "upgraded": true
+    },
+    {
+      "id": "S1-Q021",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "[PERSON_2]'s came back with coffee on it and nothing written down.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "context",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What did you do after that?",
+      "override_reason": "Describes what happened to one real form",
+      "upgraded": true
+    },
+    {
+      "id": "S1-Q022",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "Whiteboard in the kitchen.",
+      "topics": [
+        "planning"
+      ],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "And how do you plan the week today?"
+    },
+    {
+      "id": "S1-Q023",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "I take a photo of it on Sunday and send it round.",
+      "topics": [
+        "extras"
+      ],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "And how do you plan the week today?"
+    },
+    {
+      "id": "S1-Q024",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "It takes me about twenty minutes.",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "And how do you plan the week today?"
+    },
+    {
+      "id": "S1-Q025",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "It's fine, it's just boring.",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "And how do you plan the week today?"
+    },
+    {
+      "id": "S1-Q026",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "Tuesday just gone.",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "What happened the last time the plan changed mid-week?"
+    },
+    {
+      "id": "S1-Q027",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "A customer cancelled at eight in the morning, so I rang [PERSON_2] and sent him to the next one.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What happened the last time the plan changed mid-week?"
+    },
+    {
+      "id": "S1-Q028",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "Took two calls.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "context",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What happened the last time the plan changed mid-week?",
+      "override_reason": "Describes Tuesday's cancellation",
+      "upgraded": true
+    },
+    {
+      "id": "S1-Q029",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "You should add dark mode.",
+      "topics": [],
+      "type": "solution-request",
+      "auto_type": "solution-request",
+      "strength": "quarantined",
+      "after_leading_question": false,
+      "question": "Anything else you'd want from us?"
+    },
+    {
+      "id": "S1-Q030",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "And can you add colour coding for the lads?",
+      "topics": [
+        "crew-adoption"
+      ],
+      "type": "solution-request",
+      "auto_type": "solution-request",
+      "strength": "quarantined",
+      "after_leading_question": false,
+      "question": "Anything else you'd want from us?"
+    },
+    {
+      "id": "S1-Q031",
+      "source": "S1",
+      "speaker": "[PERSON_1]",
+      "role": "participant",
+      "text": "My number's [PHONE_1] if you want to try it on us, or [EMAIL_1].",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "Anything else you'd want from us?"
+    },
+    {
+      "id": "S2-Q001",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "I sat with my phone and scrolled back through the WhatsApp group to work out what we did all week.",
+      "topics": [
+        "planning"
+      ],
+      "type": "workaround",
+      "auto_type": "workaround",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "Walk me through last Sunday evening. What work did you do for the business?"
+    },
+    {
+      "id": "S2-Q002",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "Three hours.",
+      "topics": [],
+      "type": "spend",
+      "auto_type": "context",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "Walk me through last Sunday evening. What work did you do for the business?",
+      "override_reason": "Time spent last Sunday, answering a question about that evening",
+      "upgraded": true
+    },
+    {
+      "id": "S2-Q003",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "My wife was not happy.",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "Walk me through last Sunday evening. What work did you do for the business?"
+    },
+    {
+      "id": "S2-Q004",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "Customer says while you're here can you do the outside tap, the lads do it, they put a photo in the group if I'm lucky.",
+      "topics": [
+        "extras",
+        "crew-adoption"
+      ],
+      "type": "context",
+      "auto_type": "past-behaviour",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "What were you looking for?",
+      "override_reason": "Describes how it goes in general, not one event",
+      "upgraded": false
+    },
+    {
+      "id": "S2-Q005",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "If I don't find it before the invoice goes, it's gone.",
+      "topics": [
+        "extras"
+      ],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "What were you looking for?"
+    },
+    {
+      "id": "S2-Q006",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "We swapped a shower valve on a boiler service.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "When did one last slip through?"
+    },
+    {
+      "id": "S2-Q007",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "I found the photo two weeks after I invoiced and the customer refused to pay.",
+      "topics": [
+        "extras",
+        "planning",
+        "money"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "When did one last slip through?"
+    },
+    {
+      "id": "S2-Q008",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "That was £185.",
+      "topics": [],
+      "type": "loss",
+      "auto_type": "spend",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "When did one last slip through?",
+      "override_reason": "The amount the customer refused to pay",
+      "upgraded": false
+    },
+    {
+      "id": "S2-Q009",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "I pay a bookkeeper £120 a month now and half of what she does is match photos to jobs.",
+      "topics": [
+        "extras",
+        "money"
+      ],
+      "type": "spend",
+      "auto_type": "spend",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What have you tried to stop that?"
+    },
+    {
+      "id": "S2-Q010",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "Before that I bought one of those job management apps.",
+      "topics": [
+        "crew-adoption"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What have you tried to stop that?"
+    },
+    {
+      "id": "S2-Q011",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "The lads never opened it.",
+      "topics": [
+        "crew-adoption"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What happened with the app?"
+    },
+    {
+      "id": "S2-Q012",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "We used it for about a month and I cancelled it.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What happened with the app?"
+    },
+    {
+      "id": "S2-Q013",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "They've got wet hands, they're not filling in a form with nine boxes.",
+      "topics": [
+        "crew-adoption"
+      ],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "What happened with the app?"
+    },
+    {
+      "id": "S2-Q014",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "In my head mostly.",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "And how did you plan this week?"
+    },
+    {
+      "id": "S2-Q015",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "There's four of us.",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "And how did you plan this week?"
+    },
+    {
+      "id": "S2-Q016",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "I told them on Monday morning.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "And how did you plan this week?"
+    },
+    {
+      "id": "S2-Q017",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "Yeah, sounds amazing.",
+      "topics": [],
+      "type": "compliment",
+      "auto_type": "compliment",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "We're thinking about an AI planner that builds the rota for you. Would you use something like that?"
+    },
+    {
+      "id": "S2-Q018",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "I'd definitely use it.",
+      "topics": [],
+      "type": "hypothetical",
+      "auto_type": "hypothetical",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "We're thinking about an AI planner that builds the rota for you. Would you use something like that?"
+    },
+    {
+      "id": "S2-Q019",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "People are going to start using AI for everything.",
+      "topics": [
+        "planning"
+      ],
+      "type": "hypothetical",
+      "auto_type": "hypothetical",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "We're thinking about an AI planner that builds the rota for you. Would you use something like that?"
+    },
+    {
+      "id": "S2-Q020",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "I'll send you the export from the group for October.",
+      "topics": [],
+      "type": "commitment",
+      "auto_type": "commitment",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "Can I ask for something? Would it be all right to see the messages from one week, with names covered?"
+    },
+    {
+      "id": "S2-Q021",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "And I'll introduce you to [PERSON_5], he does heating in Leeds and he's worse than me.",
+      "topics": [],
+      "type": "commitment",
+      "auto_type": "commitment",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "Can I ask for something? Would it be all right to see the messages from one week, with names covered?"
+    },
+    {
+      "id": "S2-Q022",
+      "source": "S2",
+      "speaker": "[PERSON_4]",
+      "role": "participant",
+      "text": "[EMAIL_2], or post it to [ADDRESS_2], [POSTCODE_1].",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "Thank you. Best email?"
+    },
+    {
+      "id": "S3-Q001",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "Two weeks ago.",
+      "topics": [
+        "planning"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "Tell me about the last argument you had with a customer over a bill."
+    },
+    {
+      "id": "S3-Q002",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "We were fitting a kitchen and the customer asked [PERSON_7] to box in the pipes and add a plinth heater.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "Tell me about the last argument you had with a customer over a bill."
+    },
+    {
+      "id": "S3-Q003",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "[PERSON_7] agreed it on the spot.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "context",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "Tell me about the last argument you had with a customer over a bill.",
+      "override_reason": "What the fitter did on that job",
+      "upgraded": true
+    },
+    {
+      "id": "S3-Q004",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "He's a fitter, he's not going to say no with the customer standing there.",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "Tell me about the last argument you had with a customer over a bill."
+    },
+    {
+      "id": "S3-Q005",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "She argued every line of it.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What happened when the bill went out?"
+    },
+    {
+      "id": "S3-Q006",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "She said [PERSON_7] told her it was included.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What happened when the bill went out?"
+    },
+    {
+      "id": "S3-Q007",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "I had nothing in writing so we split it.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What happened when the bill went out?"
+    },
+    {
+      "id": "S3-Q008",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "I wrote off £410.",
+      "topics": [
+        "extras"
+      ],
+      "type": "loss",
+      "auto_type": "loss",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What happened when the bill went out?"
+    },
+    {
+      "id": "S3-Q009",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "I bought duplicate books, the carbon copy ones.",
+      "topics": [
+        "extras"
+      ],
+      "type": "workaround",
+      "auto_type": "workaround",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What did you do about it afterwards?"
+    },
+    {
+      "id": "S3-Q010",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "The customer signs, they keep the white sheet, we keep the yellow.",
+      "topics": [
+        "extras"
+      ],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "What did you do about it afterwards?"
+    },
+    {
+      "id": "S3-Q011",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "When the fitters use it, nobody argues.",
+      "topics": [
+        "crew-adoption"
+      ],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "What did you do about it afterwards?"
+    },
+    {
+      "id": "S3-Q012",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "I checked last month and they used it on six jobs out of fourteen.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What did you do about it afterwards?"
+    },
+    {
+      "id": "S3-Q013",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "I was on site for four of them.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What was different about the six?"
+    },
+    {
+      "id": "S3-Q014",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "The other times they said the customer was in a rush, or the book was in the van.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What was different about the six?"
+    },
+    {
+      "id": "S3-Q015",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "It felt horrible chasing them, honestly, like I was accusing them of something.",
+      "topics": [
+        "crew-adoption"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What was different about the six?"
+    },
+    {
+      "id": "S3-Q016",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "The worktop was late, so I rang four customers to shuffle the week.",
+      "topics": [
+        "planning"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "When did a job last overrun or move?"
+    },
+    {
+      "id": "S3-Q017",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "That took my whole morning.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "When did a job last overrun or move?"
+    },
+    {
+      "id": "S3-Q018",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "One of them cancelled on us.",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "When did a job last overrun or move?"
+    },
+    {
+      "id": "S3-Q019",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "Yes, it's a great idea.",
+      "topics": [],
+      "type": "compliment",
+      "auto_type": "compliment",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "We're looking at an AI scheduling assistant. Don't you think that would save you time?"
+    },
+    {
+      "id": "S3-Q020",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "It'd probably help.",
+      "topics": [],
+      "type": "opinion",
+      "auto_type": "opinion",
+      "strength": "weak",
+      "after_leading_question": true,
+      "question": "We're looking at an AI scheduling assistant. Don't you think that would save you time?"
+    },
+    {
+      "id": "S3-Q021",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "It looks really slick.",
+      "topics": [],
+      "type": "compliment",
+      "auto_type": "compliment",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "We're looking at an AI scheduling assistant. Don't you think that would save you time?"
+    },
+    {
+      "id": "S3-Q022",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "We'd love to try it at some point.",
+      "topics": [],
+      "type": "hypothetical",
+      "auto_type": "hypothetical",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "Would you put it in front of the team if we gave you an early version?"
+    },
+    {
+      "id": "S3-Q023",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "If you want something useful, I'll send you photos of the last ten sheets from the duplicate book.",
+      "topics": [
+        "extras"
+      ],
+      "type": "commitment",
+      "auto_type": "commitment",
+      "strength": "strong",
+      "after_leading_question": true,
+      "question": "Would you put it in front of the team if we gave you an early version?"
+    },
+    {
+      "id": "S3-Q024",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "You'll see what gets written down and what doesn't.",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": true,
+      "question": "Would you put it in front of the team if we gave you an early version?"
+    },
+    {
+      "id": "S3-Q025",
+      "source": "S3",
+      "speaker": "[PERSON_6]",
+      "role": "participant",
+      "text": "My mobile is [PHONE_2].",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "That would help a lot."
+    },
+    {
+      "id": "S4-Q001",
+      "source": "S4",
+      "speaker": "participant (from notes)",
+      "role": "participant",
+      "text": "We don't do extras without a signature.",
+      "topics": [
+        "extras"
+      ],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": ""
+    },
+    {
+      "id": "S4-Q002",
+      "source": "S4",
+      "speaker": "participant (from notes)",
+      "role": "participant",
+      "text": "The crew leader stopped work on Friday until the customer signed the variation sheet.",
+      "topics": [
+        "extras"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": ""
+    },
+    {
+      "id": "S4-Q003",
+      "source": "S4",
+      "speaker": "participant (from notes)",
+      "role": "participant",
+      "text": "We lost four grand on a church roof in 2019 and I never let it happen again.",
+      "topics": [
+        "money"
+      ],
+      "type": "loss",
+      "auto_type": "loss",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": ""
+    },
+    {
+      "id": "S4-Q004",
+      "source": "S4",
+      "speaker": "participant (from notes)",
+      "role": "participant",
+      "text": "Last year we invoiced every variation we did.",
+      "topics": [
+        "extras"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": ""
+    },
+    {
+      "id": "S4-Q005",
+      "source": "S4",
+      "speaker": "participant (from notes)",
+      "role": "participant",
+      "text": "It rained on Monday and I had three crews stood in the yard at seven in the morning.",
+      "topics": [
+        "planning"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": ""
+    },
+    {
+      "id": "S4-Q006",
+      "source": "S4",
+      "speaker": "participant (from notes)",
+      "role": "participant",
+      "text": "I spent two hours on the phone moving jobs about, and I still paid nine men to sit in a van.",
+      "topics": [
+        "planning",
+        "money"
+      ],
+      "type": "spend",
+      "auto_type": "spend",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": ""
+    },
+    {
+      "id": "S4-Q007",
+      "source": "S4",
+      "speaker": "participant (from notes)",
+      "role": "participant",
+      "text": "I keep my own spreadsheet of indoor jobs so I've got something to send them to.",
+      "topics": [],
+      "type": "workaround",
+      "auto_type": "workaround",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": ""
+    },
+    {
+      "id": "S4-Q008",
+      "source": "S4",
+      "speaker": "participant (from notes)",
+      "role": "participant",
+      "text": "Very clever, that.",
+      "topics": [],
+      "type": "compliment",
+      "auto_type": "compliment",
+      "strength": "quarantined",
+      "after_leading_question": false,
+      "question": ""
+    },
+    {
+      "id": "S4-Q009",
+      "source": "S4",
+      "speaker": "participant (from notes)",
+      "role": "participant",
+      "text": "I'll book you in for the next wet Monday, come and see it.",
+      "topics": [],
+      "type": "commitment",
+      "auto_type": "commitment",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": ""
+    },
+    {
+      "id": "S5-Q001",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "I love it!",
+      "topics": [],
+      "type": "compliment",
+      "auto_type": "compliment",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "So this is the AI scheduler. Do you like it?"
+    },
+    {
+      "id": "S5-Q002",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "It looks amazing.",
+      "topics": [],
+      "type": "compliment",
+      "auto_type": "compliment",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "So this is the AI scheduler. Do you like it?"
+    },
+    {
+      "id": "S5-Q003",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "This is a total game changer for people like us.",
+      "topics": [],
+      "type": "compliment",
+      "auto_type": "compliment",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "So this is the AI scheduler. Do you like it?"
+    },
+    {
+      "id": "S5-Q004",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "I'd easily pay £50 a month for that.",
+      "topics": [
+        "money"
+      ],
+      "type": "hypothetical",
+      "auto_type": "hypothetical",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "How much would you pay for it?"
+    },
+    {
+      "id": "S5-Q005",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "Everyone I know would sign up.",
+      "topics": [],
+      "type": "hypothetical",
+      "auto_type": "hypothetical",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "How much would you pay for it?"
+    },
+    {
+      "id": "S5-Q006",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "A paper diary.",
+      "topics": [
+        "planning"
+      ],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "What do you use to schedule today?"
+    },
+    {
+      "id": "S5-Q007",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "I bought a scheduling app in the spring, paid for the year, £290.",
+      "topics": [
+        "planning",
+        "crew-adoption",
+        "money"
+      ],
+      "type": "spend",
+      "auto_type": "spend",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What do you use to schedule today?"
+    },
+    {
+      "id": "S5-Q008",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "We stopped using it after three weeks because the lads didn't open it.",
+      "topics": [
+        "planning",
+        "crew-adoption"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What do you use to schedule today?"
+    },
+    {
+      "id": "S5-Q009",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "We did a patio in August and the customer asked for another two metres while we were there.",
+      "topics": [
+        "extras"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What went wrong on a job recently?"
+    },
+    {
+      "id": "S5-Q010",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "We did it, and I forgot to put it on the bill.",
+      "topics": [
+        "extras"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What went wrong on a job recently?"
+    },
+    {
+      "id": "S5-Q011",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "I noticed when I ordered more slabs.",
+      "topics": [],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What went wrong on a job recently?"
+    },
+    {
+      "id": "S5-Q012",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "I wrote off £600 because it felt too late to ask.",
+      "topics": [
+        "extras"
+      ],
+      "type": "loss",
+      "auto_type": "loss",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What went wrong on a job recently?"
+    },
+    {
+      "id": "S5-Q013",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "I told the lads to ring me before they say yes.",
+      "topics": [
+        "crew-adoption"
+      ],
+      "type": "past-behaviour",
+      "auto_type": "past-behaviour",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What do you do now when a customer asks for more?"
+    },
+    {
+      "id": "S5-Q014",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "They rang me twice last week and I put it on a sticky note on the dashboard.",
+      "topics": [
+        "planning"
+      ],
+      "type": "workaround",
+      "auto_type": "workaround",
+      "strength": "strong",
+      "after_leading_question": false,
+      "question": "What do you do now when a customer asks for more?"
+    },
+    {
+      "id": "S5-Q015",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "I want a map with all the jobs on it.",
+      "topics": [],
+      "type": "solution-request",
+      "auto_type": "solution-request",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "What features would you want in the app?"
+    },
+    {
+      "id": "S5-Q016",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "You should add weather.",
+      "topics": [],
+      "type": "solution-request",
+      "auto_type": "solution-request",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "What features would you want in the app?"
+    },
+    {
+      "id": "S5-Q017",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "It needs a chat for the team.",
+      "topics": [],
+      "type": "solution-request",
+      "auto_type": "solution-request",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "What features would you want in the app?"
+    },
+    {
+      "id": "S5-Q018",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "There should be a way to do quotes, and I need an invoice button, and add a customer portal.",
+      "topics": [
+        "extras"
+      ],
+      "type": "solution-request",
+      "auto_type": "solution-request",
+      "strength": "quarantined",
+      "after_leading_question": true,
+      "question": "What features would you want in the app?"
+    },
+    {
+      "id": "S5-Q019",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "To be fair I've not really needed one.",
+      "topics": [],
+      "type": "opinion",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "When did you last need a map of your jobs?",
+      "override_reason": "Her own view that she has not needed the map she asked for",
+      "upgraded": false
+    },
+    {
+      "id": "S5-Q020",
+      "source": "S5",
+      "speaker": "[PERSON_9]",
+      "role": "participant",
+      "text": "We only do two gardens a day.",
+      "topics": [],
+      "type": "context",
+      "auto_type": "context",
+      "strength": "weak",
+      "after_leading_question": false,
+      "question": "When did you last need a map of your jobs?"
+    }
+  ],
+  "paraphrased_lines_skipped": 4
+}

@@ -1,0 +1,27 @@
+---
+title: FICTIONAL interview for the Crewbook example
+participant: [PERSON_1]
+company: [COMPANY_1]
+segment: Trades firm, 2 to 10 staff
+role: Owner
+date: 2026-11-03
+interviewer: [PERSON_3]
+---
+[PERSON_3]: Thanks for making the time, [PERSON_1]. Quick look at the concept first. It's an AI assistant that plans your crew's week for you. What do you think?
+[PERSON_1]: Oh I love that. That's a brilliant idea. The week planning is my least favourite job.
+[PERSON_3]: Would you use it?
+[PERSON_1]: Definitely, I'd use that every day. I'd probably pay for it as well to be honest.
+[PERSON_3]: Good to hear. Tell me about the last job that didn't go to plan.
+[PERSON_1]: That'd be the [ADDRESS_1] job, three weeks ago. We quoted for a consumer unit swap. While [PERSON_2] was there the customer asked him to add two double sockets and move a light. He did it, because he's nice.
+[PERSON_3]: What happened next?
+[PERSON_1]: Nothing, that's the problem. He told me about it eleven days later in the van. I'd already sent the invoice. I rang the customer and she said nobody told her it was extra. I lost £340 on that one, parts and labour.
+[PERSON_3]: How did you find out normally, before that one?
+[PERSON_1]: I didn't have a way. Last month I sat down with the bank statement and the wholesaler receipts and went through every job by hand. I found four jobs where we fitted things we never charged for. That took me a whole Saturday.
+[PERSON_3]: What did you do after that?
+[PERSON_1]: I made a form on paper for the lads to fill in. Two weeks it lasted. [PERSON_2]'s came back with coffee on it and nothing written down.
+[PERSON_3]: And how do you plan the week today?
+[PERSON_1]: Whiteboard in the kitchen. I take a photo of it on Sunday and send it round. It takes me about twenty minutes. It's fine, it's just boring.
+[PERSON_3]: What happened the last time the plan changed mid-week?
+[PERSON_1]: Tuesday just gone. A customer cancelled at eight in the morning, so I rang [PERSON_2] and sent him to the next one. Took two calls.
+[PERSON_3]: Anything else you'd want from us?
+[PERSON_1]: You should add dark mode. And can you add colour coding for the lads? My number's [PHONE_1] if you want to try it on us, or [EMAIL_1].

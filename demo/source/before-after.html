@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Before and after</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1600px;height:1000px;background:#e9eeec;color:#10201d;font-family:"Fira Sans",sans-serif;padding:52px 60px;display:flex;flex-direction:column}
+h1{font-size:54px;font-weight:800;letter-spacing:-.8px;margin-bottom:30px}
+.two{display:grid;grid-template-columns:1fr 1.18fr;gap:32px;flex:1}
+.p{background:#fff;border-radius:14px;padding:32px 36px;display:flex;flex-direction:column}
+h2{font-size:32px;font-weight:800;margin-bottom:20px}
+.p p{font-size:27px;line-height:1.42;margin-bottom:20px}
+.name{background:#f9d5d1;padding:1px 5px;border-radius:4px}
+.gap{margin-top:auto;border-top:3px solid #bfcbc7;padding-top:18px;font-size:25px;line-height:1.5}
+.claim{background:#10201d;color:#fff;border-radius:10px;padding:18px 24px;font-size:28px;font-weight:700;line-height:1.2;margin-bottom:16px}
+.e{font-size:23px;line-height:1.35;padding:8px 0 8px 16px;border-left:9px solid #ffe14a;margin-bottom:9px}
+.e.no{border-color:#a5281f}.e b{font-family:"DejaVu Sans Mono",monospace;font-size:20px;color:#0b5f59;margin-right:8px}.e.no b{color:#a5281f}
+.foot{font-size:22px;color:#48605a;margin-top:22px}
+</style></head><body>
+<h1>Same five interviews. Now you can check the answer.</h1>
+<div class="two">
+<div class="p"><h2>Before: a plain prompt</h2>
+<p>“Don't build the AI scheduling assistant yet. Build a very fast way for crews to log extra work on site and get the customer's OK before it's done.”</p>
+<p>“<span class="name">Dana</span>, <span class="name">Marcus</span> and <span class="name">Leanne</span> didn't get the extra onto the invoice. <span class="name">Priya</span>'s customer disputed what had been agreed.”</p>
+<p>“<span class="name">Dana</span>'s form, <span class="name">Marcus</span>'s app and <span class="name">Leanne</span>'s £290 scheduling app were all abandoned within about a month.”</p>
+<div class="gap"><strong>Good advice, hard to trace.</strong><br>No quote IDs. Customers named. No verdict. Nothing to import.</div></div>
+<div class="p"><h2>After: interview-to-roadmap</h2>
+<div class="claim">I find out about extra work too late to charge for it.</div>
+<div class="e"><b>S1-Q014</b>“I lost £340 on that one, parts and labour.”</div>
+<div class="e"><b>S2-Q007</b>“I found the photo two weeks after I invoiced and the customer refused to pay.”</div>
+<div class="e"><b>S3-Q008</b>“I wrote off £410.”</div>
+<div class="e"><b>S5-Q012</b>“I wrote off £600 because it felt too late to ask.”</div>
+<div class="e no"><b>S4-Q004</b>Disagrees: “Last year we invoiced every variation we did.”</div>
+<div class="gap"><strong>SHIP: 19 checks passed, 11 objections answered.</strong><br>Names removed. A stop rule on every test. Imports into Jira, Trello and more.</div></div>
+</div>
+<p class="foot">Fictional interviews. Both sides are excerpts from real runs on the same data. Four of the nine supporting quotes are shown.</p>
+</body></html>

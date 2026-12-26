@@ -1,0 +1,173 @@
+{
+  "method": "A fresh session argued against the roadmap from the quote index and roadmap titles, with none of the reasoning. It then checked two revisions.",
+  "thesis": "The proposed plan starts by asking crews to send a message, but the quotes show crews neglecting paper, books and apps, and one firm still losing money while its crew already posted photos to a group. The money is lost when nobody has the customer's agreement and when the owner invoices without checking. Settle the agreement question and build the owner's pre-invoice check first, and make crew capture earn its place in a trial.",
+  "opposing_roadmap": [
+    "Now: Learn, before any capture build, what record of an extra a customer will accept when the bill arrives, comparing a text reply with a signed sheet",
+    "Now: Build an owner-side check before an invoice goes out, using what firms already have, such as group photos and receipts, plus a direct question to the owner about extras",
+    "Next: Run a hand-operated trial of crews reporting extras on real jobs with the owner absent, and interview the crew members themselves",
+    "Later: Build crew capture with customer agreement in the same step, only if crews keep using the trial without being chased",
+    "Later: Measure what cancelled and rained-off days cost in firms of 2 to 10 staff",
+    "Not building: A crew message recorder on faith, an AI scheduling assistant, a multi-field crew form, a job map, dark mode, colour coding, team chat or a customer portal"
+  ],
+  "objections": [
+    {
+      "id": "X1",
+      "claim": "The first build looks close to something that already failed. S2's crew already put photos in a WhatsApp group, unreliably, and the owner still found one two weeks after invoicing and was refused payment. Another message channel does not explain why crews will send it or why the owner will see it in time.",
+      "severity": "high",
+      "quotes": [
+        "S2-Q001",
+        "S2-Q004",
+        "S2-Q007",
+        "S2-Q008"
+      ],
+      "would_change": "R1 should become a small hand-run trial with a stop rule, and must state what differs from a WhatsApp group: a prompt to the crew, a link to the job, and an alert to the owner before invoicing.",
+      "status": "accepted",
+      "response": "The build became a hand-run trial (R3). SOL1 states what differs from a WhatsApp group: tied to a job, an alert the same day, open until priced."
+    },
+    {
+      "id": "X2",
+      "claim": "A record the crew sends to the office does not prove the customer agreed to pay. S1's customer said nobody told her it was extra, and S3's said the fitter told her it was included. The practice reported to stop disputes is a customer signature, so building R1 alongside the test of a text reply risks building the wrong thing.",
+      "severity": "high",
+      "quotes": [
+        "S1-Q013",
+        "S3-Q006",
+        "S3-Q007",
+        "S3-Q011",
+        "S4-Q002"
+      ],
+      "would_change": "R2 should finish before R1's design is fixed, with a signature as the comparison. Customer agreement should be part of the first capture flow.",
+      "status": "accepted",
+      "response": "The customer's yes is part of the trial and of R4. T7 compares text replies with signatures and must pass before R4 starts."
+    },
+    {
+      "id": "X3",
+      "claim": "No crew member was interviewed; every source is an owner, manager or director. The first build depends on crew behaviour, yet the reasons crews skip things are all second-hand. S3's book was used on six of fourteen jobs, and the manager was on site for four of those, so supervision may explain the use better than the tool does.",
+      "severity": "high",
+      "quotes": [
+        "S2-Q011",
+        "S2-Q013",
+        "S3-Q012",
+        "S3-Q013",
+        "S3-Q014",
+        "S1-Q020"
+      ],
+      "would_change": "Add crew interviews and an unsupervised trial ahead of the R1 build. Judge R1 on use when the boss is not there.",
+      "status": "accepted",
+      "response": "The trial runs with the owner off site. Half of the next 8 interviews are with crew members."
+    },
+    {
+      "id": "X4",
+      "claim": "The invoice check is in the wrong place. S5 already knew about the extra and forgot to bill it, and S2 had a photo but found it too late, so capture alone would not have saved either. The target counts extras recorded on site, while the outcome counts extras that reach the invoice, so R1 could hit the target and recover nothing. In fairness, a check cannot find an extra that left no trace, as in S1's case.",
+      "severity": "medium",
+      "quotes": [
+        "S5-Q010",
+        "S2-Q005",
+        "S2-Q007",
+        "S1-Q011",
+        "S1-Q012"
+      ],
+      "would_change": "Move a simple version of R3 into Now, starting with an owner prompt and existing photos. Change the target to extras invoiced, not extras recorded.",
+      "status": "accepted",
+      "response": "The invoice check moved from Next to Now as R2. The outcome counts extras invoiced and paid, not extras recorded."
+    },
+    {
+      "id": "X5",
+      "claim": "Five interviews show that lost extras happen, not how often, and the baseline is unknown. Most losses are single remembered jobs; S1's four jobs come from one manual check. The write-offs in S1-Q014, S2-Q008, S3-Q008 and S5-Q012 are labelled spend but are losses, not money paid for a fix, and nobody was shown to have offered to pay for this one.",
+      "severity": "medium",
+      "quotes": [
+        "S1-Q014",
+        "S1-Q017",
+        "S2-Q008",
+        "S3-Q008",
+        "S5-Q012",
+        "S2-Q009"
+      ],
+      "would_change": "Relabel those quotes as losses. Get a baseline from S2's promised group export and S3's promised duplicate sheets, and ask for a paid pilot before committing the full 12 weeks.",
+      "status": "accepted",
+      "response": "R1 now gives a minimum count from two firms' invoices, chats and calls. Losses have their own evidence type. R4 waits for paid deposits (T3)."
+    },
+    {
+      "id": "X6",
+      "claim": "Disrupted days may be parked too late. S3, inside the target segment, lost a whole morning rearranging four customers, and S4 paid nine men to sit in a van. This is thin: S4 is outside the segment, and S1 fixed a cancellation with two calls. But the roadmap delays even the learning, so the ranking against extras is untested.",
+      "severity": "low",
+      "quotes": [
+        "S3-Q016",
+        "S3-Q017",
+        "S4-Q006",
+        "S1-Q028"
+      ],
+      "would_change": "Move R4's learning into Now as a few questions in the crew and owner interviews. Do not move any scheduling build forward.",
+      "status": "accepted",
+      "response": "The learning is in the next round (guide question 5, test T13). Nothing is built for it."
+    },
+    {
+      "id": "X7",
+      "claim": "The one-week trial is too short to test the failure it names. S1's paper form lasted two weeks, S5's app three weeks and S2's app about a month, so all three might have passed a one-week test. The trial also does not count how many extras really happened, so a crew sending none may have ignored it or had none to send.",
+      "severity": "high",
+      "quotes": [
+        "S1-Q020",
+        "S2-Q012",
+        "S5-Q008"
+      ],
+      "would_change": "Run T4 for at least five weeks, longer than the longest failure, and judge the final weeks. Check the extras sent against jobs, receipts and customers, and score how many real ones were sent.",
+      "status": "accepted",
+      "response": "The trial runs five weeks, is judged on weeks 4 and 5, and counts extras sent against extras found."
+    },
+    {
+      "id": "X8",
+      "claim": "T9 cannot decide whether R2 works. R2 shows the owner photos and asks a question, but T9 also counts a receipt or asking the crew that day as a catch. S1 used wholesaler receipts in the check that found the four jobs, so a pass is close to built in. R2 is also a Now build with no stated rule that it waits for this test.",
+      "severity": "high",
+      "quotes": [
+        "S1-Q016",
+        "S1-Q017"
+      ],
+      "would_change": "Count a catch only if the owner already knew or a photo existed before the invoice went out. Include S2's and S5's missed jobs, and hold the R2 build until the test passes.",
+      "status": "accepted",
+      "response": "T9 now counts a catch only if the owner knew before invoicing, covers 6 jobs from 3 firms and runs in week one. R2's stories are blocked until it passes."
+    },
+    {
+      "id": "X9",
+      "claim": "R2 assumes photos are already attached to jobs, but S2's were in a WhatsApp group and he pays a bookkeeper partly to match them. S1-Q012 is also weak evidence for this item: he was told eleven days after the job, when the invoice had already gone, so asking him earlier would probably have got a no.",
+      "severity": "medium",
+      "quotes": [
+        "S2-Q001",
+        "S2-Q009",
+        "S1-Q011",
+        "S1-Q012"
+      ],
+      "would_change": "Drop S1-Q012 as support for R2. Either start with the owner question alone, or make the matching test T2 a condition of the photo story and include that work in the effort.",
+      "status": "accepted",
+      "response": "R2 starts with the question alone. The photo story and S1-Q012 were dropped."
+    },
+    {
+      "id": "X10",
+      "claim": "T7 says it compares a text reply with a signature, but its pass and kill rules look only at the texted extras. The two groups also run one after the other at a single firm, so a difficult customer or job could decide the result.",
+      "severity": "medium",
+      "quotes": [
+        "S3-Q005",
+        "S3-Q011",
+        "S3-Q012"
+      ],
+      "would_change": "Alternate the two methods across at least two firms and compare disputes in both groups. Treat a small result as a warning sign, not proof, and make it a gate for R3.",
+      "status": "accepted",
+      "response": "T7 alternates both methods at 2 firms, compares them, and gates R4."
+    },
+    {
+      "id": "X11",
+      "claim": "R4 changed from a learning item into a large build, although its evidence did not get stronger. Its largest cost comes from S4, outside the target segment, and S1 handled a cancellation in two calls.",
+      "severity": "low",
+      "quotes": [
+        "S4-Q006",
+        "S3-Q017",
+        "S1-Q028"
+      ],
+      "would_change": "Make R4 a learning item again and propose a build only if T13 passes.",
+      "status": "accepted",
+      "response": "R5 is a learning item again. A build is proposed only if T13 passes."
+    }
+  ],
+  "closing_check": {
+    "roadmap": "d7ba0f743efb",
+    "result": "After version three the reviewer said to start the learning work now, and found no remaining problem serious enough to stop it. It asked for five smaller edits. This version makes those five edits and no others."
+  }
+}

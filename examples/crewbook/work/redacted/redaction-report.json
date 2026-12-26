@@ -1,0 +1,21 @@
+{
+  "files": [
+    "01-electrical.txt",
+    "02-plumbing.txt",
+    "03-kitchens.md",
+    "04-roofing-notes.md",
+    "05-landscaping.vtt"
+  ],
+  "replaced": {
+    "EMAIL": 2,
+    "PHONE": 2,
+    "ADDRESS": 3,
+    "COMPANY": 4,
+    "PERSON": 58,
+    "POSTCODE": 1
+  },
+  "check_by_eye": {
+    "Crewbook": 5,
+    "Leeds": 1
+  }
+}

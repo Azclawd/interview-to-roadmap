@@ -1,0 +1,27 @@
+---
+title: FICTIONAL interview for the Crewbook example
+participant: Dana Whitlock
+company: Whitlock Electrical
+segment: Trades firm, 2 to 10 staff
+role: Owner
+date: 2026-11-03
+interviewer: Sam
+---
+Sam: Thanks for making the time, Dana. Quick look at the concept first. It's an AI assistant that plans your crew's week for you. What do you think?
+Dana: Oh I love that. That's a brilliant idea. The week planning is my least favourite job.
+Sam: Would you use it?
+Dana: Definitely, I'd use that every day. I'd probably pay for it as well to be honest.
+Sam: Good to hear. Tell me about the last job that didn't go to plan.
+Dana: That'd be the Halden Road job, three weeks ago. We quoted for a consumer unit swap. While Kieran was there the customer asked him to add two double sockets and move a light. He did it, because he's nice.
+Sam: What happened next?
+Dana: Nothing, that's the problem. He told me about it eleven days later in the van. I'd already sent the invoice. I rang the customer and she said nobody told her it was extra. I lost £340 on that one, parts and labour.
+Sam: How did you find out normally, before that one?
+Dana: I didn't have a way. Last month I sat down with the bank statement and the wholesaler receipts and went through every job by hand. I found four jobs where we fitted things we never charged for. That took me a whole Saturday.
+Sam: What did you do after that?
+Dana: I made a form on paper for the lads to fill in. Two weeks it lasted. Kieran's came back with coffee on it and nothing written down.
+Sam: And how do you plan the week today?
+Dana: Whiteboard in the kitchen. I take a photo of it on Sunday and send it round. It takes me about twenty minutes. It's fine, it's just boring.
+Sam: What happened the last time the plan changed mid-week?
+Dana: Tuesday just gone. A customer cancelled at eight in the morning, so I rang Kieran and sent him to the next one. Took two calls.
+Sam: Anything else you'd want from us?
+Dana: You should add dark mode. And can you add colour coding for the lads? My number's 07700 900142 if you want to try it on us, or dana@whitlock-electrical.example.

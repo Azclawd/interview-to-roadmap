@@ -1,0 +1,15 @@
+{
+  "name": "azclawd-skills",
+  "description": "Claude skills by Azclawd",
+  "owner": {
+    "name": "Azclawd",
+    "url": "https://github.com/Azclawd"
+  },
+  "plugins": [
+    {
+      "name": "interview-to-roadmap",
+      "source": "./",
+      "description": "Turn customer interviews into a roadmap you can check and a backlog you can import. No quote, no claim."
+    }
+  ]
+}
