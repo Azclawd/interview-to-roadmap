@@ -7,8 +7,8 @@
 Open backlog/backlog.html, pick a tool, download its file, follow three steps.
 
 Each roadmap item becomes an epic. Its test becomes the first ticket. Now builds also get
-their stories, labelled blocked-by-test until the test passes. Exports are refused on HOLD
-or when the synthesis changed after the verdict. --draft exports anyway and marks every title.
+their stories, labelled blocked-by-test until the test passes. On a "learn first" HOLD only the
+research is exported. Exports are refused on any other HOLD, or when the synthesis changed after the verdict. --draft exports anyway and marks every title.
 """
 import argparse
 import csv
@@ -16,9 +16,11 @@ import html
 import io
 import json
 import re
+import sys
 from pathlib import Path
 
-from common import (die, find_pii, fingerprint, item_test, load_json, quotes_by_id, save_json, save_text, sources_of)
+sys.dont_write_bytecode = True  # leave nothing behind in the skill folder
+from common import (die, extra_tests, find_pii, fingerprint, item_test, load_json, quotes_by_id, save_json, save_text, sources_of)
 
 PRIORITY = {"now": "High", "next": "Medium", "later": "Low"}
 AZURE_TYPES = {"agile": ("Epic", "User Story", "Task"), "scrum": ("Epic", "Product Backlog Item", "Product Backlog Item"),
@@ -27,7 +29,7 @@ TEMPLATE = Path(__file__).resolve().parent.parent / "assets" / "backlog-template
 
 
 # ---- one neutral backlog -------------------------------------------------
-def build_items(syn, index, verbatim, draft):
+def build_items(syn, index, verbatim, draft, learn_only=False):
     quotes, n = quotes_by_id(index), index["n_sources"]
     opps = {o["id"]: o for o in syn["opportunities"]}
     prefix = "[DRAFT, NOT VALIDATED] " if draft else ""
@@ -44,8 +46,15 @@ def build_items(syn, index, verbatim, draft):
         rows = [f'"{quotes[q]["text"]}" ({q})' for q in ids] if verbatim else [f"Quote IDs: {', '.join(ids)}"]
         return (f"Evidence (strong from {strong} of {n} interviews)", rows)
 
+    def who(ids):
+        people = {s["id"]: s for s in index["sources"]}
+        return ("Who said it", [f"{sid}: {people[sid]['role']}, {people[sid]['segment']}".replace("not stated, ", "").replace(
+            ", not stated", "").replace("not stated", "interview " + sid[1:]) for sid in sources_of(ids, quotes)])
+
     for horizon in ("now", "next", "later"):
         for road in (r for r in syn["roadmap"] if r["horizon"] == horizon):
+            if learn_only and road["kind"] != "learn":
+                continue
             opp, test = opps[road["opportunity"]], item_test(syn, road)
             tags = [horizon, opp["id"].lower(), f"evidence-{opp['confidence']}"]
             epic = add(key=road["id"], kind="epic", parent=None, horizon=horizon, title=road["title"],
@@ -53,7 +62,7 @@ def build_items(syn, index, verbatim, draft):
                            ("Customer need", [opp["statement"]]),
                            ("Expected outcome", [road["expected_outcome"]]),
                            ("Riskiest assumption", [road["riskiest_assumption"]]),
-                           evidence(road["evidence"])])
+                           evidence(road["evidence"]), who(road["evidence"])])
             add(key=f"{road['id']}-T", kind="test", parent=epic["key"], horizon=horizon,
                 title=f"Test first: {test.get('short', test['assumption'])}", labels=tags + ["discovery"], effort="S",
                 evidence=road["evidence"], sections=[
@@ -61,13 +70,22 @@ def build_items(syn, index, verbatim, draft):
                     ("Pass", [test["pass"]]), ("Stop if", [test["kill"]]),
                     ("Done when", ["The result is written on this ticket",
                                    "The epic is marked go or stop"])])
+            blockers = [f"{road['id']}-T"]
+            for tid, extra in extra_tests(syn, road):
+                blockers.append(f"{road['id']}-{tid}")
+                add(key=blockers[-1], kind="test", parent=epic["key"], horizon=horizon,
+                    title=f"Also test: {extra.get('short', extra['assumption'])}", labels=tags + ["discovery"], effort="S",
+                    evidence=road["evidence"], sections=[
+                        ("Assumption", [extra["assumption"]]), ("Test", [extra["test"]]), ("Pass", [extra["pass"]]),
+                        ("Stop if", [extra["kill"]]), ("Done when", ["The result is written on this ticket"])])
             for i, story in enumerate(road.get("stories", []), 1):
                 add(key=f"{road['id']}-S{i}", kind="story", parent=epic["key"], horizon=horizon, title=story["title"],
                     labels=tags + ["delivery", "blocked-by-test"], effort=story.get("effort", road["effort"]),
                     evidence=story["quotes"], sections=[
                         ("Story", [f"As {story['as']}, I want {story['want']}, so that {story['so']}."]),
                         ("Acceptance criteria", story["acceptance"]),
-                        ("Blocked by", [f"{road['id']}-T. Do not start until that test passes."]),
+                        ("Blocked by", [f"{' and '.join(blockers)}. Do not start until "
+                                        f"{'that test passes' if len(blockers) == 1 else 'they all pass'}."]),
                         evidence(story["quotes"])])
     return items
 
@@ -113,6 +131,13 @@ def make_files(items, azure_process):
     number = {i["key"]: i["number"] for i in items}
     title = {i["key"]: i["title"] for i in items}
     kinds = {"epic": "Epic", "story": "Story", "test": "Task"}
+    epics = {i["key"]: dict(i["sections"]) for i in items if i["kind"] == "epic"}
+
+    def part_of(item):
+        """For tools without epics: carry the epic's need and outcome on every ticket."""
+        epic = epics[item["parent"]]
+        return (f"**Part of:** {title[item['parent']]}\n**Customer need:** {epic['Customer need'][0]}\n"
+                f"**Expected outcome:** {epic['Expected outcome'][0]}\n\n")
     files = {}
 
     width, labels = label_columns(items)
@@ -134,12 +159,12 @@ def make_files(items, azure_process):
     # Trello has no epics, so the epic travels as a label and in the description.
     files["trello.csv"] = to_csv(
         ["List", "Card Name", "Card Description", "Labels"],
-        [[i["horizon"].capitalize(), i["title"], f"**Part of:** {title[i['parent']]}\n\n{as_markdown(i)}",
+        [[i["horizon"].capitalize(), i["title"], f"{part_of(i)}{as_markdown(i)}",
           ", ".join(i["labels"] + epic_label(i))] for i in children])
 
     files["linear.csv"] = to_csv(
         ["Title", "Description", "Priority", "Status", "Assignee", "Labels"],
-        [[i["title"], f"**Part of:** {title[i['parent']]}\n\n{as_markdown(i)}", PRIORITY[i["horizon"]], "Backlog", "",
+        [[i["title"], f"{part_of(i)}{as_markdown(i)}", PRIORITY[i["horizon"]], "Backlog", "",
           ", ".join(i["labels"] + epic_label(i))] for i in children])
 
     epic, story, task = AZURE_TYPES[azure_process]
@@ -158,7 +183,7 @@ def make_files(items, azure_process):
 
     files["gitlab.csv"] = to_csv(
         ["title", "description"],
-        [[i["title"], f"**Part of:** {title[i['parent']]}\n\n{as_markdown(i)}\n\n/label "
+        [[i["title"], f"{part_of(i)}{as_markdown(i)}\n\n/label "
           + " ".join(f'~"{x}"' for x in i["labels"] + epic_label(i))] for i in children])
 
     files["any-tool.csv"] = to_csv(
@@ -224,23 +249,34 @@ def main():
     if not args.draft:
         if not current:
             die("the verdict is missing or older than the synthesis. Run check_evidence.py --stage all again", 1)
-        if qa["verdict"] != "SHIP":
+        if qa["verdict"] != "SHIP" and not qa.get("learn_first"):
             die("the verdict is HOLD. Fix the errors, or use --draft to export tickets marked as not validated", 1)
-    draft = not (current and qa["verdict"] == "SHIP")
+    learn_only = current and bool(qa.get("learn_first"))
+    draft = not learn_only and not (current and qa["verdict"] == "SHIP")
     mode = args.quotes or profile.get("privacy", {}).get("quotes_in_backlog", "ids-only")
 
-    items = build_items(syn, index, mode == "verbatim", draft)
+    items = build_items(syn, index, mode == "verbatim", draft, learn_only)
+    if not items:
+        die("nothing to export: there are no research items in the roadmap", 1)
     files = make_files(items, args.azure_process)
     problems = verify(files, items)
     if problems:
         die("export check failed:\n  " + "\n  ".join(problems), 1)
+
+    if mode != "verbatim":
+        text = json.dumps([i["sections"] for i in items], ensure_ascii=False)
+        leaked = [q["id"] for q in index["quotes"] if len(q["text"].split()) >= 5 and any(
+            " ".join(q["text"].split()[k:k + 5]) in text for k in range(len(q["text"].split()) - 4))]
+        if leaked:
+            print(f"WARNING: tickets repeat customers' words ({', '.join(leaked)}), but the profile allows quote IDs only. "
+                  "Reword the synthesis.")
 
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     for name, text in files.items():
         (out / name).write_text(text, encoding="utf-8", newline="")
     data = {"project": syn["meta"]["project"], "fictional": bool(syn["meta"].get("fictional")),
-            "verdict": "DRAFT" if draft else qa["verdict"], "n": index["n_sources"], "fingerprint": qa["fingerprint"],
+            "verdict": "DRAFT" if draft else "HOLD, LEARN FIRST" if learn_only else qa["verdict"], "n": index["n_sources"], "fingerprint": qa["fingerprint"],
             "quotes": mode, "items": [{**i, "markdown": as_markdown(i)} for i in items],
             "not_building": syn["not_building"]}
     save_json(out / "backlog.json", data)

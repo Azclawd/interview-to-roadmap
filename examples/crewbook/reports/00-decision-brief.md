@@ -12,6 +12,8 @@ Crewbook · 2026-12-26 · n=5 interviews
 
 Strong evidence from 4 of 5 interviews. Confidence high. It is the only need where all 4 target firms lost money on a job they could name, and it moves the outcome directly.
 
+**Against it:** 1 of 5 interviews. S4 has 18 staff and stops work until the customer signs. That is one firm outside the target segment, so it may show a fix rather than disprove the need.
+
 ## Do now
 
 - **Count a month of real extras at two firms** (R1, effort S). First run: Ask S2 and S3 for one month's job list, invoices, chat and signed sheets. For jobs with no extra recorded, call the crew or the customer. List every extra, its price, and whether it was paid. Stop if: 0 or 1 extras were not paid for. Treat this as a reason to check again in R3, not as proof the problem is small.

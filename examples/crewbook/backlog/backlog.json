@@ -3,7 +3,7 @@
   "fictional": true,
   "verdict": "SHIP",
   "n": 5,
-  "fingerprint": "8d7f42e6d8e247a5",
+  "fingerprint": "0029fb70fd033958",
   "quotes": "verbatim",
   "items": [
     {
@@ -51,10 +51,19 @@
             "\"I wrote off £410.\" (S3-Q008)",
             "\"We did it, and I forgot to put it on the bill.\" (S5-Q010)"
           ]
+        ],
+        [
+          "Who said it",
+          [
+            "S1: Owner, Trades firm, 2 to 10 staff",
+            "S2: Owner, Trades firm, 2 to 10 staff",
+            "S3: Operations manager, Trades firm, 2 to 10 staff",
+            "S5: Owner, Trades firm, 2 to 10 staff"
+          ]
         ]
       ],
       "number": 1,
-      "markdown": "**Customer need**\n- I find out about extra work too late to charge for it.\n\n**Expected outcome**\n- We have a minimum count of missed extras to compare against later.\n\n**Riskiest assumption**\n- The losses are regular, and not just the one job each owner remembers.\n\n**Evidence (strong from 4 of 5 interviews)**\n- \"I found four jobs where we fitted things we never charged for.\" (S1-Q017)\n- \"I found the photo two weeks after I invoiced and the customer refused to pay.\" (S2-Q007)\n- \"I wrote off £410.\" (S3-Q008)\n- \"We did it, and I forgot to put it on the bill.\" (S5-Q010)\n\nRef: R1"
+      "markdown": "**Customer need**\n- I find out about extra work too late to charge for it.\n\n**Expected outcome**\n- We have a minimum count of missed extras to compare against later.\n\n**Riskiest assumption**\n- The losses are regular, and not just the one job each owner remembers.\n\n**Evidence (strong from 4 of 5 interviews)**\n- \"I found four jobs where we fitted things we never charged for.\" (S1-Q017)\n- \"I found the photo two weeks after I invoiced and the customer refused to pay.\" (S2-Q007)\n- \"I wrote off £410.\" (S3-Q008)\n- \"We did it, and I forgot to put it on the bill.\" (S5-Q010)\n\n**Who said it**\n- S1: Owner, Trades firm, 2 to 10 staff\n- S2: Owner, Trades firm, 2 to 10 staff\n- S3: Operations manager, Trades firm, 2 to 10 staff\n- S5: Owner, Trades firm, 2 to 10 staff\n\nRef: R1"
     },
     {
       "key": "R1-T",
@@ -154,10 +163,17 @@
             "\"We did it, and I forgot to put it on the bill.\" (S5-Q010)",
             "\"I wrote off £600 because it felt too late to ask.\" (S5-Q012)"
           ]
+        ],
+        [
+          "Who said it",
+          [
+            "S2: Owner, Trades firm, 2 to 10 staff",
+            "S5: Owner, Trades firm, 2 to 10 staff"
+          ]
         ]
       ],
       "number": 3,
-      "markdown": "**Customer need**\n- I find out about extra work too late to charge for it.\n\n**Expected outcome**\n- Extras the owner already knows about reach the invoice. If T9 fails, the engineers support R1 and R3. They do not start R4 early.\n\n**Riskiest assumption**\n- Owners often know about the extra and forget it, as S5 did. This cannot catch one that nobody mentioned, as happened to S1.\n\n**Evidence (strong from 2 of 5 interviews)**\n- \"I found the photo two weeks after I invoiced and the customer refused to pay.\" (S2-Q007)\n- \"We did it, and I forgot to put it on the bill.\" (S5-Q010)\n- \"I wrote off £600 because it felt too late to ask.\" (S5-Q012)\n\nRef: R2"
+      "markdown": "**Customer need**\n- I find out about extra work too late to charge for it.\n\n**Expected outcome**\n- Extras the owner already knows about reach the invoice. If T9 fails, the engineers support R1 and R3. They do not start R4 early.\n\n**Riskiest assumption**\n- Owners often know about the extra and forget it, as S5 did. This cannot catch one that nobody mentioned, as happened to S1.\n\n**Evidence (strong from 2 of 5 interviews)**\n- \"I found the photo two weeks after I invoiced and the customer refused to pay.\" (S2-Q007)\n- \"We did it, and I forgot to put it on the bill.\" (S5-Q010)\n- \"I wrote off £600 because it felt too late to ask.\" (S5-Q012)\n\n**Who said it**\n- S2: Owner, Trades firm, 2 to 10 staff\n- S5: Owner, Trades firm, 2 to 10 staff\n\nRef: R2"
     },
     {
       "key": "R2-T",
@@ -360,10 +376,19 @@
             "\"The other times they said the customer was in a rush, or the book was in the van.\" (S3-Q014)",
             "\"We stopped using it after three weeks because the lads didn't open it.\" (S5-Q008)"
           ]
+        ],
+        [
+          "Who said it",
+          [
+            "S1: Owner, Trades firm, 2 to 10 staff",
+            "S2: Owner, Trades firm, 2 to 10 staff",
+            "S3: Operations manager, Trades firm, 2 to 10 staff",
+            "S5: Owner, Trades firm, 2 to 10 staff"
+          ]
         ]
       ],
       "number": 7,
-      "markdown": "**Customer need**\n- What I ask my crew to write down on site does not get written down.\n\n**Expected outcome**\n- We know whether crews send extras when the owner is not there, before any capture software is built.\n\n**Riskiest assumption**\n- Crews will keep sending extras after the novelty wears off. S1's form lasted two weeks, S5's app three weeks and S2's about a month.\n\n**Evidence (strong from 4 of 5 interviews)**\n- \"Two weeks it lasted.\" (S1-Q020)\n- \"We used it for about a month and I cancelled it.\" (S2-Q012)\n- \"I checked last month and they used it on six jobs out of fourteen.\" (S3-Q012)\n- \"The other times they said the customer was in a rush, or the book was in the van.\" (S3-Q014)\n- \"We stopped using it after three weeks because the lads didn't open it.\" (S5-Q008)\n\nRef: R3"
+      "markdown": "**Customer need**\n- What I ask my crew to write down on site does not get written down.\n\n**Expected outcome**\n- We know whether crews send extras when the owner is not there, before any capture software is built.\n\n**Riskiest assumption**\n- Crews will keep sending extras after the novelty wears off. S1's form lasted two weeks, S5's app three weeks and S2's about a month.\n\n**Evidence (strong from 4 of 5 interviews)**\n- \"Two weeks it lasted.\" (S1-Q020)\n- \"We used it for about a month and I cancelled it.\" (S2-Q012)\n- \"I checked last month and they used it on six jobs out of fourteen.\" (S3-Q012)\n- \"The other times they said the customer was in a rush, or the book was in the van.\" (S3-Q014)\n- \"We stopped using it after three weeks because the lads didn't open it.\" (S5-Q008)\n\n**Who said it**\n- S1: Owner, Trades firm, 2 to 10 staff\n- S2: Owner, Trades firm, 2 to 10 staff\n- S3: Operations manager, Trades firm, 2 to 10 staff\n- S5: Owner, Trades firm, 2 to 10 staff\n\nRef: R3"
     },
     {
       "key": "R3-T",
@@ -466,10 +491,17 @@
             "\"I had nothing in writing so we split it.\" (S3-Q007)",
             "\"I wrote off £410.\" (S3-Q008)"
           ]
+        ],
+        [
+          "Who said it",
+          [
+            "S1: Owner, Trades firm, 2 to 10 staff",
+            "S3: Operations manager, Trades firm, 2 to 10 staff"
+          ]
         ]
       ],
       "number": 9,
-      "markdown": "**Customer need**\n- When a customer disputes an extra, I have nothing to show that they agreed to it.\n\n**Expected outcome**\n- Fewer extras are missed, and fewer are argued over. Starts only if R3 passes, T7 passes and at least 2 of 4 firms pay a deposit (T3).\n\n**Riskiest assumption**\n- A text reply settles the bill as well as a signature does.\n\n**Evidence (strong from 2 of 5 interviews)**\n- \"I rang the customer and she said nobody told her it was extra.\" (S1-Q013)\n- \"She said [PERSON_7] told her it was included.\" (S3-Q006)\n- \"I had nothing in writing so we split it.\" (S3-Q007)\n- \"I wrote off £410.\" (S3-Q008)\n\nRef: R4"
+      "markdown": "**Customer need**\n- When a customer disputes an extra, I have nothing to show that they agreed to it.\n\n**Expected outcome**\n- Fewer extras are missed, and fewer are argued over. Starts only if R3 passes, T7 passes and at least 2 of 4 firms pay a deposit (T3).\n\n**Riskiest assumption**\n- A text reply settles the bill as well as a signature does.\n\n**Evidence (strong from 2 of 5 interviews)**\n- \"I rang the customer and she said nobody told her it was extra.\" (S1-Q013)\n- \"She said [PERSON_7] told her it was included.\" (S3-Q006)\n- \"I had nothing in writing so we split it.\" (S3-Q007)\n- \"I wrote off £410.\" (S3-Q008)\n\n**Who said it**\n- S1: Owner, Trades firm, 2 to 10 staff\n- S3: Operations manager, Trades firm, 2 to 10 staff\n\nRef: R4"
     },
     {
       "key": "R4-T",
@@ -569,10 +601,17 @@
             "\"That took my whole morning.\" (S3-Q017)",
             "\"I spent two hours on the phone moving jobs about, and I still paid nine men to sit in a van.\" (S4-Q006)"
           ]
+        ],
+        [
+          "Who said it",
+          [
+            "S3: Operations manager, Trades firm, 2 to 10 staff",
+            "S4: Director, Trades firm, 11 to 25 staff"
+          ]
         ]
       ],
       "number": 11,
-      "markdown": "**Customer need**\n- When a job moves on the day, I lose hours rearranging everyone.\n\n**Expected outcome**\n- We can say whether this hurts firms with 2 to 10 staff, or only larger ones.\n\n**Riskiest assumption**\n- Firms in the target segment lose hours to this, not two phone calls.\n\n**Evidence (strong from 2 of 5 interviews)**\n- \"The worktop was late, so I rang four customers to shuffle the week.\" (S3-Q016)\n- \"That took my whole morning.\" (S3-Q017)\n- \"I spent two hours on the phone moving jobs about, and I still paid nine men to sit in a van.\" (S4-Q006)\n\nRef: R5"
+      "markdown": "**Customer need**\n- When a job moves on the day, I lose hours rearranging everyone.\n\n**Expected outcome**\n- We can say whether this hurts firms with 2 to 10 staff, or only larger ones.\n\n**Riskiest assumption**\n- Firms in the target segment lose hours to this, not two phone calls.\n\n**Evidence (strong from 2 of 5 interviews)**\n- \"The worktop was late, so I rang four customers to shuffle the week.\" (S3-Q016)\n- \"That took my whole morning.\" (S3-Q017)\n- \"I spent two hours on the phone moving jobs about, and I still paid nine men to sit in a van.\" (S4-Q006)\n\n**Who said it**\n- S3: Operations manager, Trades firm, 2 to 10 staff\n- S4: Director, Trades firm, 11 to 25 staff\n\nRef: R5"
     },
     {
       "key": "R5-T",

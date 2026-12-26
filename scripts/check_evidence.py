@@ -15,10 +15,11 @@ import re
 import sys
 from pathlib import Path
 
+sys.dont_write_bytecode = True  # leave nothing behind in the skill folder
 from build_quote_index import parse_turns, read_header
-from common import (CONFIDENCE, HORIZONS, RISKS, SMALL_N, confidence_ceiling, die, find_pii, fingerprint, item_test,
+from common import (CONFIDENCE, HORIZONS, RISKS, SMALL_N, confidence_ceiling, die, extra_tests, find_pii, fingerprint, index_stamp, item_test,
                     lint_question, load_json, natural_key, quotes_by_id, roadmap_stamp, save_json, solution_shaped, sources_of,
-                    walk_strings)
+                    thin_evidence, walk_strings)
 
 STAGES = ("index", "opportunities", "tree", "roadmap", "all")
 PERCENT = re.compile(r"\d\s?%|\bper ?cent\b", re.I)
@@ -34,7 +35,7 @@ class Gate:
         self.transcripts = transcripts
         self.quotes = quotes_by_id(index)
         self.n = index["n_sources"]
-        self.errors, self.warnings, self.passed = [], [], []
+        self.errors, self.warnings, self.passed, self.holds = [], [], [], []
         self.opps = {o.get("id"): o for o in synthesis.get("opportunities", [])}
 
     def error(self, code, where, message):
@@ -69,6 +70,15 @@ class Gate:
             self.error("E01", "index", "the index has no quotes")
         if len(self.quotes) != len(self.index["quotes"]):
             self.error("E01", "index", "duplicate quote IDs")
+        if self.syn and self.syn.get("meta", {}).get("index") != index_stamp(self.index):
+            self.error("E01", "meta.index", "the synthesis was written against different quote numbering, so its citations may "
+                                            f"point at the wrong quotes. Check them, then set meta.index to {index_stamp(self.index)}")
+        for planted in self.index.get("planted_instructions", []):
+            self.warn("W09", planted["source"], f"holds text aimed at an AI, which was not followed: \"{planted['text']}\"")
+        for source in self.index["sources"]:
+            if not source["quotes"]:
+                self.error("E01", source["id"], f"{source['file']} gave no quotes, so this interview would be silently ignored. "
+                                                f"Fix its speaker labels, or leave the file out and say so")
         originals = {s["id"]: s["text"] for s in self.index["sources"]}
         if self.transcripts:
             for source in self.index["sources"]:
@@ -76,8 +86,12 @@ class Gate:
                 if not path.exists():
                     self.error("E01", source["id"], f"source file {source['file']} is missing")
                     continue
-                _, body = read_header(path.read_text(encoding="utf-8-sig"))
-                originals[source["id"]] = re.sub(r"\s+", " ", " ".join(t for _, t in parse_turns(body)))
+                header, body = read_header(path.read_text(encoding="utf-8-sig"))
+                originals[source["id"]] = re.sub(r"\s+", " ", " ".join(t for _, t in parse_turns(body, header)))
+        strong = {q["source"] for q in self.quotes.values() if q["strength"] == "strong"}
+        if len(strong) < 2:
+            self.warn("W07", "index", f"only {len(strong)} of {self.n} interviews hold strong evidence, so the most this can "
+                                      "support is more research")
         for quote in self.quotes.values():
             if quote["text"] not in originals.get(quote["source"], ""):
                 self.error("E01", quote["id"], "quote text is not in its source word for word")
@@ -166,12 +180,15 @@ class Gate:
         if not tree.get("target_reason"):
             self.error("E09", "tree", "no reason given for choosing the target opportunity")
         solutions = tree.get("solutions", [])
+        if thin_evidence(self.syn, self.quotes) and not solutions:
+            return  # too early to design solutions
         mechanisms = {s.get("mechanism", "").strip().lower() for s in solutions}
         if len(solutions) < 3 or len(mechanisms) < 3 or "" in mechanisms:
             self.error("E09", "tree", f"needs 3 solutions with different mechanisms (has {len(solutions)}, "
                                       f"{len(mechanisms - {''})} different)")
         for solution in solutions:
             sid, tests = solution.get("id", "solution ?"), solution.get("tests", [])
+            self.cite("E09", f"{sid}.evidence", solution.get("evidence"), need=False)
             missing = [r for r in RISKS if r not in {t.get("risk") for t in tests}]
             if missing:
                 self.error("E10", sid, f"no assumption test for {', '.join(missing)}")
@@ -217,9 +234,14 @@ class Gate:
                 self.error("E12", rid, "has no test that runs before building")
             else:
                 self.check_test(f"{rid}.test", test)
+            for tid, extra in extra_tests(self.syn, item):
+                if not extra:
+                    self.error("E12", rid, f"also_needs {tid}, which is not a test in the tree")
+                else:
+                    self.check_test(f"{rid}.{tid}", extra)
             strong = sources_of(item.get("evidence", []), self.quotes, only_strong=True)
-            if item.get("horizon") == "now" and len(strong) < 2:
-                self.error("E13", rid, f"is in Now on strong evidence from {len(strong)} interview(s). It needs 2")
+            if item.get("horizon") == "now" and item.get("kind") == "build" and len(strong) < 2:
+                self.error("E13", rid, f"is a Now build on strong evidence from {len(strong)} interview(s). It needs 2")
             if item.get("horizon") == "now" and item.get("kind") == "build" and self.n < 3:
                 self.error("E13", rid, f"commits to a build with n={self.n}. With under 3 interviews, Now can only learn")
             if item.get("horizon") == "now" and item.get("kind") == "build":
@@ -231,6 +253,12 @@ class Gate:
                     self.cite("E14", where, story.get("quotes"))
                     if not all(story.get(k) for k in ("title", "as", "want", "so")) or len(story.get("acceptance", [])) < 2:
                         self.error("E14", where, "needs title, as, want, so and at least 2 acceptance criteria")
+        if thin_evidence(self.syn, self.quotes):
+            self.holds.append("Learn first. Fewer than 2 interviews show the target need with strong evidence, so nothing here is "
+                              "ready to build. The research in Now can start, and is what would change this.")
+            for item in items:
+                if item.get("kind") == "build" and item.get("horizon") != "later":
+                    self.error("E13", item.get("id", "item ?"), "is a build, but the evidence only supports learning. Move it to Later")
         if self.n < 5:
             self.warn("W03", "roadmap", f"n={self.n}. Treat every item as a bet until the next round is done")
 
@@ -281,6 +309,8 @@ class Gate:
         if not self.blind:
             self.error("E19", "blind pass", "has not been run. Without an adversarial read there is no SHIP")
             return
+        if self.blind.get("independent") is not True:
+            self.warn("W06", "blind pass", "was not done by an independent reviewer. Ask a colleague to argue against this too")
         if not self.blind.get("opposing_roadmap") or not self.blind.get("objections"):
             self.error("E19", "blind pass", "needs an opposing_roadmap and objections")
         for objection in self.blind.get("objections", []):
@@ -321,7 +351,9 @@ class Gate:
             self.run({"E11": "Every roadmap item has a complete evidence trail",
                       "E12": "Every roadmap item has a test before building",
                       "E13": "Now items clear the evidence bar",
-                      "E14": "Now builds have backlog-ready stories",
+                      "E14": "Now builds have backlog-ready stories" if any(
+                          i.get("kind") == "build" and i.get("horizon") == "now" for i in self.syn.get("roadmap", []))
+                      else "Not applicable: no builds in Now",
                       "E15": "The not-building list is filled in and reasoned"}, self.check_roadmap, self.check_kills)
         if level >= 4:
             self.run({"E16": "Every team belief was audited",
@@ -338,6 +370,7 @@ def main():
     parser.add_argument("--profile")
     parser.add_argument("--blind")
     parser.add_argument("--transcripts", help="redacted source folder, to re-check quotes against the originals")
+    parser.add_argument("--stamp", action="store_true", help="only print the roadmap stamp for the closing check")
     parser.add_argument("--stage", choices=STAGES, default="all")
     parser.add_argument("--out", help="write the full report as JSON")
     args = parser.parse_args()
@@ -345,15 +378,21 @@ def main():
         die("--synthesis is required after the index stage")
     index = load_json(args.index)
     synthesis = load_json(args.synthesis) if args.synthesis else {}
+    if args.stamp:
+        print(roadmap_stamp(synthesis))
+        return
     profile = load_json(args.profile) if args.profile else {}
     blind = load_json(args.blind) if args.blind and Path(args.blind).exists() else None
     gate = Gate(index, synthesis, profile, blind, args.transcripts)
     gate.execute(args.stage)
     if args.stage == "all" and not args.profile:
         gate.error("E16", "profile", "no profile given, so team beliefs cannot be audited")
-    verdict = ("HOLD" if gate.errors else "SHIP") if args.stage == "all" else ("FAIL" if gate.errors else "PASS")
+    elif args.stage == "all" and not profile.get("outcome", {}).get("metric"):
+        gate.warn("W08", "profile", "no outcome metric, so nobody can tell later whether this worked")
+    verdict = ("HOLD" if gate.errors or gate.holds else "SHIP") if args.stage == "all" else ("FAIL" if gate.errors else "PASS")
     report = {
         "verdict": verdict, "stage": args.stage, "n_interviews": gate.n,
+        "independent_review": bool(blind and blind.get("independent") is True), "learn_first": bool(gate.holds) and not gate.errors, "holds": gate.holds,
         "errors": gate.errors, "warnings": gate.warnings,
         "passed": sorted(gate.passed, key=lambda p: natural_key(p["check"])),
         "fingerprint": fingerprint(args.index, args.synthesis) if args.synthesis else fingerprint(args.index),
@@ -362,10 +401,12 @@ def main():
         save_json(args.out, report)
     print(f"{verdict}  stage={args.stage}  n={gate.n}  passed={len(report['passed'])}  "
           f"errors={len(gate.errors)}  warnings={len(gate.warnings)}")
+    for reason in gate.holds:
+        print(f"  HOLD  {reason}")
     for label, rows in (("ERROR", gate.errors), ("warn ", gate.warnings)):
         for row in rows:
             print(f"  {label} {row['check']} {row['where']}: {row['message']}")
-    sys.exit(1 if gate.errors else 0)
+    sys.exit(1 if verdict in ("HOLD", "FAIL") else 0)
 
 
 if __name__ == "__main__":

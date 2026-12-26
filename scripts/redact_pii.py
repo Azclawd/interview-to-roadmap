@@ -12,9 +12,11 @@ Money, dates and durations stay, because they are evidence.
 """
 import argparse
 import re
+import sys
 from pathlib import Path
 
-from build_quote_index import INTERVIEWER_LABELS, PARTICIPANT_LABELS, detect_speakers, read_header
+sys.dont_write_bytecode = True  # leave nothing behind in the skill folder
+from build_quote_index import detect_speakers, generic_label, read_header
 from common import die, find_pii, load_json, natural_key, save_json, save_text
 
 TEXT_SUFFIXES = {".txt", ".md", ".vtt", ".srt", ".text"}
@@ -24,7 +26,8 @@ Last My No Not Now Of Oh OK Okay On One Or Our She So Some That That's The Their
 This Those To Two Was We We'd We'll We're We've Well Were What When Where Which Who Why With Yeah Yes You Your
 Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March April May June July August September
 October November December Interviewer Participant Speaker Q WhatsApp Excel Google Word Gmail Outlook iPhone Android
-VAT UK PDF SMS GPS Christmas Easter
+VAT UK PDF SMS GPS Christmas Easter Instagram Facebook Zoom Teams Otter
+Notes Note Transcript Call Interview Meeting Recording Audio Session
 """.split())
 
 
@@ -78,10 +81,26 @@ class Redactor:
             if value in text:
                 text = text.replace(value, self.token(kind, value))
         for name, kind in self.names:
-            pattern = rf"(?<!\[)\b{re.escape(name)}\b"
+            pattern = rf"(?<!\[)\b(?:{re.escape(name)}|{re.escape(name.upper())})\b"
             if re.search(pattern, text):
                 text = re.sub(pattern, lambda m: self.name_token(name, kind), text)
         return text
+
+
+def names_in_filename(path, text):
+    """Words in a file name that also appear capitalised in the text: often the customer's name."""
+    words = re.findall(r"[A-Za-z]{3,}", path.stem)
+    return [w.capitalize() for w in words if re.search(rf"\b(?:{w.capitalize()}|{w.upper()})\b", text)
+            and w.capitalize() not in COMMON_WORDS]
+
+
+def clean_filename(path, redactor):
+    """File names travel with the work, so they must not carry a name either."""
+    stem = path.stem
+    for name, kind in redactor.names:
+        if re.search(rf"(?<![A-Za-z]){re.escape(name)}(?![A-Za-z])", stem, re.I):
+            stem = re.sub(rf"(?<![A-Za-z]){re.escape(name)}(?![A-Za-z])", redactor.name_token(name, kind).strip("[]"), stem, flags=re.I)
+    return stem + path.suffix
 
 
 def leftovers(text):
@@ -111,16 +130,24 @@ def redact(files, out_dir, names, keep_map=False):
                 redactor.add_name(header[key])
                 redactor.add_name(header[key].split()[0])
         for speaker in detect_speakers(text):
-            if speaker.lower() not in INTERVIEWER_LABELS | PARTICIPANT_LABELS:
+            if not generic_label(speaker):
                 redactor.add_name(speaker)
                 redactor.add_name(speaker.split()[0])
 
     out_dir = Path(out_dir)
+    renamed = {}
     remaining, report = {}, {"files": [], "replaced": {}, "check_by_eye": {}}
     for path, text in raw.items():
         clean = redactor.run(text)
-        save_text(out_dir / path.name, clean)
-        report["files"].append(path.name)
+        file_name = clean_filename(path, redactor)
+        while file_name in report["files"]:
+            file_name = f"{Path(file_name).stem}-2{path.suffix}"
+        save_text(out_dir / file_name, clean)
+        report["files"].append(file_name)
+        if file_name != path.name:
+            renamed[path.name] = file_name
+        for word in names_in_filename(path, clean):
+            remaining[word] = remaining.get(word, 0) + 1
         for word, count in leftovers(clean).items():
             remaining[word] = remaining.get(word, 0) + count
         still = find_pii(clean)
@@ -132,7 +159,7 @@ def redact(files, out_dir, names, keep_map=False):
     if keep_map:
         save_json(out_dir / "pii-map.private.json",
                   {token: value for (_, value), token in redactor.tokens.items()})
-    return report
+    return report, renamed
 
 
 def main():
@@ -150,9 +177,11 @@ def main():
         names += [n for n in Path(args.names_file).read_text(encoding="utf-8").splitlines() if n.strip()]
     if args.profile:
         names += load_json(args.profile).get("privacy", {}).get("names_to_redact", [])
-    report = redact(input_files(args.inputs), args.out, names, args.keep_map)
+    report, renamed = redact(input_files(args.inputs), args.out, names, args.keep_map)
     replaced = ", ".join(f"{v} {k}" for k, v in sorted(report["replaced"].items())) or "nothing"
     print(f"Redacted {len(report['files'])} files. Replaced: {replaced}.")
+    for old, new in renamed.items():  # shown once and not saved, because it says who is who
+        print(f"  {old} is now {new}")
     if report["check_by_eye"]:
         print("Check by eye (may be names): " + ", ".join(list(report["check_by_eye"])[:25]))
 

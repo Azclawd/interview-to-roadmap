@@ -5,9 +5,11 @@
       --qa work/qa-report.json --blind work/blind-pass.json --out reports/
 """
 import argparse
+import sys
 from pathlib import Path
 
-from common import (confidence_ceiling, fingerprint, item_test, load_json, natural_key, quotes_by_id, save_text,
+sys.dont_write_bytecode = True  # leave nothing behind in the skill folder
+from common import (confidence_ceiling, extra_tests, fingerprint, item_test, load_json, natural_key, quotes_by_id, save_text,
                     sources_of)
 
 HORIZON_TITLES = {"now": "Now", "next": "Next", "later": "Later"}
@@ -41,16 +43,22 @@ class Reports:
             return "**QA verdict: not run yet.** Do not act on this."
         errors = len(self.qa["errors"])
         if self.qa["verdict"] == "SHIP":
-            return f"**QA verdict: SHIP.** {len(self.qa['passed'])} checks passed, {len(self.qa['warnings'])} warnings."
+            alone = "" if self.qa.get("independent_review") else (" **Not independently reviewed:** the author checked their own "
+                                                                  "work, so ask a colleague to argue against it.")
+            return f"**QA verdict: SHIP.**{alone} {len(self.qa['passed'])} checks passed, {len(self.qa['warnings'])} warnings."
+        if self.qa.get("learn_first"):
+            return f"**QA verdict: HOLD. {self.qa['holds'][0]}**"
         return f"**QA verdict: {self.qa['verdict']}.** {errors} problem{'s' * (errors != 1)} to fix before acting on this."
 
     def brief(self):
         target = self.opps[self.syn["tree"]["target"]]
         now = [i for i in self.syn["roadmap"] if i["horizon"] == "now"]
         lines = self.head("Decision brief") + [self.verdict_line(), "", f"**Decision:** {self.meta['decision']}", "",
-                                              f"**Go after this need first:** {target['statement']}", "",
+                                              f"**{'Need to look into' if self.qa and self.qa.get('learn_first') else 'Go after this need first'}:** {target['statement']}", "",
                                               f"Strong evidence from {self.count(target['supporting'], True)} interviews. "
                                               f"Confidence {target['confidence']}. {self.syn['tree']['target_reason']}", "",
+                                              f"**Against it:** {self.count(target.get('contradicting', []))} interviews. "
+                                              f"{target.get('contradiction_note', '')}", "",
                                               "## Do now", ""]
         for item in now:
             test = item_test(self.syn, item)
@@ -63,6 +71,8 @@ class Reports:
             lines += ["", "## Beliefs the evidence contradicts", ""]
             lines += [f"- {b['belief']} {b['note']}" for b in wrong]
         lines += ["", "## Biggest thing we still do not know", "", self.syn["next_round"]["gaps"][0]["gap"]]
+        if self.qa and self.qa["verdict"] == "HOLD":
+            lines += ["", "## Cheapest way to change this verdict", "", self.syn["next_round"]["sample"]]
         return lines
 
     def ledger(self):
@@ -84,6 +94,9 @@ class Reports:
                 used.setdefault(qid, []).append(f"against {opp['id']}")
         for key, title in (("strong", "Strong evidence: things that happened, money and time spent, workarounds, commitments"),
                            ("quarantined", "Quarantined"), ("weak", "Weak evidence: opinions and context")):
+            if not tally[key]:
+                lines += [f"## {title}", "", "None.", ""]
+                continue
             lines += [f"## {title}", "", "| ID | Quote | Type | Used in |", "|---|---|---|---|"]
             for q in tally[key]:
                 note = f"{q['type']}*" if q.get("override_reason") else q["type"]
@@ -147,7 +160,8 @@ class Reports:
             lines.append(f"  - **{o['id']}{' (target)' if chosen else ''}:** {o['statement']}")
             if chosen:
                 for s in tree["solutions"]:
-                    lines.append(f"    - **{s['id']}: {s['title']}.** {s['how']}")
+                    lines.append(f"    - **{s['id']}: {s['title']}.** {s['how']}"
+                                 + (f" Seen working: {self.cite(s['evidence'])}." if s.get("evidence") else ""))
                     lines += [f"      - {t['id']} ({t['risk']}, {t['cost_days']:g} days): {t['test']}" for t in s["tests"]]
         lines += ["", f"**Why this target:** {tree['target_reason']}", "", "```mermaid", "flowchart TD",
                   f'  OUT["Outcome: {self.safe(outcome["metric"])}"]']
@@ -186,7 +200,8 @@ class Reports:
                           f"- **Effort:** {i['effort']} · **Type:** {i['kind']}",
                           f"- **Riskiest assumption:** {i['riskiest_assumption']}",
                           f"- **Test before building:** {test['test']}",
-                          f"- **Pass:** {test['pass']} **Kill:** {test['kill']}", ""]
+                          f"- **Pass:** {test['pass']} **Kill:** {test['kill']}"]
+                lines += [f"- **Also needs {tid}:** {t['test']} Pass: {t['pass']}" for tid, t in extra_tests(self.syn, i)] + [""]
                 for story in i.get("stories", []):
                     lines += [f"**Story: {story['title']}.** As {story['as']}, I want {story['want']}, so that {story['so']}.", ""]
                     lines += [f"- {a}" for a in story["acceptance"]] + [""]

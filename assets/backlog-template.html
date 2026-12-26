@@ -97,11 +97,12 @@ $('sub').textContent = `QA verdict: ${DATA.verdict}. ${count('epic')} epics, ${c
 if (DATA.fictional) $('sub').textContent += ' Fictional example data.';
 if (DATA.verdict === 'DRAFT') $('notice').append(el('p', 'These tickets come from a roadmap that did not pass the evidence check. Every title is marked. Do not commit a team to them.', 'notice'));
 Object.keys(TOOLS).forEach(n => { const b = el('button', n); b.onclick = () => pick(n); $('tools').append(b); });
+if (DATA.verdict.includes('LEARN')) $('notice').append(el('p', 'The evidence is too thin to build on yet, so these tickets are research only. They are what would change that.', 'notice'));
 ['now', 'next', 'later'].forEach(h => {
   const col = el('section'); col.append(el('h3', h[0].toUpperCase() + h.slice(1)));
   DATA.items.filter(i => i.horizon === h && i.kind === 'epic').forEach(epic => {
     const box = el('div', '', 'epic'); box.append(el('strong', epic.title));
-    box.append(el('span', `Effort ${epic.effort}. Evidence: ${epic.evidence.length} quotes.`, 'soft'));
+    box.append(el('span', `Effort ${epic.effort}. Evidence: ${epic.evidence.length} quote${epic.evidence.length === 1 ? "" : "s"}.`, 'soft'));
     [epic, ...DATA.items.filter(i => i.parent === epic.key)].forEach(i => {
       const d = el('details'), s = el('summary');
       if (i.kind !== 'epic') s.append(el('span', i.kind === 'test' ? 'Test' : 'Story', 'kind ' + i.kind));

@@ -1,37 +1,46 @@
 {
   "S1-Q020": {
+    "quote": "Two weeks it lasted.",
     "type": "past-behaviour",
     "reason": "Answers 'what did you do after that': the paper form was used for two weeks, then dropped"
   },
   "S1-Q021": {
+    "quote": "[PERSON_2]'s came back with coffee",
     "type": "past-behaviour",
     "reason": "Describes what happened to one real form"
   },
   "S1-Q028": {
+    "quote": "Took two calls.",
     "type": "past-behaviour",
     "reason": "Describes Tuesday's cancellation"
   },
   "S2-Q002": {
+    "quote": "Three hours.",
     "type": "spend",
     "reason": "Time spent last Sunday, answering a question about that evening"
   },
   "S2-Q004": {
+    "quote": "Customer says while you're here",
     "type": "context",
     "reason": "Describes how it goes in general, not one event"
   },
   "S3-Q003": {
+    "quote": "[PERSON_7] agreed it on the",
     "type": "past-behaviour",
     "reason": "What the fitter did on that job"
   },
   "S5-Q019": {
+    "quote": "To be fair I've not",
     "type": "opinion",
     "reason": "Her own view that she has not needed the map she asked for"
   },
   "S2-Q008": {
+    "quote": "That was £185.",
     "type": "loss",
     "reason": "The amount the customer refused to pay"
   },
   "S1-Q017": {
+    "quote": "I found four jobs where",
     "type": "loss",
     "reason": "Four jobs with work that was never charged for"
   }

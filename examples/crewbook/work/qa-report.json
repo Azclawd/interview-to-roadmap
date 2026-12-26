@@ -2,6 +2,9 @@
   "verdict": "SHIP",
   "stage": "all",
   "n_interviews": 5,
+  "independent_review": true,
+  "learn_first": false,
+  "holds": [],
   "errors": [],
   "warnings": [
     {
@@ -108,5 +111,5 @@
       "title": "Blind adversarial pass run and answered"
     }
   ],
-  "fingerprint": "8d7f42e6d8e247a5"
+  "fingerprint": "0029fb70fd033958"
 }

@@ -3,7 +3,7 @@
 Updated 2026-12-26. Edit this by telling the skill what changed.
 
 - **Product:** Job management for small UK trades firms (stage: beta)
-- **Decision to inform:** What the team builds in the first quarter of 2027, and whether the AI scheduling assistant is it
+- **Decision to inform:** What the team builds in the first quarter of 2027, and whether the AI scheduling assistant is it. Decide by: not set
 - **Outcome metric:** Extra work agreed on site that reaches the invoice. Baseline: unknown, no firm tracks it today. Target: every extra recorded before the crew leaves site
 - **Target segment:** Owner-run trades firms with 2 to 10 staff
 - **Evidence held:** interviews
@@ -22,7 +22,4 @@ Updated 2026-12-26. Edit this by telling the skill what changed.
 
 ## Assumed, not told
 
-- evidence_held
-- privacy.redact_names
-- privacy.redact_companies
-- backlog.item_types
+- decide_by

@@ -5,6 +5,7 @@
     "stage": "beta"
   },
   "decision": "What the team builds in the first quarter of 2027, and whether the AI scheduling assistant is it",
+  "decide_by": "not set",
   "outcome": {
     "metric": "Extra work agreed on site that reaches the invoice",
     "baseline": "unknown, no firm tracks it today",
@@ -62,9 +63,30 @@
   },
   "updated": "2026-12-26",
   "assumed_defaults": [
+    "decide_by"
+  ],
+  "told": [
+    "backlog.item_types",
+    "backlog.tool",
+    "beliefs",
+    "capacity.team",
+    "capacity.timeframe",
+    "decision",
     "evidence_held",
-    "privacy.redact_names",
+    "interviews.count",
+    "interviews.format",
+    "interviews.source",
+    "outcome.baseline",
+    "outcome.metric",
+    "outcome.target",
+    "privacy.consent",
+    "privacy.names_to_redact",
+    "privacy.quotes_in_backlog",
     "privacy.redact_companies",
-    "backlog.item_types"
+    "privacy.redact_names",
+    "product.description",
+    "product.name",
+    "product.stage",
+    "segment"
   ]
 }

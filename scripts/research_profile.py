@@ -10,18 +10,21 @@ skill's own folder, so each project keeps its own profile.
 """
 import argparse
 import json
+import sys
 from datetime import date
 from pathlib import Path
 
+sys.dont_write_bytecode = True  # leave nothing behind in the skill folder
 from common import load_json, save_json, save_text
 
 DEFAULTS = {
     "product": {"name": "", "description": "", "stage": "pre-launch"},
     "decision": "",
+    "decide_by": "not set",
     "outcome": {"metric": "", "baseline": "unknown", "target": "not set"},
     "segment": "",
-    "evidence_held": ["interviews"],
-    "interviews": {"count": 0, "source": "unknown", "format": "transcripts"},
+    "evidence_held": [],
+    "interviews": {"count": 0, "source": "unknown", "format": "unknown"},
     "privacy": {"redact_names": True, "redact_companies": True, "quotes_in_backlog": "ids-only",
                 "consent": "not confirmed", "names_to_redact": []},
     "capacity": {"team": "unknown", "timeframe": "one quarter"},
@@ -55,6 +58,15 @@ def normalise(profile):
     return profile
 
 
+def paths(data, path=""):
+    """Dotted names of everything the user actually answered."""
+    found = []
+    for key, value in data.items():
+        here = f"{path}.{key}" if path else key
+        found += paths(value, here) if isinstance(value, dict) else ([here] if value not in (None, "") else [])
+    return found
+
+
 def defaulted(profile, base=None, path=""):
     """Fields still at their default, so the skill can say which answers it assumed."""
     found = []
@@ -62,7 +74,7 @@ def defaulted(profile, base=None, path=""):
         here = f"{path}.{key}" if path else key
         if isinstance(value, dict):
             found += defaulted(profile, value, here)
-        elif get(profile, here) == value and value not in ("", 0, []):
+        elif here not in profile.get("told", []) and get(profile, here) == value and value not in ("", 0, []):
             found.append(here)
     return found
 
@@ -71,12 +83,13 @@ def to_markdown(p):
     lines = [f"# Research profile: {p['product']['name'] or 'unnamed product'}", "",
              f"Updated {p['updated']}. Edit this by telling the skill what changed.", "",
              f"- **Product:** {p['product']['description'] or 'not given'} (stage: {p['product']['stage']})",
-             f"- **Decision to inform:** {p['decision'] or 'not given'}",
+             f"- **Decision to inform:** {p['decision'] or 'not given'}. Decide by: {p['decide_by']}",
              f"- **Outcome metric:** {p['outcome']['metric'] or 'not given'}. Baseline: {p['outcome']['baseline']}. "
              f"Target: {p['outcome']['target']}",
              f"- **Target segment:** {p['segment'] or 'not given'}",
-             f"- **Evidence held:** {', '.join(p['evidence_held'])}",
-             f"- **Interviews:** {p['interviews']['count']}, {p['interviews']['format']}, from {p['interviews']['source']}",
+             f"- **Evidence held:** {', '.join(p['evidence_held']) or 'none yet'}",
+             f"- **Interviews:** " + (f"{p['interviews']['count']}, {p['interviews']['format']}, from {p['interviews']['source']}"
+                                     if p['interviews']['count'] else "none yet"),
              f"- **Privacy:** consent {p['privacy']['consent']}; quotes in backlog tools: {p['privacy']['quotes_in_backlog']}",
              f"- **Capacity:** {p['capacity']['team']}, {p['capacity']['timeframe']}",
              f"- **Backlog tool:** {p['backlog']['tool']}", "", "## What the team believes today", ""]
@@ -118,7 +131,9 @@ def main():
 
     profile = merge(json.loads(json.dumps(DEFAULTS)), current or {})
     if args.command == "save":
-        merge(profile, load_json(args.values[0]) if args.values else parser.error("save needs a JSON file"))
+        answers = load_json(args.values[0]) if args.values else parser.error("save needs a JSON file")
+        merge(profile, answers)
+        profile["told"] = sorted(set(profile.get("told", [])) | set(paths(answers)))
     else:
         if len(args.values) != 2:
             parser.error("set needs a field and a value")
@@ -129,6 +144,7 @@ def main():
             node[parts[-1]] = json.loads(args.values[1])
         except json.JSONDecodeError:
             node[parts[-1]] = args.values[1]
+        profile["told"] = sorted(set(profile.get("told", [])) | {args.values[0]})
     write(profile, folder)
     gaps = [field for field in REQUIRED if not get(profile, field)]
     print(f"Saved {path}." + (f" Still missing: {', '.join(gaps)}." if gaps else " Complete."))

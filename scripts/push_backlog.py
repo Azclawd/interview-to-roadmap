@@ -15,8 +15,10 @@ import subprocess
 import urllib.error
 import urllib.parse
 import urllib.request
+import sys
 from pathlib import Path
 
+sys.dont_write_bytecode = True  # leave nothing behind in the skill folder
 from common import die, load_json, save_json
 
 TRELLO = "https://api.trello.com/1"

@@ -126,7 +126,7 @@ Open `backlog.html`, pick your tool, download one file and follow three steps. N
 
 If your tool is connected to Claude, ask Claude to create the tickets. It shows you the list and waits for your yes.
 
-**Tests come first.** Each item brings its test as the first ticket, and stories are labelled `blocked-by-test` until it passes. A roadmap on HOLD will not export unless you ask for a draft, and then every title says so.
+**Tests come first.** Each item brings its test as the first ticket, and stories are labelled `blocked-by-test` until it passes. If the evidence is too thin, only the research tickets are exported. A roadmap that fails the check will not export unless you ask for a draft, and then every title says so.
 
 ## How it works
 
@@ -151,7 +151,7 @@ flowchart LR
 
 A feature request is a clue, so it is translated back to the need behind it. Small samples are written as "3 of 5", never as a percentage.
 
-**The QA gate** has two halves. A script runs 19 checks, such as whether every quote is word for word and whether anyone who disagreed is shown. Then a reviewer who has not seen the reasoning argues for the opposite roadmap. You must answer every serious objection.
+**The QA gate** has two halves. A script runs 19 checks, such as whether every quote is word for word and whether anyone who disagreed is shown. Then a reviewer who has not seen the reasoning argues for the opposite roadmap. Every serious objection needs an answer. If nobody independent did the review, the verdict says so.
 
 ### Is it better than just asking Claude?
 
@@ -204,9 +204,11 @@ examples/crewbook/run.sh
 | What you see | What to do |
 |---|---|
 | Claude summarises without using the skill | Say "use interview-to-roadmap". In the app, check that it is enabled |
+| "The synthesis was written against different quote numbering" | An interview was added or renamed. Ask Claude to re-check its citations and run the gate again |
 | "No quotable statements" for a file | Start each turn with the speaker's name and a colon, or put quotes in quotation marks |
 | A compliment is counted as evidence, or the other way round | Tell Claude which quote and why. It records the correction |
-| HOLD | Read the reasons. Two or three more interviews are often the cheapest fix, and the next-round guide is written for that |
+| HOLD, learn first | The evidence is too thin to build on. You still get a backlog, with the research that would change that |
+| HOLD, with errors | Read the reasons. Two or three more interviews are often the cheapest fix, and the next-round guide is written for that |
 | "The verdict is missing or older than the synthesis" | Something changed after the check. Ask Claude to run the gate again |
 | Jira drops the links to epics | Use `jira.csv` with the admin CSV import, and map Work item ID and Parent |
 
@@ -228,7 +230,7 @@ python3 -m unittest discover tests
 .github/package.sh   # rebuilds the file people download
 ```
 
-The tests cover interviews full of praise, people who contradict each other, a sample of two, a flood of feature requests, and attempts to cheat the example. Use only invented people in test data.
+The tests cover interviews full of praise, people who contradict each other, a sample of two, a flood of feature requests, instructions planted for an AI, and attempts to cheat the example. Use only invented people in test data.
 
 <details>
 <summary><b>What is in this repo</b></summary>

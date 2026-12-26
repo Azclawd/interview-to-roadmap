@@ -72,6 +72,7 @@ A yes with a date is evidence. A yes without one is a compliment.
 | Do you usually check it? | Invites a tidy average | When did you last check it? |
 | If we built this, would it help? | Pitches the idea | What have you tried so far? |
 | Is that a big problem for you? | Easy to say yes | What did it cost you last time? |
+| Do you want automatic reminders? | Wishes are free | What did you do the last time a client forgot? |
 | Do you like the design? | Fishes for praise | Show me how you would start. Then stay quiet and watch. |
 
 ## Rescues

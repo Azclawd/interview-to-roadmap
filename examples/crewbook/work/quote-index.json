@@ -64,7 +64,8 @@
       "auto_type": "compliment",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "Thanks for making the time, [PERSON_1]. Quick look at the concept first. It's an AI assistant that plans your crew's week for you. What do you think?"
+      "question": "Thanks for making the time, [PERSON_1]. Quick look at the concept first. It's an AI assistant that plans your crew's week for you. What do you think?",
+      "just_before": ""
     },
     {
       "id": "S1-Q002",
@@ -77,7 +78,8 @@
       "auto_type": "compliment",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "Thanks for making the time, [PERSON_1]. Quick look at the concept first. It's an AI assistant that plans your crew's week for you. What do you think?"
+      "question": "Thanks for making the time, [PERSON_1]. Quick look at the concept first. It's an AI assistant that plans your crew's week for you. What do you think?",
+      "just_before": ""
     },
     {
       "id": "S1-Q003",
@@ -92,7 +94,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": true,
-      "question": "Thanks for making the time, [PERSON_1]. Quick look at the concept first. It's an AI assistant that plans your crew's week for you. What do you think?"
+      "question": "Thanks for making the time, [PERSON_1]. Quick look at the concept first. It's an AI assistant that plans your crew's week for you. What do you think?",
+      "just_before": ""
     },
     {
       "id": "S1-Q004",
@@ -105,7 +108,8 @@
       "auto_type": "hypothetical",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "Would you use it?"
+      "question": "Would you use it?",
+      "just_before": ""
     },
     {
       "id": "S1-Q005",
@@ -120,7 +124,8 @@
       "auto_type": "hypothetical",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "Would you use it?"
+      "question": "Would you use it?",
+      "just_before": ""
     },
     {
       "id": "S1-Q006",
@@ -135,7 +140,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "Good to hear. Tell me about the last job that didn't go to plan."
+      "question": "Good to hear. Tell me about the last job that didn't go to plan.",
+      "just_before": ""
     },
     {
       "id": "S1-Q007",
@@ -148,7 +154,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "Good to hear. Tell me about the last job that didn't go to plan."
+      "question": "Good to hear. Tell me about the last job that didn't go to plan.",
+      "just_before": ""
     },
     {
       "id": "S1-Q008",
@@ -163,7 +170,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "Good to hear. Tell me about the last job that didn't go to plan."
+      "question": "Good to hear. Tell me about the last job that didn't go to plan.",
+      "just_before": ""
     },
     {
       "id": "S1-Q009",
@@ -176,7 +184,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "Good to hear. Tell me about the last job that didn't go to plan."
+      "question": "Good to hear. Tell me about the last job that didn't go to plan.",
+      "just_before": ""
     },
     {
       "id": "S1-Q010",
@@ -189,7 +198,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "What happened next?"
+      "question": "What happened next?",
+      "just_before": ""
     },
     {
       "id": "S1-Q011",
@@ -202,7 +212,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What happened next?"
+      "question": "What happened next?",
+      "just_before": ""
     },
     {
       "id": "S1-Q012",
@@ -217,7 +228,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What happened next?"
+      "question": "What happened next?",
+      "just_before": ""
     },
     {
       "id": "S1-Q013",
@@ -232,7 +244,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What happened next?"
+      "question": "What happened next?",
+      "just_before": ""
     },
     {
       "id": "S1-Q014",
@@ -247,7 +260,8 @@
       "auto_type": "loss",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What happened next?"
+      "question": "What happened next?",
+      "just_before": ""
     },
     {
       "id": "S1-Q015",
@@ -260,7 +274,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "How did you find out normally, before that one?"
+      "question": "How did you find out normally, before that one?",
+      "just_before": ""
     },
     {
       "id": "S1-Q016",
@@ -273,7 +288,8 @@
       "auto_type": "workaround",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "How did you find out normally, before that one?"
+      "question": "How did you find out normally, before that one?",
+      "just_before": ""
     },
     {
       "id": "S1-Q017",
@@ -289,6 +305,7 @@
       "strength": "strong",
       "after_leading_question": false,
       "question": "How did you find out normally, before that one?",
+      "just_before": "",
       "override_reason": "Four jobs with work that was never charged for",
       "upgraded": false
     },
@@ -303,7 +320,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "How did you find out normally, before that one?"
+      "question": "How did you find out normally, before that one?",
+      "just_before": ""
     },
     {
       "id": "S1-Q019",
@@ -318,7 +336,8 @@
       "auto_type": "workaround",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What did you do after that?"
+      "question": "What did you do after that?",
+      "just_before": ""
     },
     {
       "id": "S1-Q020",
@@ -334,6 +353,7 @@
       "strength": "strong",
       "after_leading_question": false,
       "question": "What did you do after that?",
+      "just_before": "",
       "override_reason": "Answers 'what did you do after that': the paper form was used for two weeks, then dropped",
       "upgraded": true
     },
@@ -349,6 +369,7 @@
       "strength": "strong",
       "after_leading_question": false,
       "question": "What did you do after that?",
+      "just_before": "",
       "override_reason": "Describes what happened to one real form",
       "upgraded": true
     },
@@ -365,7 +386,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "And how do you plan the week today?"
+      "question": "And how do you plan the week today?",
+      "just_before": ""
     },
     {
       "id": "S1-Q023",
@@ -380,7 +402,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "And how do you plan the week today?"
+      "question": "And how do you plan the week today?",
+      "just_before": ""
     },
     {
       "id": "S1-Q024",
@@ -393,7 +416,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "And how do you plan the week today?"
+      "question": "And how do you plan the week today?",
+      "just_before": ""
     },
     {
       "id": "S1-Q025",
@@ -406,7 +430,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "And how do you plan the week today?"
+      "question": "And how do you plan the week today?",
+      "just_before": ""
     },
     {
       "id": "S1-Q026",
@@ -419,7 +444,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "What happened the last time the plan changed mid-week?"
+      "question": "What happened the last time the plan changed mid-week?",
+      "just_before": ""
     },
     {
       "id": "S1-Q027",
@@ -432,7 +458,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What happened the last time the plan changed mid-week?"
+      "question": "What happened the last time the plan changed mid-week?",
+      "just_before": ""
     },
     {
       "id": "S1-Q028",
@@ -446,6 +473,7 @@
       "strength": "strong",
       "after_leading_question": false,
       "question": "What happened the last time the plan changed mid-week?",
+      "just_before": "",
       "override_reason": "Describes Tuesday's cancellation",
       "upgraded": true
     },
@@ -460,7 +488,8 @@
       "auto_type": "solution-request",
       "strength": "quarantined",
       "after_leading_question": false,
-      "question": "Anything else you'd want from us?"
+      "question": "Anything else you'd want from us?",
+      "just_before": ""
     },
     {
       "id": "S1-Q030",
@@ -475,7 +504,8 @@
       "auto_type": "solution-request",
       "strength": "quarantined",
       "after_leading_question": false,
-      "question": "Anything else you'd want from us?"
+      "question": "Anything else you'd want from us?",
+      "just_before": ""
     },
     {
       "id": "S1-Q031",
@@ -488,7 +518,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "Anything else you'd want from us?"
+      "question": "Anything else you'd want from us?",
+      "just_before": ""
     },
     {
       "id": "S2-Q001",
@@ -503,7 +534,8 @@
       "auto_type": "workaround",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "Walk me through last Sunday evening. What work did you do for the business?"
+      "question": "Walk me through last Sunday evening. What work did you do for the business?",
+      "just_before": "Right."
     },
     {
       "id": "S2-Q002",
@@ -517,6 +549,7 @@
       "strength": "strong",
       "after_leading_question": false,
       "question": "Walk me through last Sunday evening. What work did you do for the business?",
+      "just_before": "",
       "override_reason": "Time spent last Sunday, answering a question about that evening",
       "upgraded": true
     },
@@ -531,7 +564,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "Walk me through last Sunday evening. What work did you do for the business?"
+      "question": "Walk me through last Sunday evening. What work did you do for the business?",
+      "just_before": ""
     },
     {
       "id": "S2-Q004",
@@ -548,6 +582,7 @@
       "strength": "weak",
       "after_leading_question": false,
       "question": "What were you looking for?",
+      "just_before": "Extras.",
       "override_reason": "Describes how it goes in general, not one event",
       "upgraded": false
     },
@@ -564,7 +599,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "What were you looking for?"
+      "question": "What were you looking for?",
+      "just_before": ""
     },
     {
       "id": "S2-Q006",
@@ -577,7 +613,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "When did one last slip through?"
+      "question": "When did one last slip through?",
+      "just_before": "October."
     },
     {
       "id": "S2-Q007",
@@ -594,7 +631,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "When did one last slip through?"
+      "question": "When did one last slip through?",
+      "just_before": ""
     },
     {
       "id": "S2-Q008",
@@ -608,6 +646,7 @@
       "strength": "strong",
       "after_leading_question": false,
       "question": "When did one last slip through?",
+      "just_before": "",
       "override_reason": "The amount the customer refused to pay",
       "upgraded": false
     },
@@ -625,7 +664,8 @@
       "auto_type": "spend",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What have you tried to stop that?"
+      "question": "What have you tried to stop that?",
+      "just_before": ""
     },
     {
       "id": "S2-Q010",
@@ -640,7 +680,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What have you tried to stop that?"
+      "question": "What have you tried to stop that?",
+      "just_before": ""
     },
     {
       "id": "S2-Q011",
@@ -655,7 +696,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What happened with the app?"
+      "question": "What happened with the app?",
+      "just_before": ""
     },
     {
       "id": "S2-Q012",
@@ -668,7 +710,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What happened with the app?"
+      "question": "What happened with the app?",
+      "just_before": ""
     },
     {
       "id": "S2-Q013",
@@ -683,7 +726,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "What happened with the app?"
+      "question": "What happened with the app?",
+      "just_before": ""
     },
     {
       "id": "S2-Q014",
@@ -696,7 +740,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "And how did you plan this week?"
+      "question": "And how did you plan this week?",
+      "just_before": ""
     },
     {
       "id": "S2-Q015",
@@ -709,7 +754,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "And how did you plan this week?"
+      "question": "And how did you plan this week?",
+      "just_before": ""
     },
     {
       "id": "S2-Q016",
@@ -722,7 +768,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "And how did you plan this week?"
+      "question": "And how did you plan this week?",
+      "just_before": ""
     },
     {
       "id": "S2-Q017",
@@ -735,7 +782,8 @@
       "auto_type": "compliment",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "We're thinking about an AI planner that builds the rota for you. Would you use something like that?"
+      "question": "We're thinking about an AI planner that builds the rota for you. Would you use something like that?",
+      "just_before": ""
     },
     {
       "id": "S2-Q018",
@@ -748,7 +796,8 @@
       "auto_type": "hypothetical",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "We're thinking about an AI planner that builds the rota for you. Would you use something like that?"
+      "question": "We're thinking about an AI planner that builds the rota for you. Would you use something like that?",
+      "just_before": ""
     },
     {
       "id": "S2-Q019",
@@ -763,7 +812,8 @@
       "auto_type": "hypothetical",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "We're thinking about an AI planner that builds the rota for you. Would you use something like that?"
+      "question": "We're thinking about an AI planner that builds the rota for you. Would you use something like that?",
+      "just_before": ""
     },
     {
       "id": "S2-Q020",
@@ -776,7 +826,8 @@
       "auto_type": "commitment",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "Can I ask for something? Would it be all right to see the messages from one week, with names covered?"
+      "question": "Can I ask for something? Would it be all right to see the messages from one week, with names covered?",
+      "just_before": "Yeah."
     },
     {
       "id": "S2-Q021",
@@ -789,7 +840,8 @@
       "auto_type": "commitment",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "Can I ask for something? Would it be all right to see the messages from one week, with names covered?"
+      "question": "Can I ask for something? Would it be all right to see the messages from one week, with names covered?",
+      "just_before": ""
     },
     {
       "id": "S2-Q022",
@@ -802,7 +854,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "Thank you. Best email?"
+      "question": "Thank you. Best email?",
+      "just_before": ""
     },
     {
       "id": "S3-Q001",
@@ -817,7 +870,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "Tell me about the last argument you had with a customer over a bill."
+      "question": "Tell me about the last argument you had with a customer over a bill.",
+      "just_before": ""
     },
     {
       "id": "S3-Q002",
@@ -830,7 +884,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "Tell me about the last argument you had with a customer over a bill."
+      "question": "Tell me about the last argument you had with a customer over a bill.",
+      "just_before": ""
     },
     {
       "id": "S3-Q003",
@@ -844,6 +899,7 @@
       "strength": "strong",
       "after_leading_question": false,
       "question": "Tell me about the last argument you had with a customer over a bill.",
+      "just_before": "",
       "override_reason": "What the fitter did on that job",
       "upgraded": true
     },
@@ -858,7 +914,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "Tell me about the last argument you had with a customer over a bill."
+      "question": "Tell me about the last argument you had with a customer over a bill.",
+      "just_before": ""
     },
     {
       "id": "S3-Q005",
@@ -871,7 +928,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What happened when the bill went out?"
+      "question": "What happened when the bill went out?",
+      "just_before": ""
     },
     {
       "id": "S3-Q006",
@@ -884,7 +942,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What happened when the bill went out?"
+      "question": "What happened when the bill went out?",
+      "just_before": ""
     },
     {
       "id": "S3-Q007",
@@ -897,7 +956,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What happened when the bill went out?"
+      "question": "What happened when the bill went out?",
+      "just_before": ""
     },
     {
       "id": "S3-Q008",
@@ -912,7 +972,8 @@
       "auto_type": "loss",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What happened when the bill went out?"
+      "question": "What happened when the bill went out?",
+      "just_before": ""
     },
     {
       "id": "S3-Q009",
@@ -927,7 +988,8 @@
       "auto_type": "workaround",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What did you do about it afterwards?"
+      "question": "What did you do about it afterwards?",
+      "just_before": ""
     },
     {
       "id": "S3-Q010",
@@ -942,7 +1004,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "What did you do about it afterwards?"
+      "question": "What did you do about it afterwards?",
+      "just_before": ""
     },
     {
       "id": "S3-Q011",
@@ -957,7 +1020,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "What did you do about it afterwards?"
+      "question": "What did you do about it afterwards?",
+      "just_before": ""
     },
     {
       "id": "S3-Q012",
@@ -970,7 +1034,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What did you do about it afterwards?"
+      "question": "What did you do about it afterwards?",
+      "just_before": ""
     },
     {
       "id": "S3-Q013",
@@ -983,7 +1048,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What was different about the six?"
+      "question": "What was different about the six?",
+      "just_before": ""
     },
     {
       "id": "S3-Q014",
@@ -996,7 +1062,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What was different about the six?"
+      "question": "What was different about the six?",
+      "just_before": ""
     },
     {
       "id": "S3-Q015",
@@ -1011,7 +1078,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What was different about the six?"
+      "question": "What was different about the six?",
+      "just_before": ""
     },
     {
       "id": "S3-Q016",
@@ -1026,7 +1094,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "When did a job last overrun or move?"
+      "question": "When did a job last overrun or move?",
+      "just_before": "Last Thursday."
     },
     {
       "id": "S3-Q017",
@@ -1039,7 +1108,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "When did a job last overrun or move?"
+      "question": "When did a job last overrun or move?",
+      "just_before": ""
     },
     {
       "id": "S3-Q018",
@@ -1052,7 +1122,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "When did a job last overrun or move?"
+      "question": "When did a job last overrun or move?",
+      "just_before": ""
     },
     {
       "id": "S3-Q019",
@@ -1065,7 +1136,8 @@
       "auto_type": "compliment",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "We're looking at an AI scheduling assistant. Don't you think that would save you time?"
+      "question": "We're looking at an AI scheduling assistant. Don't you think that would save you time?",
+      "just_before": ""
     },
     {
       "id": "S3-Q020",
@@ -1078,7 +1150,8 @@
       "auto_type": "opinion",
       "strength": "weak",
       "after_leading_question": true,
-      "question": "We're looking at an AI scheduling assistant. Don't you think that would save you time?"
+      "question": "We're looking at an AI scheduling assistant. Don't you think that would save you time?",
+      "just_before": ""
     },
     {
       "id": "S3-Q021",
@@ -1091,7 +1164,8 @@
       "auto_type": "compliment",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "We're looking at an AI scheduling assistant. Don't you think that would save you time?"
+      "question": "We're looking at an AI scheduling assistant. Don't you think that would save you time?",
+      "just_before": ""
     },
     {
       "id": "S3-Q022",
@@ -1104,7 +1178,8 @@
       "auto_type": "hypothetical",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "Would you put it in front of the team if we gave you an early version?"
+      "question": "Would you put it in front of the team if we gave you an early version?",
+      "just_before": ""
     },
     {
       "id": "S3-Q023",
@@ -1119,7 +1194,8 @@
       "auto_type": "commitment",
       "strength": "strong",
       "after_leading_question": true,
-      "question": "Would you put it in front of the team if we gave you an early version?"
+      "question": "Would you put it in front of the team if we gave you an early version?",
+      "just_before": ""
     },
     {
       "id": "S3-Q024",
@@ -1132,7 +1208,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": true,
-      "question": "Would you put it in front of the team if we gave you an early version?"
+      "question": "Would you put it in front of the team if we gave you an early version?",
+      "just_before": ""
     },
     {
       "id": "S3-Q025",
@@ -1145,7 +1222,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "That would help a lot."
+      "question": "That would help a lot.",
+      "just_before": ""
     },
     {
       "id": "S4-Q001",
@@ -1160,7 +1238,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": ""
+      "question": "",
+      "just_before": ""
     },
     {
       "id": "S4-Q002",
@@ -1175,7 +1254,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": ""
+      "question": "",
+      "just_before": ""
     },
     {
       "id": "S4-Q003",
@@ -1190,7 +1270,8 @@
       "auto_type": "loss",
       "strength": "strong",
       "after_leading_question": false,
-      "question": ""
+      "question": "",
+      "just_before": ""
     },
     {
       "id": "S4-Q004",
@@ -1205,7 +1286,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": ""
+      "question": "",
+      "just_before": ""
     },
     {
       "id": "S4-Q005",
@@ -1220,7 +1302,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": ""
+      "question": "",
+      "just_before": ""
     },
     {
       "id": "S4-Q006",
@@ -1236,7 +1319,8 @@
       "auto_type": "spend",
       "strength": "strong",
       "after_leading_question": false,
-      "question": ""
+      "question": "",
+      "just_before": ""
     },
     {
       "id": "S4-Q007",
@@ -1249,7 +1333,8 @@
       "auto_type": "workaround",
       "strength": "strong",
       "after_leading_question": false,
-      "question": ""
+      "question": "",
+      "just_before": ""
     },
     {
       "id": "S4-Q008",
@@ -1262,7 +1347,8 @@
       "auto_type": "compliment",
       "strength": "quarantined",
       "after_leading_question": false,
-      "question": ""
+      "question": "",
+      "just_before": ""
     },
     {
       "id": "S4-Q009",
@@ -1275,7 +1361,8 @@
       "auto_type": "commitment",
       "strength": "strong",
       "after_leading_question": false,
-      "question": ""
+      "question": "",
+      "just_before": ""
     },
     {
       "id": "S5-Q001",
@@ -1288,7 +1375,8 @@
       "auto_type": "compliment",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "So this is the AI scheduler. Do you like it?"
+      "question": "So this is the AI scheduler. Do you like it?",
+      "just_before": ""
     },
     {
       "id": "S5-Q002",
@@ -1301,7 +1389,8 @@
       "auto_type": "compliment",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "So this is the AI scheduler. Do you like it?"
+      "question": "So this is the AI scheduler. Do you like it?",
+      "just_before": ""
     },
     {
       "id": "S5-Q003",
@@ -1314,7 +1403,8 @@
       "auto_type": "compliment",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "So this is the AI scheduler. Do you like it?"
+      "question": "So this is the AI scheduler. Do you like it?",
+      "just_before": ""
     },
     {
       "id": "S5-Q004",
@@ -1329,7 +1419,8 @@
       "auto_type": "hypothetical",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "How much would you pay for it?"
+      "question": "How much would you pay for it?",
+      "just_before": ""
     },
     {
       "id": "S5-Q005",
@@ -1342,7 +1433,8 @@
       "auto_type": "hypothetical",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "How much would you pay for it?"
+      "question": "How much would you pay for it?",
+      "just_before": ""
     },
     {
       "id": "S5-Q006",
@@ -1357,7 +1449,8 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "What do you use to schedule today?"
+      "question": "What do you use to schedule today?",
+      "just_before": ""
     },
     {
       "id": "S5-Q007",
@@ -1374,7 +1467,8 @@
       "auto_type": "spend",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What do you use to schedule today?"
+      "question": "What do you use to schedule today?",
+      "just_before": ""
     },
     {
       "id": "S5-Q008",
@@ -1390,7 +1484,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What do you use to schedule today?"
+      "question": "What do you use to schedule today?",
+      "just_before": ""
     },
     {
       "id": "S5-Q009",
@@ -1405,7 +1500,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What went wrong on a job recently?"
+      "question": "What went wrong on a job recently?",
+      "just_before": ""
     },
     {
       "id": "S5-Q010",
@@ -1420,7 +1516,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What went wrong on a job recently?"
+      "question": "What went wrong on a job recently?",
+      "just_before": ""
     },
     {
       "id": "S5-Q011",
@@ -1433,7 +1530,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What went wrong on a job recently?"
+      "question": "What went wrong on a job recently?",
+      "just_before": ""
     },
     {
       "id": "S5-Q012",
@@ -1448,7 +1546,8 @@
       "auto_type": "loss",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What went wrong on a job recently?"
+      "question": "What went wrong on a job recently?",
+      "just_before": ""
     },
     {
       "id": "S5-Q013",
@@ -1463,7 +1562,8 @@
       "auto_type": "past-behaviour",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What do you do now when a customer asks for more?"
+      "question": "What do you do now when a customer asks for more?",
+      "just_before": ""
     },
     {
       "id": "S5-Q014",
@@ -1478,7 +1578,8 @@
       "auto_type": "workaround",
       "strength": "strong",
       "after_leading_question": false,
-      "question": "What do you do now when a customer asks for more?"
+      "question": "What do you do now when a customer asks for more?",
+      "just_before": ""
     },
     {
       "id": "S5-Q015",
@@ -1491,7 +1592,8 @@
       "auto_type": "solution-request",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "What features would you want in the app?"
+      "question": "What features would you want in the app?",
+      "just_before": ""
     },
     {
       "id": "S5-Q016",
@@ -1504,7 +1606,8 @@
       "auto_type": "solution-request",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "What features would you want in the app?"
+      "question": "What features would you want in the app?",
+      "just_before": ""
     },
     {
       "id": "S5-Q017",
@@ -1517,7 +1620,8 @@
       "auto_type": "solution-request",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "What features would you want in the app?"
+      "question": "What features would you want in the app?",
+      "just_before": ""
     },
     {
       "id": "S5-Q018",
@@ -1532,7 +1636,8 @@
       "auto_type": "solution-request",
       "strength": "quarantined",
       "after_leading_question": true,
-      "question": "What features would you want in the app?"
+      "question": "What features would you want in the app?",
+      "just_before": ""
     },
     {
       "id": "S5-Q019",
@@ -1546,6 +1651,7 @@
       "strength": "weak",
       "after_leading_question": false,
       "question": "When did you last need a map of your jobs?",
+      "just_before": "",
       "override_reason": "Her own view that she has not needed the map she asked for",
       "upgraded": false
     },
@@ -1560,8 +1666,11 @@
       "auto_type": "context",
       "strength": "weak",
       "after_leading_question": false,
-      "question": "When did you last need a map of your jobs?"
+      "question": "When did you last need a map of your jobs?",
+      "just_before": ""
     }
   ],
-  "paraphrased_lines_skipped": 4
+  "paraphrased_lines_skipped": 4,
+  "fragments_skipped": 6,
+  "planted_instructions": []
 }

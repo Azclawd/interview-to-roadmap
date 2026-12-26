@@ -62,6 +62,12 @@ def roadmap_stamp(synthesis):
     return hashlib.sha256(text.encode()).hexdigest()[:12]
 
 
+def index_stamp(index):
+    """Short hash of quote IDs and words. Ties a synthesis to the numbering its citations were written against."""
+    text = json.dumps([[q["id"], q["text"]] for q in index["quotes"]], ensure_ascii=False)
+    return hashlib.sha256(text.encode()).hexdigest()[:12]
+
+
 def strength(evidence_type):
     if evidence_type in STRONG:
         return "strong"
@@ -122,9 +128,13 @@ def solution_shaped(statement):
 
 
 BANNED_QUESTION_PATTERNS = [
+    (r"^\W*would\b", "hypothetical: asks for a prediction, not a memory"),
+    (r"\b(?:whether|if) (?:you|they|clients|customers) would\b", "hypothetical: asks for a prediction, not a memory"),
+    (r"\bdo(?:es)? (?:you|they|clients|customers) (?:want|need)\b", "asks for a wish: ask what they did last time"),
+    (r"^\W*(?:is|are) .*\b(?:problem|issue|pain|frustrating|annoying|important)\b", "easy to say yes to: ask what it cost them"),
     (r"\bwould you\b", "hypothetical: asks for a prediction, not a memory"),
-    (r"\bcould you see yourself\b", "hypothetical: asks for a prediction, not a memory"),
-    (r"\bdo you think\b", "asks for an opinion"),
+    (r"\b(?:could|can) you see yourself\b", "hypothetical: asks for a prediction, not a memory"),
+    (r"\bdo you think\b|\bany thoughts\b", "asks for an opinion"),
     (r"\bhow likely\b", "hypothetical: likelihood scores predict nothing"),
     (r"\b(?:don't|wouldn't|isn't|aren't|won't|doesn't) (?:you|it|that|this)\b", "leading: pushes for a yes"),
     (r"\bis (?:that|this|it) an? .*\b(?:problem|issue|pain)\b", "easy to say yes to: ask what it cost them"),
@@ -139,7 +149,7 @@ BANNED_QUESTION_PATTERNS = [
 
 def lint_question(question):
     """Mom Test problems in one interview question."""
-    return [why for pattern, why in BANNED_QUESTION_PATTERNS if re.search(pattern, question, re.I)]
+    return list(dict.fromkeys(why for pattern, why in BANNED_QUESTION_PATTERNS if re.search(pattern, question, re.I)))
 
 
 PII_PATTERNS = [
@@ -193,6 +203,19 @@ def walk_strings(node, path=""):
     elif isinstance(node, list):
         for i, value in enumerate(node):
             yield from walk_strings(value, f"{path}[{i}]")
+
+
+def extra_tests(synthesis, item):
+    """Other tests that must pass before this item is built, listed by ID in `also_needs`."""
+    known = {t.get("id"): t for s in synthesis.get("tree", {}).get("solutions", []) for t in s.get("tests", [])}
+    return [(tid, known.get(tid)) for tid in item.get("also_needs", [])]
+
+
+def thin_evidence(synthesis, quotes):
+    """True when fewer than 2 interviews show the target need with strong evidence: learn first, do not build."""
+    target = synthesis.get("tree", {}).get("target")
+    opp = next((o for o in synthesis.get("opportunities", []) if o.get("id") == target), None)
+    return bool(opp) and len(sources_of(opp.get("supporting", []), quotes, only_strong=True)) < 2
 
 
 def item_test(synthesis, item):

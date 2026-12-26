@@ -1,5 +1,7 @@
 Title,Description,Priority,Status,Assignee,Labels
 Test first: count missed extras in October's records,"**Part of:** Count a month of real extras at two firms
+**Customer need:** I find out about extra work too late to charge for it.
+**Expected outcome:** We have a minimum count of missed extras to compare against later.
 
 **Assumption**
 - Missed extras happen every month.
@@ -19,6 +21,8 @@ Test first: count missed extras in October's records,"**Part of:** Count a month
 
 Ref: R1-T",High,Backlog,,"now, op1, evidence-high, discovery, epic-r1"
 Test first: replay 6 missed jobs,"**Part of:** Ask about extras before an invoice is sent
+**Customer need:** I find out about extra work too late to charge for it.
+**Expected outcome:** Extras the owner already knows about reach the invoice. If T9 fails, the engineers support R1 and R3. They do not start R4 early.
 
 **Assumption**
 - The owner already knew about the extra before the invoice went out.
@@ -38,6 +42,8 @@ Test first: replay 6 missed jobs,"**Part of:** Ask about extras before an invoic
 
 Ref: R2-T",High,Backlog,,"now, op1, evidence-high, discovery, epic-r2"
 Ask what was added on the day,"**Part of:** Ask about extras before an invoice is sent
+**Customer need:** I find out about extra work too late to charge for it.
+**Expected outcome:** Extras the owner already knows about reach the invoice. If T9 fails, the engineers support R1 and R3. They do not start R4 early.
 
 **Story**
 - As an owner, I want to be asked what was added on the day before I send an invoice, so that I remember an extra while I can still charge for it.
@@ -56,6 +62,8 @@ Ask what was added on the day,"**Part of:** Ask about extras before an invoice i
 
 Ref: R2-S1",High,Backlog,,"now, op1, evidence-high, delivery, blocked-by-test, epic-r2"
 Price a missed extra and add it to the invoice,"**Part of:** Ask about extras before an invoice is sent
+**Customer need:** I find out about extra work too late to charge for it.
+**Expected outcome:** Extras the owner already knows about reach the invoice. If T9 fails, the engineers support R1 and R3. They do not start R4 early.
 
 **Story**
 - As an owner, I want to add an extra and its price without leaving the invoice, so that the work gets paid for.
@@ -74,6 +82,8 @@ Price a missed extra and add it to the invoice,"**Part of:** Ask about extras be
 
 Ref: R2-S2",High,Backlog,,"now, op1, evidence-high, delivery, blocked-by-test, epic-r2"
 Test first: five-week trial with the owner off site,"**Part of:** Five-week trial: crews text extras to a real person
+**Customer need:** What I ask my crew to write down on site does not get written down.
+**Expected outcome:** We know whether crews send extras when the owner is not there, before any capture software is built.
 
 **Assumption**
 - Crews will send extras without being chased.
@@ -93,6 +103,8 @@ Test first: five-week trial with the owner off site,"**Part of:** Five-week tria
 
 Ref: R3-T",High,Backlog,,"now, op3, evidence-medium, discovery, epic-r3"
 Test first: alternate text replies and signatures at two firms,"**Part of:** Record an extra on site with the customer's yes
+**Customer need:** When a customer disputes an extra, I have nothing to show that they agreed to it.
+**Expected outcome:** Fewer extras are missed, and fewer are argued over. Starts only if R3 passes, T7 passes and at least 2 of 4 firms pay a deposit (T3).
 
 **Assumption**
 - A text reply settles the bill as well as a signature does.
@@ -112,6 +124,8 @@ Test first: alternate text replies and signatures at two firms,"**Part of:** Rec
 
 Ref: R4-T",Medium,Backlog,,"next, op2, evidence-medium, discovery, epic-r4"
 Test first: ask five firms about their last cancelled job,"**Part of:** Find out what a cancelled or rained-off day costs small firms
+**Customer need:** When a job moves on the day, I lose hours rearranging everyone.
+**Expected outcome:** We can say whether this hurts firms with 2 to 10 staff, or only larger ones.
 
 **Assumption**
 - Same-day changes cost target firms real time.

@@ -14,6 +14,12 @@ Evidence (strong from 4 of 5 interviews):
 • ""I wrote off £410."" (S3-Q008)
 • ""We did it, and I forgot to put it on the bill."" (S5-Q010)
 
+Who said it:
+• S1: Owner, Trades firm, 2 to 10 staff
+• S2: Owner, Trades firm, 2 to 10 staff
+• S3: Operations manager, Trades firm, 2 to 10 staff
+• S5: Owner, Trades firm, 2 to 10 staff
+
 Ref: R1",R1
 Test first: count missed extras in October's records,Test,Now,Backlog,High,S,Count a month of real extras at two firms,"now, op1, evidence-high, discovery","S1-Q017, S2-Q007, S3-Q008, S5-Q010","Assumption:
 • Missed extras happen every month.
@@ -45,6 +51,10 @@ Evidence (strong from 2 of 5 interviews):
 • ""I found the photo two weeks after I invoiced and the customer refused to pay."" (S2-Q007)
 • ""We did it, and I forgot to put it on the bill."" (S5-Q010)
 • ""I wrote off £600 because it felt too late to ask."" (S5-Q012)
+
+Who said it:
+• S2: Owner, Trades firm, 2 to 10 staff
+• S5: Owner, Trades firm, 2 to 10 staff
 
 Ref: R2",R2
 Test first: replay 6 missed jobs,Test,Now,Backlog,High,S,Ask about extras before an invoice is sent,"now, op1, evidence-high, discovery","S2-Q007, S5-Q010, S5-Q012","Assumption:
@@ -112,6 +122,12 @@ Evidence (strong from 4 of 5 interviews):
 • ""The other times they said the customer was in a rush, or the book was in the van."" (S3-Q014)
 • ""We stopped using it after three weeks because the lads didn't open it."" (S5-Q008)
 
+Who said it:
+• S1: Owner, Trades firm, 2 to 10 staff
+• S2: Owner, Trades firm, 2 to 10 staff
+• S3: Operations manager, Trades firm, 2 to 10 staff
+• S5: Owner, Trades firm, 2 to 10 staff
+
 Ref: R3",R3
 Test first: five-week trial with the owner off site,Test,Now,Backlog,High,S,Five-week trial: crews text extras to a real person,"now, op3, evidence-medium, discovery","S1-Q020, S2-Q012, S3-Q012, S3-Q014, S5-Q008","Assumption:
 • Crews will send extras without being chased.
@@ -145,6 +161,10 @@ Evidence (strong from 2 of 5 interviews):
 • ""I had nothing in writing so we split it."" (S3-Q007)
 • ""I wrote off £410."" (S3-Q008)
 
+Who said it:
+• S1: Owner, Trades firm, 2 to 10 staff
+• S3: Operations manager, Trades firm, 2 to 10 staff
+
 Ref: R4",R4
 Test first: alternate text replies and signatures at two firms,Test,Next,Backlog,Medium,S,Record an extra on site with the customer's yes,"next, op2, evidence-medium, discovery","S1-Q013, S3-Q006, S3-Q007, S3-Q008","Assumption:
 • A text reply settles the bill as well as a signature does.
@@ -176,6 +196,10 @@ Evidence (strong from 2 of 5 interviews):
 • ""The worktop was late, so I rang four customers to shuffle the week."" (S3-Q016)
 • ""That took my whole morning."" (S3-Q017)
 • ""I spent two hours on the phone moving jobs about, and I still paid nine men to sit in a van."" (S4-Q006)
+
+Who said it:
+• S3: Operations manager, Trades firm, 2 to 10 staff
+• S4: Director, Trades firm, 11 to 25 staff
 
 Ref: R5",R5
 Test first: ask five firms about their last cancelled job,Test,Later,Backlog,Low,S,Find out what a cancelled or rained-off day costs small firms,"later, op4, evidence-low, discovery","S3-Q016, S3-Q017, S4-Q006","Assumption:

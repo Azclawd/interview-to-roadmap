@@ -49,4 +49,4 @@ Write the reason in `kano_basis` and mark it provisional.
 - [ ] Privacy, legal and support have been considered.
 - [ ] It does not undercut something we already sell.
 
-The unticked box with the least evidence behind it is your riskiest assumption. Its test runs first.
+The unticked box with the least evidence behind it is your riskiest assumption. That is the roadmap item's `test`. In the tree, tests are listed cheapest first, so run any cheaper ones on the way.

@@ -22,7 +22,7 @@ Two halves. The script checks everything that can be checked by rule. The blind 
 | E10 | A missing risk, tests not in cost order, or a kill criterion with no number |
 | E11 | A roadmap item with missing fields, no evidence, or evidence its opportunity does not list |
 | E12 | A roadmap item with no test before building |
-| E13 | A Now item with strong evidence from fewer than 2 interviews, or a Now build with n under 3 |
+| E13 | A Now build with strong evidence from fewer than 2 interviews, or with n under 3 |
 | E14 | A Now build with no backlog-ready stories |
 | E15 | An empty or unreasoned not-building list |
 | E16 | A team belief that was not audited |
@@ -39,18 +39,19 @@ What the script cannot see: a real quote used to support something it does not s
 The reviewer must not have seen the reasoning, because anyone who has will repeat it.
 
 1. Build a packet with the decision, outcome, segment, capacity, the quote index (ID, type, strength, leading flag, text), and the **titles only** of the roadmap and the not-building list.
-2. Give it to a fresh reviewer: a new session or a subagent where the user allows it, or a colleague. If none is possible, do it yourself from the packet alone and write "same session, not truly blind" in `method`.
+2. Give it to a fresh reviewer: a new session or a subagent where the user allows it, or a colleague. If none is possible, do it yourself from the packet alone write "same session, not truly blind" in `method`, and set `independent` to false. The verdict then carries a warning, so tell the user.
 3. Ask for this:
 
 > Argue the opposite roadmap as strongly as this evidence honestly allows. Then list the 4 to 6 most damaging objections to the proposed one. Cite only quote IDs in the packet. Look for: what the sample cannot show, who was not interviewed, prompted answers, single stories treated as frequent, items that repeat something the quotes show already failed, quotes that do not say what they are used for, and items in the wrong order. Do not invent an objection you do not believe.
 
 4. Record it in `work/blind-pass.json`. The format is in `../data-format.md`.
 5. Answer each objection: **accepted** and what changed, **rebutted** and with which quotes, or **open**. A high-severity objection left open is a HOLD.
-6. If anything changed, show the reviewer the new roadmap for a closing check. Record the roadmap stamp the script prints. This stops a roadmap changing after it was reviewed.
+6. If anything changed, show the reviewer the new roadmap for a closing check. Record the roadmap stamp (`check_evidence.py --index ... --synthesis ... --stamp` prints it). This stops a roadmap changing after it was reviewed.
 
 Accepting nothing is a warning sign. So is accepting everything without the roadmap changing.
 
 ## 3. Verdict
 
-- **HOLD**: list what is missing and the cheapest way to get it, often two or three more interviews. The export refuses to run. `--draft` overrides that and marks every ticket.
+- **HOLD, learn first**: the target need has strong evidence from fewer than 2 interviews. Research can start and can go into the backlog. Builds cannot.
+- **HOLD, with errors**: say what is missing and the cheapest way to get it, often two or three more interviews. The export refuses to run. `--draft` overrides that and marks every ticket.
 - **SHIP**: render the reports and export the backlog. If the synthesis is edited afterwards, the export refuses until the gate has run again.
